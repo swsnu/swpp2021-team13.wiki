@@ -60,17 +60,24 @@ We also believe that the reason why learning is so tedious is partly because the
 
 <br/>
 
-    Feature
-      sign up
-    Scenario
-      1. When user first come in, sign up button and sign in button appear.<br/>
-      2. If clicked sign up button, sign up box appears.<br/>
-      3. Sign up box includes email, password, username, and confirm button.<br/>
-    Acceptance tests
-      1. Email rule : …
-      2. Password rule : …
-      3. Id rule : …
-      4. If all done correctly, redirect to first page.
+Feature
+
+sign up
+
+Scenario
+
+1. When user first come in, sign up button and sign in button appear.
+2. If clicked sign up button, sign up box appears.
+3. Sign up box includes email, password, username, and confirm button.
+
+Acceptance tests
+
+1. Email rule : …
+2. Password rule : …
+3. Id rule : …
+4. If all done correctly, redirect to first page.
+
+![image](https://user-images.githubusercontent.com/34166218/136690439-460372e3-1920-4997-aa8f-2f134a8209cc.png)
 
 <br/>
 
@@ -100,6 +107,7 @@ We also believe that the reason why learning is so tedious is partly because the
     4. Press confirm button to complete.
 #### Acceptance tests
     1. Rules for A … G 
+![image](https://user-images.githubusercontent.com/34166218/136690443-c09fbdd0-ae46-4f57-8f26-22e1b0a395c9.png)
 
 #### Feature
     Search problem sets.
