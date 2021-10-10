@@ -60,62 +60,64 @@ We also believe that the reason why learning is so tedious is partly because the
 
 <br/>
 
-#### Feature
-sign up
-#### Scenario
-1. When user first come in, sign up button and sign in button appear.<br/>
-2. If clicked sign up button, sign up box appears.<br/>
-3. Sign up box includes email, password, username, and confirm button.<br/>
-#### Acceptance tests
-1. Email rule : …
-2. Password rule : …
-3. Id rule : …
-4. If all done correctly, redirect to first page.
+    Feature
+      sign up
+    Scenario
+      1. When user first come in, sign up button and sign in button appear.<br/>
+      2. If clicked sign up button, sign up box appears.<br/>
+      3. Sign up box includes email, password, username, and confirm button.<br/>
+    Acceptance tests
+      1. Email rule : …
+      2. Password rule : …
+      3. Id rule : …
+      4. If all done correctly, redirect to first page.
+
+<br/>
+
+    Feature
+      sign in
+    Scenario
+      1. When user first come in, sign up button and sign in button appear.
+      2. If clicked sign in button, sign in box appears.
+      3. Type in username or email, and password.
+    Acceptance tests
+      1. If username or email, and password matches with user database, log in
+      2. If not, stay in the page and notify the incorrect error.
 
 #### Feature
-sign in
+    make problem set (problem & solution)
 #### Scenario
-1. When user first come in, sign up button and sign in button appear.
-2. If clicked sign in button, sign in box appears.
-3. Type in username or email, and password.
+    1. User click the make problem button.
+    2. Route to make problem page.
+    3. Make problem page includes 
+      - A. problem set name [input or textarea tag]
+      - B. problem set scope (open to public or not) [select tag]
+      - C. problem set tag (choose field of study) [select tag]
+      - D. problem set type (multiple choice question, etc) [select tag]
+      - E. problem statement [input or textarea tag]
+      - F. solution statement [input or textarea tag]
+      - G. problem set difficulty (level 1 to 5) [select tag]
+    4. Press confirm button to complete.
 #### Acceptance tests
-1. If username or email, and password matches with user database, log in
-2. If not, stay in the page and notify the incorrect error.
+    1. Rules for A … G 
 
 #### Feature
-make problem set (problem & solution)
-#### Scenario
-1. User click the make problem button.
-2. Route to make problem page.
-3. Make problem page includes 
-  - A. problem set name [input or textarea tag]
-  - B. problem set scope (open to public or not) [select tag]
-  - C. problem set tag (choose field of study) [select tag]
-  - D. problem set type (multiple choice question, etc) [select tag]
-  - E. problem statement [input or textarea tag]
-  - F. solution statement [input or textarea tag]
-  - G. problem set difficulty (level 1 to 5) [select tag]
-4. Press confirm button to complete.
-#### Acceptance tests
-1. Rules for A … G 
-
-#### Feature
-Search problem sets.
+    Search problem sets.
 #### Actor
-Who wants to find new problems.
+    Who wants to find new problems.
 #### Scenario
-1. When user first enters the search page, the titles of each opened problem set are listed in the most recent order. In the top bar of the page, there are search bar, detail tab, search button, tag button, and sort tab.
-2. In the search bar, user can search problem sets by title and content. If user clicks the detail tab, use can determine two fields. The first field is the range to which the search term will be applied, which is as follows: ‘title + content’, ‘title’, ‘content’. Default is 'title + content'. The second field is a field that selects 'open' or 'own'. Default is open.
-3. If user presses the tag button, a list of detailed tags is displayed. Default is 'All'. Clicking on a tag, lists the tags of the next level (if exists), and allows user to select a tag from that level. The next level tag also defaults to 'All'. If use clicks the selected tag once more, the selected tag is canceled. Multiple tags can be selected.
-4. By clicking the sort tab, user can select one of the following ways to sort problem sets: date, solved person, recommend. Default is date.
+    1. When user first enters the search page, the titles of each opened problem set are listed in the most recent order. In the top bar of the page, there are search bar, detail tab, search button, tag button, and sort tab.
+    2. In the search bar, user can search problem sets by title and content. If user clicks the detail tab, use can determine two fields. The first field is the range to which the search term will be applied, which is as follows: ‘title + content’, ‘title’, ‘content’. Default is 'title + content'. The second field is a field that selects 'open' or 'own'. Default is open.
+    3. If user presses the tag button, a list of detailed tags is displayed. Default is 'All'. Clicking on a tag, lists the tags of the next level (if exists), and allows user to select a tag from that level. The next level tag also defaults to 'All'. If use clicks the selected tag once more, the selected tag is canceled. Multiple tags can be selected.
+    4. By clicking the sort tab, user can select one of the following ways to sort problem sets: date, solved person, recommend. Default is date.
 #### Acceptance Test
-1. If the user presses the search button without entering anything into the search bar, the default page is displayed.
-2. If user enters a search term in the search bar and click the search button, problem sets with title (or content if user selects 'content' in detail tab) containing the search term are listed.
-3. If user selects 'own' in detail tab then presses the search button, user will be searched among the problem sets you have created.
-4. After selecting tags, click the select button below to apply the selected tag. but if user clicks the cancel button below or click the tag button again, the selected tags are not applied.
-5. After clicking select button in tag list, if user enters a search term again and press search button, problem sets to which the tag is applied are listed.
-6. If user selects a sorting method in sort tab then presses the search button, problem sets to which the sorting method is applied are listed.
-7. If user clicks the title of a listed problem, user will be redirected to the detail page of the problem set.
+    1. If the user presses the search button without entering anything into the search bar, the default page is displayed.
+    2. If user enters a search term in the search bar and click the search button, problem sets with title (or content if user selects 'content' in detail tab) containing the search term are listed.
+    3. If user selects 'own' in detail tab then presses the search button, user will be searched among the problem sets you have created.
+    4. After selecting tags, click the select button below to apply the selected tag. but if user clicks the cancel button below or click the tag button again, the selected tags are not applied.
+    5. After clicking select button in tag list, if user enters a search term again and press search button, problem sets to which the tag is applied are listed.
+    6. If user selects a sorting method in sort tab then presses the search button, problem sets to which the sorting method is applied are listed.
+    7. If user clicks the title of a listed problem, user will be redirected to the detail page of the problem set.
 
 #### Feature
 View each problem set
@@ -256,18 +258,18 @@ go to decorate page
 #### Feature
 place a building
 #### Actor
- who want to place buildings
+who want to place buildings
 #### Scenario
 1. At decorate page, clicking 'storage' button shows storage page with buildings which user has.
 2. At storage, there are page buttons. Default page is 1. There are 8 buildings for each page. Clicking each page button show buildings in each page.
 3. If user click any building, user returns to city page with grid.
 4. Building is placed when user click any empty space of gird.
 5. If building is placed, gird disappears.
-#### Acceptance Test:
-	1. If 'storage' button clicked, new window with storage appears
-	2. Clicking page button return 8 buildings it contains.
-	3. if any building selected by clicking, storage window disappear and return to original city window with grid.
-	4, Building is added to city in proper place after clicking empty space of grid.
+#### Acceptance Test
+1. If 'storage' button clicked, new window with storage appears
+2. Clicking page button return 8 buildings it contains.
+3. if any building selected by clicking, storage window disappear and return to original city window with grid.
+4, Building is added to city in proper place after clicking empty space of grid.
 
 #### Feature
  search buildings in storage
