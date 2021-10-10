@@ -60,31 +60,31 @@ We also believe that the reason why learning is so tedious is partly because the
 
 <br/>
 
-### Feature
+#### Feature
 sign up
-### Scenario
+#### Scenario
 1. When user first come in, sign up button and sign in button appear.<br/>
 2. If clicked sign up button, sign up box appears.<br/>
 3. Sign up box includes email, password, username, and confirm button.<br/>
-### Acceptance tests
+#### Acceptance tests
 1. Email rule : …
 2. Password rule : …
 3. Id rule : …
 4. If all done correctly, redirect to first page.
 
-### Feature
+#### Feature
 sign in
-### Scenario
+#### Scenario
 1. When user first come in, sign up button and sign in button appear.
 2. If clicked sign in button, sign in box appears.
 3. Type in username or email, and password.
-### Acceptance tests
+#### Acceptance tests
 1. If username or email, and password matches with user database, log in
 2. If not, stay in the page and notify the incorrect error.
 
-### Feature
+#### Feature
 make problem set (problem & solution)
-### Scenario
+#### Scenario
 1. User click the make problem button.
 2. Route to make problem page.
 3. Make problem page includes 
@@ -96,11 +96,224 @@ make problem set (problem & solution)
   - F. solution statement [input or textarea tag]
   - G. problem set difficulty (level 1 to 5) [select tag]
 4. Press confirm button to complete.
-### Acceptance tests
+#### Acceptance tests
 1. Rules for A … G 
 
+#### Feature
+Search problem sets.
+#### Actor
+Who wants to find new problems.
+#### Scenario
+1. When user first enters the search page, the titles of each opened problem set are listed in the most recent order. In the top bar of the page, there are search bar, detail tab, search button, tag button, and sort tab.
+2. In the search bar, user can search problem sets by title and content. If user clicks the detail tab, use can determine two fields. The first field is the range to which the search term will be applied, which is as follows: ‘title + content’, ‘title’, ‘content’. Default is 'title + content'. The second field is a field that selects 'open' or 'own'. Default is open.
+3. If user presses the tag button, a list of detailed tags is displayed. Default is 'All'. Clicking on a tag, lists the tags of the next level (if exists), and allows user to select a tag from that level. The next level tag also defaults to 'All'. If use clicks the selected tag once more, the selected tag is canceled. Multiple tags can be selected.
+4. By clicking the sort tab, user can select one of the following ways to sort problem sets: date, solved person, recommend. Default is date.
+#### Acceptance Test
+1. If the user presses the search button without entering anything into the search bar, the default page is displayed.
+2. If user enters a search term in the search bar and click the search button, problem sets with title (or content if user selects 'content' in detail tab) containing the search term are listed.
+3. If user selects 'own' in detail tab then presses the search button, user will be searched among the problem sets you have created.
+4. After selecting tags, click the select button below to apply the selected tag. but if user clicks the cancel button below or click the tag button again, the selected tags are not applied.
+5. After clicking select button in tag list, if user enters a search term again and press search button, problem sets to which the tag is applied are listed.
+6. If user selects a sorting method in sort tab then presses the search button, problem sets to which the sorting method is applied are listed.
+7. If user clicks the title of a listed problem, user will be redirected to the detail page of the problem set.
 
+#### Feature
+View each problem set
+#### Actor
+Who wants to view each problem set.
+#### Scenario
+1. On this page, the problem set's title, content, comments, solve problem button, back button, comment button, and comment input box are displayed. 
+2. If the user has created this problem set, the edit prop and delete prop buttons are displayed at the top. However, if it is an open problem set, the delete button is not displayed.
+3. If the user who created this problem set or the user who solved this problem set, the explanation button is displayed.4. In each comment field, the nickname and contents of the user who wrote the comment are displayed. If the user on this page is the user who wrote the comment, the edit comment and delete comment buttons are displayed next to the nickname.
+#### Acceptance Test
+1. When user clicks the solve problem button, user will be redirected to the solve page.
+2, When user who created this problem set clicks the edit prop button, user will be redirected to the edit page.
+3. When user who created this problem set clicks the delete prop button, a warning message "Are you sure you want to delete this problem set?" pops up. When the OK button is pressed, the problem set is deleted and redirected to the user page.
+4. When user who created this problem set or the user who solved this problem set clicks the explanation button, user will be redirected to the explanation page.
+5. When the user inputs a comment in the comment input box and presses the comment button, the comment is posted.
+6. When user who wrote a specific clicks the delete comment button of it, a warning message "Are you sure you want to delete this comment?" pops up. When the OK button is pressed, the comment is deleted.
+7. When user who wrote a specific clicks the edit comment button of it, user can edit it in the comment input box.
 
+#### Feature
+Edit problem sets.
+#### Actor
+Who wants to edit own problem set
+#### Scenario
+1. What is displayed on this page is almost same as the create page. However, problems that have already been created are displayed as they are.	
+2. There is a list of problem numbers at the top of the page.3. There is an edit button at the bottom of the page.
+#### Acceptance Test
+1. When user select an problem number, the problem with that number is displayed.2. Click the edit button to apply the edit and redirect to the detail page.
+
+#### Feature
+solving problem
+#### Actor
+who want to try problems
+#### Scenario
+1. At the problem detail page, clicking 'solve problem' button makes the user move to solve problem page,
+2. With content of problem shown, area to answer appears, which depends on the type of the problem. 
+  - 2.1 Some options appear if it is a multiple choice problem. Choose answer and click it.
+  - 2.2 Input area appears if it is a subjective problem. Write answer in input.
+3. Clicked 'submit' button, result will be shown by alert according to whether the answer is right or not. At the same time, user returns to problem detail page.
+#### Acceptance Test
+1. Clicking 'solve problem' button changes current page to solve problem page
+2. If the problem type is multiple choice, multiple buttons appear.
+3. If the problem type is subjective, input area appears.
+4. Clicking 'submit' button changes currnet page to problem detail page of proper problem.
+5. With right answer, state of the problem for user changes to 'correct'.
+6. With wrong answer, state of the problem for user changes to 'fail' if and only if the state was 'unsolved'.
+
+#### Feature
+ back to problem detail page
+#### Actor
+ who want to suspend solving problem.
+#### Scenario
+1. At solve problem page, clicking 'back to problem detail page' button makes the user move to problem detail page.
+#### Acceptance Test
+1. Clicking 'back to problem detail page' button changes current page to problem detail page.
+
+#### Feature
+write explanation
+#### Actor
+Among correct answer, who want to write detailed explanation of problems
+#### Scenario:
+1. Unless user get 'correct' for the problem, 'write explanation' button do not appear.
+2. At problem detail page, clicking 'write explanation' button makes the user move to explain problem page.
+3. Appeared content of the problem, input area is given.
+4. Clicking 'submit' button makes alert that is 'Submit successful' unless the input is empty. At the same time, user is moved to explanation list page.
+  - 4.1 If the input is empty, 'Empty explanation cannot be submitted' appears, and there is no change in current change.
+#### Acceptance Test
+1. If problem state for user is not correct, 'write explanation' button is disabled.
+2. Clicking 'write explanation' button changes current page to explain problem page.
+3. If 'submit' button clicked, check content of input.
+  - 3.1 If input is not empty, change current page to explanation list page.
+  - 3.2 If input is empty, there is no change.
+
+#### Feature
+back to problem detail page
+#### Actor
+who want to suspend writing explanation for problem.
+#### Scenario
+1. At explain problem page, clicking 'back to problem detail page' button makes the user move to problem detail page.
+#### Acceptance Test
+1. Clicking 'back to problem detail page' button changes current page to problem detail page.
+
+#### Feture
+ show explanation list
+#### Actor
+ who wants more detailed explanation or opinions.
+#### Scenario
+1. Unless user get 'correct' for the problem, 'explanation list' button do not appear.
+2. At problem detail page, clicking 'explanation list' button makes the user move to explanation list page.
+#### Acceptance Test
+1. If problem state for user is not correct, 'explanation list' button is disabled.
+2. Clicking 'explanation list' button changes current page to explanation list page.
+
+#### Feature
+sort explanations
+#### Actor
+who wants to find meaningful explanations.
+#### Scenario
+1. At explanation list page, user can sort explanations by clicking buttons. There are two buttons which are 'latest' and 'recommendation'.(default order: latest)
+  - 1.1 Clicking 'latest' button sort explanations by latest.
+  - 1.2 Clicking 'recommendation' button sort explanations in descending order by number of recommendations.
+#### Acceptance Test
+1. If 'latest' button clicked, make sure that the later one is more in front.
+2. If 'recommendation' button clicked, make sure that the one with more recommandations is more in front.
+
+#### Feature
+recommend explanation
+#### Actor
+ who wants to recommend explanations
+#### Scenario
+1. Clicking 'recommend' button at top of each explanation makes number of recommandations of the explanation increase by 1.
+2. Clicked 'recommend' button, 'cancel recommedation' button replaces it.
+3. Clicking 'cancel recommendation' button makes number of recommandations of the explanation decrease by 1.
+4. Clicked 'cancel recommendation' button, 'recommend' button replace it.
+#### Acceptance Test
+1. Find number of recommendations increase by 1 when 'recommend' button clicked.
+2. Find 'recommend button disappears and 'cancel recommendation' appears after clicking 'recommand' button.
+3. Find number of recommendations decrease by 1 when 'cancel recommendation' button clicked.
+4. Find 'recommend' button appears and 'cancel recommendation' disappears after clicking 'cancel recommendation' button.
+
+#### Feature
+ back to problem detail page
+#### Actor
+ who want to return to problem detail page.
+#### Scenario
+1. At explanation list page, clicking 'back to problem detail page' button makes the user move to problem detail page.
+#### Acceptance Test
+1. Clicking 'back to problem detail page' button changes current page to problem detail page.
+
+#### Feature
+go to decorate page
+#### Actor
+ who want to go to decorate page.
+#### Scenario
+1. At any page, clicking 'decorate page' button makes the user move to decorate page. Decorate page contain appearance of user's city.
+#### Acceptance Test
+1. Clicking 'decorate' button changes current page to decorate page.
+
+#### Feature
+place a building
+#### Actor
+ who want to place buildings
+#### Scenario
+1. At decorate page, clicking 'storage' button shows storage page with buildings which user has.
+2. At storage, there are page buttons. Default page is 1. There are 8 buildings for each page. Clicking each page button show buildings in each page.
+3. If user click any building, user returns to city page with grid.
+4. Building is placed when user click any empty space of gird.
+5. If building is placed, gird disappears.
+#### Acceptance Test:
+	1. If 'storage' button clicked, new window with storage appears
+	2. Clicking page button return 8 buildings it contains.
+	3. if any building selected by clicking, storage window disappear and return to original city window with grid.
+	4, Building is added to city in proper place after clicking empty space of grid.
+
+#### Feature
+ search buildings in storage
+#### Actor
+ who want to find buildings in effective way
+#### Scenario
+1. At storage, there are two buttons at top of the window, 'latest' and 'alphabetical'.(Defualt: latest)
+  - 1.1 Clicking 'latest' button sort buildings by latest.
+  - 1.2 Clicking 'alphabetical' button sort buildings in alphabetical order.
+#### Acceptance Test
+1. If 'latest' button clicked, make sure that the later one is more in front.
+2. If 'alphabetical' button clicked, make sure that they are sorted properly.
+
+#### Feature
+ go to store page
+#### Actor
+ who want to go to store page.
+#### Scenario
+1. At storage page, clicking 'storage page' button makes the user move to store page.
+#### Acceptance Test
+1. Clicking 'store' button changes current page to store page.
+
+#### Feature
+ buy building
+#### Actor
+ who want to buy some buildings to decorate your city
+#### Scenario
+1. At store, there are page buttons. Default page is 1. There are maximum 8 buildings for each page. Clicking each page button show buildings in each page.
+2. If user click any building, comfirm appear.
+  - 2.1 If user confirm, selected buiding is added to user's storage and user's money decrease.
+  - 2.2 If user do not confirm, nothing changes.
+#### Acceptance
+1. Clicking page button return maximum 8 buildings it contains.
+2. if any building selected by clicking and purchase is confirmed, make sure reducing the proper amount of user's moeny and new building added to storage.
+
+#### Feature
+search buildings in store
+#### Actor
+who want to find buildings in effective way
+#### Scenario
+1. At store, there are two buttons at top of the window, 'latest' and 'alphabetical'.(Defualt: latest)
+  - 1.1 Clicking 'latest' button sort buildings by latest.
+  - 1.2 Clicking 'alphabetical' button sort buildings in alphabetical order.
+#### Acceptance Test
+1. If 'latest' button clicked, make sure that the later one is more in front.
+2. If 'alphabetical' button clicked, make sure that they are sorted properly.
 
 <br/>
 <br/>
@@ -108,7 +321,7 @@ make problem set (problem & solution)
 
 ## User Interface Requirements
 
-
+[TODO]
 
 <br/>
 <br/>
