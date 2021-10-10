@@ -56,49 +56,48 @@ We also believe that the reason why learning is so tedious is partly because the
 ## User Stories
 
 ### user stories for the previous sprints and those for the current sprint.
+### user stories that you plan to get to in future sprints
 
+<br/>
 
-Feature
-- sign up
-Scenario
-1. When user first come in, sign up button and sign in button appear.
-2. If clicked sign up button, sign up box appears.
-3. Sign up box includes email, password, username, and confirm button.
-Acceptance tests
+### Feature
+sign up
+### Scenario
+1. When user first come in, sign up button and sign in button appear.<br/>
+2. If clicked sign up button, sign up box appears.<br/>
+3. Sign up box includes email, password, username, and confirm button.<br/>
+### Acceptance tests
 1. Email rule : …
 2. Password rule : …
 3. Id rule : …
 4. If all done correctly, redirect to first page.
 
-Feature
+### Feature
 sign in
-Scenario
+### Scenario
 1. When user first come in, sign up button and sign in button appear.
 2. If clicked sign in button, sign in box appears.
 3. Type in username or email, and password.
-Acceptance tests
+### Acceptance tests
 1. If username or email, and password matches with user database, log in
 2. If not, stay in the page and notify the incorrect error.
 
-Feature
+### Feature
 make problem set (problem & solution)
-Scenario
+### Scenario
 1. User click the make problem button.
 2. Route to make problem page.
 3. Make problem page includes 
- - A. problem set name [input or textarea tag]
- - B. problem set scope (open to public or not) [select tag]
- - C. problem set tag (choose field of study) [select tag]
- - D. problem set type (multiple choice question, etc) [select tag]
- - E. problem statement [input or textarea tag]
- - F. solution statement [input or textarea tag]
- - G. problem set difficulty (level 1 to 5) [select tag]
+  - A. problem set name [input or textarea tag]
+  - B. problem set scope (open to public or not) [select tag]
+  - C. problem set tag (choose field of study) [select tag]
+  - D. problem set type (multiple choice question, etc) [select tag]
+  - E. problem statement [input or textarea tag]
+  - F. solution statement [input or textarea tag]
+  - G. problem set difficulty (level 1 to 5) [select tag]
 4. Press confirm button to complete.
-Acceptance tests
+### Acceptance tests
 1. Rules for A … G 
- 
-
-### user stories that you plan to get to in future sprints
 
 
 
