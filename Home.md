@@ -55,6 +55,9 @@ We also believe that the reason why learning is so tedious is partly because the
 
 ## User Stories
 
+### Storyboard
+![storyboard](https://user-images.githubusercontent.com/34166218/136692697-14018dd2-2491-4dd3-ac63-d3abcda93014.png)
+
 ### user stories for the previous sprints and those for the current sprint.
 ### user stories that you plan to get to in future sprints
 
