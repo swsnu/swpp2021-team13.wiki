@@ -73,7 +73,7 @@ sign up
 
 Scenario
 
-1. When user first come in, sign up button and sign in button appear.
+1. When user first come in, [welcome page] shows up. Sign up button and sign in button appear.
 2. If clicked sign up button, sign up box appears.
 3. Sign up box includes email, password, username, and confirm button.
 
@@ -91,17 +91,17 @@ Acceptance tests
     Feature
       sign in
     Scenario
-      1. When user first come in, sign up button and sign in button appear.
+      1. When user first come in, [welcome page] shows up. Sign up button and sign in button appear.
       2. If clicked sign in button, sign in box appears.
       3. Type in username or email, and password.
     Acceptance tests
-      1. If username or email, and password matches with user database, log in
+      1. If username or email, and password matches with user database, log in to [problem set list page].
       2. If not, stay in the page and notify the incorrect error.
 
 #### Feature
     make problem set (problem & solution)
 #### Scenario
-    1. User click the make problem button.
+    1. When in [problem set list page], user click the make problem button.
     2. Route to make problem page.
     3. Make problem page includes 
       - A. problem set name [input or textarea tag]
