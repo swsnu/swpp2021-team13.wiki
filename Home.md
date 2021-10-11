@@ -43,6 +43,10 @@ There are several services in the market where people can share and solve proble
 
 [*Chegg*](https://www.chegg.com) originally started as a textbook rental platform, but it is now more known with their knowledge base of solutions to college textbook problems. With a monthly fee, students can subscribe to their service which gives access to their database of textbook solutions. Subscribers can also submit questions which are answered by fellow users. Their services primarily focus on problems from college textbooks and homeworks.
 
+### *Stackoverflow*
+
+[*Stackoverflow*](https://stackoverflow.com/) is one of the largest public platforms that people can question & answer about computer programming. It is a community-based space to find and contribute answers to technical questions. Users can get some badges and reputation based on their activities.
+
 ### Our Focus
 
 We believe that one can learn via making problems as well as solving problems. By making problems and explaining their solutions, one can learn what cannot be learned from merely solving problems. Unlike the competitors mentioned above, where problems are brought from outside sources, we encourage the users to make their own problems.
