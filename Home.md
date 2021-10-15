@@ -59,19 +59,21 @@ We also believe that the reason why learning is so tedious is partly because the
 <br/>
 
 ## Storyboard
-1. Welcome page
-2. Sign up page
-3. Profile page
-4. Problem set search page
-5. Problem set create page
-6. Problem set detail page
-7. Problem set solve page
-8. Problem set edit page
-9. Problem set explanation list page
-10. Problem set write explanation page
-11. Decorate page
-12. Storage page
-13. Store page
+|Page #|Page name|
+|--|---|
+|1 | Welcome page|
+|2 | Sign up page|
+|3 | Profile page|
+|4 | Problem set search page|
+|5 | Problem set create page|
+|6 | Problem set detail page|
+|7 | Problem set solve page|
+|8 | Problem set edit page|
+|9 | Problem set explanation list page|
+|10 | Problem set write explanation page|
+|11 | Decorate page|
+|12 | Storage page|
+|13 | Store page|
 
 ![storyboard_summary](https://user-images.githubusercontent.com/34166218/137546772-992e8269-17a8-4434-a530-2d82289671d0.PNG)
 
@@ -522,40 +524,42 @@ Who want to find buildings in effective way
 <br/>
 
 ## Sprint
-|Progress|Feature #|Feature name|Sprint #|
+|Feature #|Feature name|Sprint #|Progress|
 |---|---|---|---|
-| ![Progress](https://progress-bar.dev/0/) | F1-1 | Sign in | **Sprint 2** |
-| ![Progress](https://progress-bar.dev/0/) | F2-1 | Sign up | **Sprint 2** |
-| ![Progress](https://progress-bar.dev/0/) | F3-1 | View user profile | **Sprint 2** |
-| ![Progress](https://progress-bar.dev/0/) | F4-1 | Search problem sets | **Sprint 3** |
-| ![Progress](https://progress-bar.dev/0/) | F5-1 | Make problem set | **Sprint 3** |
-| ![Progress](https://progress-bar.dev/0/) | F6-1 | View each problem set | **Sprint 3** |
-| ![Progress](https://progress-bar.dev/0/) | F7-1 | Solving problem | **Sprint 3** |
-| ![Progress](https://progress-bar.dev/0/) | F7-2 | Back to problem detail page | **Sprint 3** |
-| ![Progress](https://progress-bar.dev/0/) | F8-1 | Edit problem sets | **Sprint 4** |
-| ![Progress](https://progress-bar.dev/0/) | F9-1 | Show explanation list | **Sprint 4** |
-| ![Progress](https://progress-bar.dev/0/) | F9-2 | Sort explanations | **Sprint 4** |
-| ![Progress](https://progress-bar.dev/0/) | F9-3 | Recommend explanation | **Sprint 4** |
-| ![Progress](https://progress-bar.dev/0/) | F9-4 | Back to problem detail page | **Sprint 4** |
-| ![Progress](https://progress-bar.dev/0/) | F10-1 | Write explanation | **Sprint 4** |
-| ![Progress](https://progress-bar.dev/0/) | F10-2 | Back to problem detail page | **Sprint 4** |
-| ![Progress](https://progress-bar.dev/0/) | F11-1 | Go to decorate page | **Sprint 5** |
-| ![Progress](https://progress-bar.dev/0/) | F12-1 | Place a building | **Sprint 5** |
-| ![Progress](https://progress-bar.dev/0/) | F12-2 | Search buildings in storage | **Sprint 5** |
-| ![Progress](https://progress-bar.dev/0/) | F13-1 | Go to store page | **Sprint 5** |
-| ![Progress](https://progress-bar.dev/0/) | F13-2 | Buy building | **Sprint 5** |
-| ![Progress](https://progress-bar.dev/0/) | F13-3 | Search buildings in store | **Sprint 5** |
+| F1-1 | Sign in | **Sprint 2** | ![Progress](https://progress-bar.dev/0/) |
+| F2-1 | Sign up | **Sprint 2** | ![Progress](https://progress-bar.dev/0/) |
+| F3-1 | View user profile | **Sprint 2** | ![Progress](https://progress-bar.dev/0/) |
+| F4-1 | Search problem sets | **Sprint 3** | ![Progress](https://progress-bar.dev/0/) |
+| F5-1 | Make problem set | **Sprint 3** | ![Progress](https://progress-bar.dev/0/) |
+| F6-1 | View each problem set | **Sprint 3** | ![Progress](https://progress-bar.dev/0/) |
+| F7-1 | Solving problem | **Sprint 3** | ![Progress](https://progress-bar.dev/0/) |
+| F7-2 | Back to problem detail page | **Sprint 3** | ![Progress](https://progress-bar.dev/0/) |
+| F8-1 | Edit problem sets | **Sprint 4** | ![Progress](https://progress-bar.dev/0/) |
+| F9-1 | Show explanation list | **Sprint 4** | ![Progress](https://progress-bar.dev/0/) |
+| F9-2 | Sort explanations | **Sprint 4** | ![Progress](https://progress-bar.dev/0/) |
+| F9-3 | Recommend explanation | **Sprint 4** | ![Progress](https://progress-bar.dev/0/) |
+| F9-4 | Back to problem detail page | **Sprint 4** | ![Progress](https://progress-bar.dev/0/) |
+| F10-1 | Write explanation | **Sprint 4** | ![Progress](https://progress-bar.dev/0/) |
+| F10-2 | Back to problem detail page | **Sprint 4** | ![Progress](https://progress-bar.dev/0/) |
+| F11-1 | Go to decorate page | **Sprint 5** | ![Progress](https://progress-bar.dev/0/) |
+| F12-1 | Place a building | **Sprint 5** | ![Progress](https://progress-bar.dev/0/) |
+| F12-2 | Search buildings in storage | **Sprint 5** | ![Progress](https://progress-bar.dev/0/) |
+| F13-1 | Go to store page | **Sprint 5** | ![Progress](https://progress-bar.dev/0/) |
+| F13-2 | Buy building | **Sprint 5** | ![Progress](https://progress-bar.dev/0/) |
+| F13-3 | Search buildings in store | **Sprint 5** | ![Progress](https://progress-bar.dev/0/) |
 
 <br/>
 <br/>
 <br/>
 
 ## User Interface Requirements
-
-[swpp2021-team13-User Interface Requirements.drawio](https://app.diagrams.net/#G1HSn1YNFDNVuT6Ec7wFJ6UxW-gtCcHiV6)
+Entire user interface requirements can be found on [swpp2021-team13-User Interface Requirements.drawio](https://app.diagrams.net/#G1HSn1YNFDNVuT6Ec7wFJ6UxW-gtCcHiV6)
+![user interface requirements](https://user-images.githubusercontent.com/34166218/137554341-c5299a62-adbe-4cd2-b3f4-24b61d659e51.PNG)
+![1  Welcome page](https://user-images.githubusercontent.com/34166218/137554551-bfb58ef4-62c1-42f1-a755-fbcf18e9cb86.PNG)
+![2  Sign up page](https://user-images.githubusercontent.com/34166218/137553657-983340e2-5fd7-408d-b679-a0dfe3517f95.PNG)
+![3  Profile page](https://user-images.githubusercontent.com/34166218/137553652-307082e5-f905-4adb-be3e-93a5aa3dd85e.PNG)
 
 <br/>
 <br/>
 <br/>
-
 
