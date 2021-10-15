@@ -104,14 +104,14 @@ View user profile
 Users who want to get information about themselves
 #### Scenario
 1. Accessing the profile page
-  1. Assume that the user is signed in and in an arbitrary page.
-  2. On the navigation bar of the page, the user can find a button whose label contains their username.
-  3. When the user clicks the button, a drop-down menu appears, and the user can find "view profile" button.
-  4. When the user clicks the "view profile" button, the user is directed to their profile page.
+   1. Assume that the user is signed in and in an arbitrary page.
+   2. On the navigation bar of the page, the user can find a button whose label contains their username.
+   3. When the user clicks the button, a drop-down menu appears, and the user can find "view profile" button.
+   4. When the user clicks the "view profile" button, the user is directed to their profile page.
 2. Viewing the summary of the user profile
-  1. The profile page consists of one or more tabs. When the user accesses a profile page, the default tab they see is the summary tab.
-  2. On the upper part of the page, user can see their username and email. The user can also find their introduction, which is a text describing the user, if they have written it.
-  3. Below the username, email, and introduction, there is a button labeled "edit introduction", or "write an introduction" if the user does not have an introduction. When the user clicks it, an input text box appears where the introduction should have been, and two buttons labeled "save" and "cancel" appears where "edit introduction" button was. Then, the user can modify the introduction and either save the change or cancel the modification and roll back to previous introduction.
+   1. The profile page consists of one or more tabs. When the user accesses a profile page, the default tab they see is the summary tab.
+   2. On the upper part of the page, user can see their username and email. The user can also find their introduction, which is a text describing the user, if they have written it.
+   3. Below the username, email, and introduction, there is a button labeled "edit introduction", or "write an introduction" if the user does not have an introduction. When the user clicks it, an input text box appears where the introduction should have been, and two buttons labeled "save" and "cancel" appears where "edit introduction" button was. Then, the user can modify the introduction and either save the change or cancel the modification and roll back to previous introduction.
 
 #### Feature
     make problem set (problem & solution)
