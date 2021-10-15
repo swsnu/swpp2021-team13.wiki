@@ -109,7 +109,7 @@ Users first come in to ProbLoom.
 ## 2. Sign up page
 
 #### Feature
-F2-1.sign up
+F2-1. Sign up
 
 #### Actors
 Users who want to sign up (create an account) ProbLoom.
@@ -397,6 +397,7 @@ Among correct answer, who want to write detailed explanation of problems
    - 3.1 If input is not empty, change current page to explanation list page.
    - 3.2 If input is empty, there is no change.
 
+<br/>
 #### Feature
 F10-2. Back to problem detail page
 
@@ -516,27 +517,32 @@ Who want to find buildings in effective way
 ## Sprint
 |Progress|Feature #|Feature name|Sprint #|
 |---|---|---|---|
-| | F1-1 | Sign up | **Sprint 2** |
-| | Sign in | **Sprint 2** |
-| | View user profile | **Sprint 2** |
-| | Make problem set | **Sprint 3** |
-| | Search problem sets | **Sprint 3** |
-| | View each problem set | **Sprint 3** |
-| | Edit problem sets | **Sprint 3** |
-| | Solving problem | **Sprint 3** |
-| | Back to problem detail page | **Sprint 3** |
-| | Write explanation | **Sprint 4** |
-| | Back to problem detail page | **Sprint 4** |
-| | Show explanation list | **Sprint 4** |
-| | Sort explanations | **Sprint 4** |
-| | Recommend explanation | **Sprint 4** |
-| | Back to problem detail page | **Sprint 4** |
-| | Go to decorate page | **Sprint 5** |
-| | Place a building | **Sprint 5** |
-| | Search buildings in storage | **Sprint 5** |
-| | Go to store page | **Sprint 5** |
-| | Buy building | **Sprint 5** |
-| | Search buildings in store | **Sprint 5** |
+| | F1-1 | Sign in | **Sprint 2** |
+| | F2-1 | Sign up | **Sprint 2** |
+| | F3-1 | View user profile | **Sprint 2** |
+
+| | F4-1 | Search problem sets | **Sprint 3** |
+| | F5-1 | Make problem set | **Sprint 3** |
+| | F6-1 | View each problem set | **Sprint 3** |
+| | F7-1 | Solving problem | **Sprint 3** |
+| | F7-2 | Back to problem detail page | **Sprint 4** |
+
+| | F8-1 | Edit problem sets | **Sprint 3** |
+| | F9-1 | Show explanation list | **Sprint 4** |
+| | F9-2 | Sort explanations | **Sprint 4** |
+| | F9-3 | Recommend explanation | **Sprint 4** |
+| | F9-4 | Back to problem detail page | **Sprint 3** |
+
+| | F10-1 | Write explanation | **Sprint 4** |
+| | F10-2 | Back to problem detail page | **Sprint 4** |
+
+
+| | F11-1 | Go to decorate page | **Sprint 5** |
+| | F12-1 | Place a building | **Sprint 5** |
+| | F12-1 | Search buildings in storage | **Sprint 5** |
+| | F2-1 | Go to store page | **Sprint 5** |
+| | F2-1 | Buy building | **Sprint 5** |
+| | F2-1 | Search buildings in store | **Sprint 5** |
 
 <br/>
 <br/>
