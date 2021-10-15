@@ -398,6 +398,7 @@ Among correct answer, who want to write detailed explanation of problems
    - 3.2 If input is empty, there is no change.
 
 <br/>
+
 #### Feature
 F10-2. Back to problem detail page
 
@@ -450,6 +451,8 @@ Who want to place buildings
 3. If any building selected by clicking, storage window disappear and return to original [11. Decorate page] with grid.
 4. Building is added to city in proper place after clicking empty space of grid.
 
+<br/>
+
 #### Feature
 F12-2. Search buildings in storage
 
@@ -481,6 +484,8 @@ Who want to go to store page
 #### Acceptance Test
 1. Clicking 'store' button changes current page to [13. Store page].
 
+<br/>
+
 #### Feature
 F13-2. Buy building
 
@@ -496,6 +501,8 @@ Who want to buy some buildings to decorate your city
 #### Acceptance
 1. Clicking page button return maximum 8 buildings it contains.
 2. if any building selected by clicking and purchase is confirmed, make sure reducing the proper amount of user's money and new building added to storage.
+
+<br/>
 
 #### Feature
 F13-3. Search buildings in store
@@ -517,32 +524,27 @@ Who want to find buildings in effective way
 ## Sprint
 |Progress|Feature #|Feature name|Sprint #|
 |---|---|---|---|
-| | F1-1 | Sign in | **Sprint 2** |
-| | F2-1 | Sign up | **Sprint 2** |
-| | F3-1 | View user profile | **Sprint 2** |
-
-| | F4-1 | Search problem sets | **Sprint 3** |
-| | F5-1 | Make problem set | **Sprint 3** |
-| | F6-1 | View each problem set | **Sprint 3** |
-| | F7-1 | Solving problem | **Sprint 3** |
-| | F7-2 | Back to problem detail page | **Sprint 4** |
-
-| | F8-1 | Edit problem sets | **Sprint 3** |
-| | F9-1 | Show explanation list | **Sprint 4** |
-| | F9-2 | Sort explanations | **Sprint 4** |
-| | F9-3 | Recommend explanation | **Sprint 4** |
-| | F9-4 | Back to problem detail page | **Sprint 3** |
-
-| | F10-1 | Write explanation | **Sprint 4** |
-| | F10-2 | Back to problem detail page | **Sprint 4** |
-
-
-| | F11-1 | Go to decorate page | **Sprint 5** |
-| | F12-1 | Place a building | **Sprint 5** |
-| | F12-1 | Search buildings in storage | **Sprint 5** |
-| | F2-1 | Go to store page | **Sprint 5** |
-| | F2-1 | Buy building | **Sprint 5** |
-| | F2-1 | Search buildings in store | **Sprint 5** |
+| ![Progress](https://progress-bar.dev/0/) | F1-1 | Sign in | **Sprint 2** |
+| ![Progress](https://progress-bar.dev/0/) | F2-1 | Sign up | **Sprint 2** |
+| ![Progress](https://progress-bar.dev/0/) | F3-1 | View user profile | **Sprint 2** |
+| ![Progress](https://progress-bar.dev/0/) | F4-1 | Search problem sets | **Sprint 3** |
+| ![Progress](https://progress-bar.dev/0/) | F5-1 | Make problem set | **Sprint 3** |
+| ![Progress](https://progress-bar.dev/0/) | F6-1 | View each problem set | **Sprint 3** |
+| ![Progress](https://progress-bar.dev/0/) | F7-1 | Solving problem | **Sprint 3** |
+| ![Progress](https://progress-bar.dev/0/) | F7-2 | Back to problem detail page | **Sprint 3** |
+| ![Progress](https://progress-bar.dev/0/) | F8-1 | Edit problem sets | **Sprint 4** |
+| ![Progress](https://progress-bar.dev/0/) | F9-1 | Show explanation list | **Sprint 4** |
+| ![Progress](https://progress-bar.dev/0/) | F9-2 | Sort explanations | **Sprint 4** |
+| ![Progress](https://progress-bar.dev/0/) | F9-3 | Recommend explanation | **Sprint 4** |
+| ![Progress](https://progress-bar.dev/0/) | F9-4 | Back to problem detail page | **Sprint 4** |
+| ![Progress](https://progress-bar.dev/0/) | F10-1 | Write explanation | **Sprint 4** |
+| ![Progress](https://progress-bar.dev/0/) | F10-2 | Back to problem detail page | **Sprint 4** |
+| ![Progress](https://progress-bar.dev/0/) | F11-1 | Go to decorate page | **Sprint 5** |
+| ![Progress](https://progress-bar.dev/0/) | F12-1 | Place a building | **Sprint 5** |
+| ![Progress](https://progress-bar.dev/0/) | F12-2 | Search buildings in storage | **Sprint 5** |
+| ![Progress](https://progress-bar.dev/0/) | F13-1 | Go to store page | **Sprint 5** |
+| ![Progress](https://progress-bar.dev/0/) | F13-2 | Buy building | **Sprint 5** |
+| ![Progress](https://progress-bar.dev/0/) | F13-3 | Search buildings in store | **Sprint 5** |
 
 <br/>
 <br/>
