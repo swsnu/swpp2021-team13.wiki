@@ -4,7 +4,7 @@
 
 ### Document Revision History
 
-       Rev. 1.0 2021-10-XX – initial version
+- Rev. 1.0 2021-10-XX – initial version
 
 ### Team Information
 |Name|Student_ID|Github_ID|
@@ -20,7 +20,7 @@
 
 ## Abstract
 
- Studying is very important in life, but a lot of people also think it is such a burden. Here, ProbLoom can help you. ProbLoom is an educational web service that helps self-directed learning. Don’t be bored, have fun. Create your own problem sets for various fields of study and add your solution. When you finish studying, you can solve your own problem sets to check the level of understanding. You can also share your problem set with others. Tag your problem with suitable fields such as history, language, mathematics, science, and so on. If you 'open' the problem set, other people can solve your problem set. Of course, you can also solve other people's 'open' problem sets, too. You can make comments to each problem set and this will help you discuss with others. Enjoy and motivate yourself with our unique rewarding system. You will get some points by solving problems correctly. You can get unique badges according to your achievements and you can check them on your profile. You can also decorate your profile with various items in our item store. Through ProbLoom, you will be able to actively study like playing a game.
+Studying is very important in life, but a lot of people also think it is such a burden. Here, ProbLoom can help you. ProbLoom is an educational web service that helps self-directed learning. Don’t be bored, have fun. Create your own problem sets for various fields of study and add your solution. When you finish studying, you can solve your own problem sets to check the level of understanding. You can also share your problem set with others. Tag your problem with suitable fields such as history, language, mathematics, science, and so on. If you 'open' the problem set, other people can solve your problem set. Of course, you can also solve other people's 'open' problem sets, too. You can make comments to each problem set and this will help you discuss with others. Enjoy and motivate yourself with our unique rewarding system. You will get some points by solving problems correctly. You can get unique badges according to your achievements and you can check them on your profile. You can also decorate your profile with various items in our item store. Through ProbLoom, you will be able to actively study like playing a game.
 
 <br/>
 <br/>
@@ -28,12 +28,12 @@
 
 ## Customer
 
-Learning is generally considered as an activity which involves consistent and tedious effort. On many occasions, people ambitiously decide to learn something they want, only to find themselves giving up with various reasons. *ProbLoom* can be used by all people who want to learn new subjects by making and solving problems. However, we specifically target people who are also trying other studying methods, with little or no effect.
+Learning is generally considered as an activity which involves consistent and tedious effort. On many occasions, people ambitiously decide to learn something they want, only to find themselves giving up with various reasons. ProbLoom can be used by all people who want to learn new subjects by making and solving problems. However, we specifically target people who are also trying other studying methods, with little or no effect.
 
 
 ## Competitive Landscape
 
-There are several services in the market where people can share and solve problems. However, they mostly focus on solving existing problems. In this section, we provide examples of such services. Then we show how *ProbLoom* is intended to be different from those services.
+There are several services in the market where people can share and solve problems. However, they mostly focus on solving existing problems. In this section, we provide examples of such services. Then we show how ProbLoom is intended to be different from those services.
 
 ### *QANDA*
 
@@ -41,7 +41,7 @@ There are several services in the market where people can share and solve proble
 
 ### *Chegg*
 
-[*Chegg*](https://www.chegg.com) originally started as a textbook rental platform, but it is now more known with their knowledge base of solutions to college textbook problems. With a monthly fee, students can subscribe to their service which gives access to their database of textbook solutions. Subscribers can also submit questions which are answered by fellow users. Their services primarily focus on problems from college textbooks and homeworks.
+[*Chegg*](https://www.chegg.com) originally started as a textbook rental platform, but it is now more known with their knowledge base of solutions to college textbook problems. With a monthly fee, students can subscribe to their service which gives access to their database of textbook solutions. Subscribers can also submit questions which are answered by fellow users. Their services primarily focus on problems from college textbooks and assignments.
 
 ### *Stackoverflow*
 
@@ -106,12 +106,12 @@ Users who want to get information about themselves
 1. Accessing the profile page
    1. Assume that the user is signed in and in an arbitrary page.
    2. On the navigation bar of the page, the user can find a button whose label contains their username.
-   3. When the user clicks the button, a drop-down menu appears, and the user can find "view profile" button.
-   4. When the user clicks the "view profile" button, the user is directed to their profile page.
+   3. When the user clicks the button, a drop-down menu appears, and the user can find 'view profile' button.
+   4. When the user clicks the 'view profile' button, the user is directed to their profile page.
 2. Viewing the summary of the user profile
    1. The profile page consists of one or more tabs. When the user accesses a profile page, the default tab they see is the summary tab.
    2. On the upper part of the page, user can see their username and email. The user can also find their introduction, which is a text describing the user, if they have written it.
-   3. Below the username, email, and introduction, there is a button labeled "edit introduction", or "write an introduction" if the user does not have an introduction. When the user clicks it, an input text box appears where the introduction should have been, and two buttons labeled "save" and "cancel" appears where "edit introduction" button was. Then, the user can modify the introduction and either save the change or cancel the modification and roll back to previous introduction.
+   3. Below the username, email, and introduction, there is a button labeled 'edit introduction', or 'write an introduction' if the user does not have an introduction. When the user clicks it, an input text box appears where the introduction should have been, and two buttons labeled 'save" and "cancel' appears where 'edit introduction' button was. Then, the user can modify the introduction and either save the change or cancel the modification and roll back to previous introduction.
 
 #### Feature
     make problem set (problem & solution)
@@ -183,21 +183,21 @@ who want to try problems
 #### Scenario
 1. At the problem detail page, clicking 'solve problem' button makes the user move to solve problem page,
 2. With content of problem shown, area to answer appears, which depends on the type of the problem. 
-  - 2.1 Some options appear if it is a multiple choice problem. Choose answer and click it.
-  - 2.2 Input area appears if it is a subjective problem. Write answer in input.
+   - 2.1 Some options appear if it is a multiple choice problem. Choose answer and click it.
+   - 2.2 Input area appears if it is a subjective problem. Write answer in input.
 3. Clicked 'submit' button, result will be shown by alert according to whether the answer is right or not. At the same time, user returns to problem detail page.
 #### Acceptance Test
 1. Clicking 'solve problem' button changes current page to solve problem page
 2. If the problem type is multiple choice, multiple buttons appear.
 3. If the problem type is subjective, input area appears.
-4. Clicking 'submit' button changes currnet page to problem detail page of proper problem.
+4. Clicking 'submit' button changes current page to problem detail page of proper problem.
 5. With right answer, state of the problem for user changes to 'correct'.
 6. With wrong answer, state of the problem for user changes to 'fail' if and only if the state was 'unsolved'.
 
 #### Feature
- back to problem detail page
+back to problem detail page
 #### Actor
- who want to suspend solving problem.
+who want to suspend solving problem.
 #### Scenario
 1. At solve problem page, clicking 'back to problem detail page' button makes the user move to problem detail page.
 #### Acceptance Test
@@ -212,13 +212,13 @@ Among correct answer, who want to write detailed explanation of problems
 2. At problem detail page, clicking 'write explanation' button makes the user move to explain problem page.
 3. Appeared content of the problem, input area is given.
 4. Clicking 'submit' button makes alert that is 'Submit successful' unless the input is empty. At the same time, user is moved to explanation list page.
-  - 4.1 If the input is empty, 'Empty explanation cannot be submitted' appears, and there is no change in current change.
+   - 4.1 If the input is empty, 'Empty explanation cannot be submitted' appears, and there is no change in current change.
 #### Acceptance Test
 1. If problem state for user is not correct, 'write explanation' button is disabled.
 2. Clicking 'write explanation' button changes current page to explain problem page.
 3. If 'submit' button clicked, check content of input.
-  - 3.1 If input is not empty, change current page to explanation list page.
-  - 3.2 If input is empty, there is no change.
+   - 3.1 If input is not empty, change current page to explanation list page.
+   - 3.2 If input is empty, there is no change.
 
 #### Feature
 back to problem detail page
@@ -229,10 +229,10 @@ who want to suspend writing explanation for problem.
 #### Acceptance Test
 1. Clicking 'back to problem detail page' button changes current page to problem detail page.
 
-#### Feture
- show explanation list
+#### Feature
+show explanation list
 #### Actor
- who wants more detailed explanation or opinions.
+who wants more detailed explanation or opinions.
 #### Scenario
 1. Unless user get 'correct' for the problem, 'explanation list' button do not appear.
 2. At problem detail page, clicking 'explanation list' button makes the user move to explanation list page.
@@ -246,31 +246,31 @@ sort explanations
 who wants to find meaningful explanations.
 #### Scenario
 1. At explanation list page, user can sort explanations by clicking buttons. There are two buttons which are 'latest' and 'recommendation'.(default order: latest)
-  - 1.1 Clicking 'latest' button sort explanations by latest.
-  - 1.2 Clicking 'recommendation' button sort explanations in descending order by number of recommendations.
+   - 1.1 Clicking 'latest' button sort explanations by latest.
+   - 1.2 Clicking 'recommendation' button sort explanations in descending order by number of recommendations.
 #### Acceptance Test
 1. If 'latest' button clicked, make sure that the later one is more in front.
-2. If 'recommendation' button clicked, make sure that the one with more recommandations is more in front.
+2. If 'recommendation' button clicked, make sure that the one with more recommendations is more in front.
 
 #### Feature
 recommend explanation
 #### Actor
- who wants to recommend explanations
+who wants to recommend explanations
 #### Scenario
-1. Clicking 'recommend' button at top of each explanation makes number of recommandations of the explanation increase by 1.
-2. Clicked 'recommend' button, 'cancel recommedation' button replaces it.
-3. Clicking 'cancel recommendation' button makes number of recommandations of the explanation decrease by 1.
+1. Clicking 'recommend' button at top of each explanation makes number of recommendations of the explanation increase by 1.
+2. Clicked 'recommend' button, 'cancel recommendation' button replaces it.
+3. Clicking 'cancel recommendation' button makes number of recommendations of the explanation decrease by 1.
 4. Clicked 'cancel recommendation' button, 'recommend' button replace it.
 #### Acceptance Test
 1. Find number of recommendations increase by 1 when 'recommend' button clicked.
-2. Find 'recommend button disappears and 'cancel recommendation' appears after clicking 'recommand' button.
+2. Find 'recommend button disappears and 'cancel recommendation' appears after clicking 'recommend' button.
 3. Find number of recommendations decrease by 1 when 'cancel recommendation' button clicked.
 4. Find 'recommend' button appears and 'cancel recommendation' disappears after clicking 'cancel recommendation' button.
 
 #### Feature
- back to problem detail page
+back to problem detail page
 #### Actor
- who want to return to problem detail page.
+who want to return to problem detail page.
 #### Scenario
 1. At explanation list page, clicking 'back to problem detail page' button makes the user move to problem detail page.
 #### Acceptance Test
@@ -279,7 +279,7 @@ recommend explanation
 #### Feature
 go to decorate page
 #### Actor
- who want to go to decorate page.
+who want to go to decorate page.
 #### Scenario
 1. At any page, clicking 'decorate page' button makes the user move to decorate page. Decorate page contain appearance of user's city.
 #### Acceptance Test
@@ -299,50 +299,50 @@ who want to place buildings
 1. If 'storage' button clicked, new window with storage appears
 2. Clicking page button return 8 buildings it contains.
 3. if any building selected by clicking, storage window disappear and return to original city window with grid.
-4, Building is added to city in proper place after clicking empty space of grid.
+4. Building is added to city in proper place after clicking empty space of grid.
 
 #### Feature
- search buildings in storage
+search buildings in storage
 #### Actor
- who want to find buildings in effective way
+who want to find buildings in effective way
 #### Scenario
-1. At storage, there are two buttons at top of the window, 'latest' and 'alphabetical'.(Defualt: latest)
-  - 1.1 Clicking 'latest' button sort buildings by latest.
-  - 1.2 Clicking 'alphabetical' button sort buildings in alphabetical order.
+1. At storage, there are two buttons at top of the window, 'latest' and 'alphabetical'. (Default: latest)
+   - 1.1 Clicking 'latest' button sort buildings by latest.
+   - 1.2 Clicking 'alphabetical' button sort buildings in alphabetical order.
 #### Acceptance Test
 1. If 'latest' button clicked, make sure that the later one is more in front.
 2. If 'alphabetical' button clicked, make sure that they are sorted properly.
 
 #### Feature
- go to store page
+go to store page
 #### Actor
- who want to go to store page.
+who want to go to store page.
 #### Scenario
 1. At storage page, clicking 'storage page' button makes the user move to store page.
 #### Acceptance Test
 1. Clicking 'store' button changes current page to store page.
 
 #### Feature
- buy building
+buy building
 #### Actor
- who want to buy some buildings to decorate your city
+who want to buy some buildings to decorate your city
 #### Scenario
 1. At store, there are page buttons. Default page is 1. There are maximum 8 buildings for each page. Clicking each page button show buildings in each page.
-2. If user click any building, comfirm appear.
-  - 2.1 If user confirm, selected buiding is added to user's storage and user's money decrease.
-  - 2.2 If user do not confirm, nothing changes.
+2. If user click any building, confirm appear.
+   - 2.1 If user confirm, selected building is added to user's storage and user's money decrease.
+   - 2.2 If user do not confirm, nothing changes.
 #### Acceptance
 1. Clicking page button return maximum 8 buildings it contains.
-2. if any building selected by clicking and purchase is confirmed, make sure reducing the proper amount of user's moeny and new building added to storage.
+2. if any building selected by clicking and purchase is confirmed, make sure reducing the proper amount of user's money and new building added to storage.
 
 #### Feature
 search buildings in store
 #### Actor
 who want to find buildings in effective way
 #### Scenario
-1. At store, there are two buttons at top of the window, 'latest' and 'alphabetical'.(Defualt: latest)
-  - 1.1 Clicking 'latest' button sort buildings by latest.
-  - 1.2 Clicking 'alphabetical' button sort buildings in alphabetical order.
+1. At store, there are two buttons at top of the window, 'latest' and 'alphabetical'. (Default: latest)
+   - 1.1 Clicking 'latest' button sort buildings by latest.
+   - 1.2 Clicking 'alphabetical' button sort buildings in alphabetical order.
 #### Acceptance Test
 1. If 'latest' button clicked, make sure that the later one is more in front.
 2. If 'alphabetical' button clicked, make sure that they are sorted properly.
@@ -352,24 +352,24 @@ who want to find buildings in effective way
 - [ ] Sign up &ndash; **Sprint 2**
 - [ ] Sign in &ndash; **Sprint 2**
 - [ ] View user profile &ndash; **Sprint 2**
-- [ ] Make problem set
-- [ ] Search problem sets
-- [ ] View each problem set
-- [ ] Edit problem sets
-- [ ] Solving problem
-- [ ] Back to problem detail page
-- [ ] Write explanation
-- [ ] Back to problem detail page
-- [ ] Show explanation list
-- [ ] Sort explanations
-- [ ] Recommend explanation
-- [ ] Back to problem detail page
-- [ ] Go to decorate page
-- [ ] Place a building
-- [ ] Search buildings in storage
-- [ ] Go to store page
-- [ ] Buy building
-- [ ] Search buildings in store
+- [ ] Make problem set &ndash; **Sprint 3**
+- [ ] Search problem sets &ndash; **Sprint 3**
+- [ ] View each problem set &ndash; **Sprint 3**
+- [ ] Edit problem sets &ndash; **Sprint 3**
+- [ ] Solving problem &ndash; **Sprint 3**
+- [ ] Back to problem detail page &ndash; **Sprint 3**
+- [ ] Write explanation &ndash; **Sprint 4**
+- [ ] Back to problem detail page &ndash; **Sprint 4**
+- [ ] Show explanation list &ndash; **Sprint 4**
+- [ ] Sort explanations &ndash; **Sprint 4**
+- [ ] Recommend explanation &ndash; **Sprint 4**
+- [ ] Back to problem detail page &ndash; **Sprint 4**
+- [ ] Go to decorate page &ndash; **Sprint 5**
+- [ ] Place a building &ndash; **Sprint 5**
+- [ ] Search buildings in storage &ndash; **Sprint 5**
+- [ ] Go to store page &ndash; **Sprint 5**
+- [ ] Buy building &ndash; **Sprint 5**
+- [ ] Search buildings in store &ndash; **Sprint 5**
 
 <br/>
 <br/>
@@ -383,7 +383,7 @@ who want to find buildings in effective way
 <br/>
 <br/>
 
-**Requirements grading guidelines:**<br />
+**Requirements grading guidelines:**<br/>
 These are the grading guidelines that staff will use to evaluate your document.
 
 
