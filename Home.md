@@ -112,6 +112,30 @@ Users who want to get information about themselves
    1. The profile page consists of one or more tabs. When the user accesses a profile page, the default tab they see is the summary tab.
    2. On the upper part of the page, user can see their username and email. The user can also find their introduction, which is a text describing the user, if they have written it.
    3. Below the username, email, and introduction, there is a button labeled 'edit introduction', or 'write an introduction' if the user does not have an introduction. When the user clicks it, an input text box appears where the introduction should have been, and two buttons labeled 'save" and "cancel' appears where 'edit introduction' button was. Then, the user can modify the introduction and either save the change or cancel the modification and roll back to previous introduction.
+#### Acceptance Tests
+1. - Given the user is in 'problem set list page',
+   - When the user finds their username in the navigation bar and clicks it,
+   - And the user finds 'view profile' button and clicks it,
+   - The user should see the text 'summary'.
+   - Below 'summary', the user should see their username and email.
+2. - Given the user is in summary tab and have written an introduction,
+   - The user should see the introduction they have written.
+   - Below the introduction, the user should see the button named 'edit introduction'.
+   - When the user clicks the button,
+   - The user should see a input text box filled with the introduction they have written.
+3. - Given the user is in summary tab and have not written an introduction,
+   - The user should see a button labeled 'write an introduction'.
+   - When the user clicks the button,
+   - The user should see an empty input text box.
+4. - Given the user is in summary tab and clicked 'edit introduction' or 'write an introduction' button,
+   - When the user writes a new introduction,
+   - And the user clicks a button labeled 'save',
+   - The user should see the text they have written.
+5. - Given the user is in summary tab and clicked 'edit introduction' or 'write an introduction' button,
+   - When the user writes a new introduction,
+   - And the user clicks a button labeled 'cancel',
+   - The user should not see the text they have written.
+   - If the user was editing the introduction, the user should see the previous introduction.
 
 #### Feature
     make problem set (problem & solution)
