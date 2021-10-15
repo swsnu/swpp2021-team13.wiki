@@ -332,6 +332,30 @@ who want to find buildings in effective way
 1. If 'latest' button clicked, make sure that the later one is more in front.
 2. If 'alphabetical' button clicked, make sure that they are sorted properly.
 
+## Sprint
+
+- [ ] Sign up &ndash; **Sprint 2**
+- [ ] Sign in &ndash; **Sprint 2**
+- [ ] View user profile &ndash; **Sprint 2**
+- [ ] Make problem set
+- [ ] Search problem sets
+- [ ] View each problem set
+- [ ] Edit problem sets
+- [ ] Solving problem
+- [ ] Back to problem detail page
+- [ ] Write explanation
+- [ ] Back to problem detail page
+- [ ] Show explanation list
+- [ ] Sort explanations
+- [ ] Recommend explanation
+- [ ] Back to problem detail page
+- [ ] Go to decorate page
+- [ ] Place a building
+- [ ] Search buildings in storage
+- [ ] Go to store page
+- [ ] Buy building
+- [ ] Search buildings in store
+
 <br/>
 <br/>
 <br/>
