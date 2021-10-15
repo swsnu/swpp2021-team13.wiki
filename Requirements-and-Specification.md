@@ -344,13 +344,13 @@ Problem solver who wants more detailed explanation or opinions, or problem creat
 
 #### Acceptance Test
 
-1. If 'latest' button clicked, make sure that the later one is more in front.
-2. If 'recommendations' button clicked, make sure that the one with more recommendations is more in front.
-
-1. If problem state for user is not correct, 'Explanations' button is disabled.
-2. Clicking 'Explanations' button changes current page to 'Problem set explanation list' page.
-
-1. Clicking 'back' button changes current page to 'Problem set detail' page.
+1. - When user is changing the sorting order of explanations,
+   - If 'latest' button clicked, make sure that the later one is more in front.
+   - If 'recommendations' button clicked, make sure that the one with more recommendations is more in front.
+2. - Clicking 'back' button should change current page to 'Problem set detail' page.
+3. - When user tries to see the list of explanation of a problem set,
+   - If problem state for user is not correct, 'Explanations' button is disabled.
+   - Clicking 'Explanations' button changes current page to 'Problem set explanation list' page.
 
 
 ### Feature 9-2. Recommend explanation
@@ -365,6 +365,13 @@ Problem solver or problem creator who wants to recommend explanations
 2. The user can find a 'recommend' button at the top of each explanation.
 3. When the user clicks 'recommend' button of an explanation, its number of recommendations increase by 1. Also, the 'recommend' button is replaced by 'cancel recommendation' button.
 4. When the user clicks 'cancel recommendation' button of an explanation, its number of recommendations decrease by 1. Also, the 'cancel recommendation' button is replaced by 'recommend' button.
+
+#### Acceptance Test
+
+1. Find number of recommendations increase by 1 when 'recommend' button clicked.
+2. Find 'recommend button disappears and 'cancel recommendation' appears after clicking 'recommend' button.
+3. Find number of recommendations decrease by 1 when 'cancel recommendation' button clicked.
+4. Find 'recommend' button appears and 'cancel recommendation' disappears after clicking 'cancel recommendation' button.
 
 
 ## 10. Problem set write explanation page
@@ -388,17 +395,11 @@ Problem solver or problem creator who want to write a detailed explanation about
 #### Acceptance Test
 
 1. If problem state for user is not correct, 'write an explanation' button is disabled.
-2. Clicking 'write an explanation' button changes current page to 'explain' problem page.
+2. Clicking 'write an explanation' button changes current page to 'Problem set explanation list' page.
 3. If 'submit' button clicked, check content of input.
    1. If input is not empty, change current page to 'Problem set explanation list' page.
    2. If input is empty, there is no change.
-
-#### Acceptance Test
-
-1. Find number of recommendations increase by 1 when 'recommend' button clicked.
-2. Find 'recommend button disappears and 'cancel recommendation' appears after clicking 'recommend' button.
-3. Find number of recommendations decrease by 1 when 'cancel recommendation' button clicked.
-4. Find 'recommend' button appears and 'cancel recommendation' disappears after clicking 'cancel recommendation' button.
+4. Clicking 'back' button changes current page to 'Problem set explanation page'.
 
 
 ## 11. Decorate page
@@ -443,13 +444,14 @@ Decorator who wants to place buildings they have
 
 #### Acceptance Test
 
-1. If 'storage' button clicked, new window with storage appears.
-2. Clicking page button return 8 buildings it contains.
-3. if any building selected by clicking, storage window disappear and return to original city window with grid.
-4. Building is added to city in proper place after clicking empty space of grid.
-
-1. If 'latest' button clicked, make sure that the later one is more in front.
-2. If 'alphabetical' button clicked, make sure that they are sorted properly.
+1. - Given the user is on 'Decorate' page,
+   - If 'storage' button clicked, new window with storage appears.
+   - Clicking page button return 8 buildings it contains.
+   - If a building is selected by clicking, storage window disappear and return to original city window with grid.
+   - Building is added to city in proper place after clicking empty space of grid.
+2. - When the user is viewing list of buildings,
+   - If 'latest' button clicked, make sure that the later one is more in front.
+   - If 'alphabetical' button clicked, make sure that they are sorted properly.
 
 
 ## 13. Store page
@@ -479,43 +481,36 @@ Decorator who want to buy some buildings to decorate their city
 
 #### Acceptance Test
 
-1. Clicking 'store' button changes current page to 'Store' page.
-
-1. Clicking page button return maximum 8 buildings it contains.
-2. If any building selected by clicking and purchase is confirmed, make sure reducing the proper amount of user's money and new building added to storage.
-
-1. If 'latest' button clicked, make sure that the later one is more in front.
-2. If 'alphabetical' button clicked, make sure that they are sorted properly.
-
+1. - When the user is in 'Storage' page, clicking 'store' button changes current page to 'Store' page.
+2. - Given that the user is in 'Store' page,
+   - Clicking page button should return maximum 8 buildings it contains.
+   - If any building selected by clicking and purchase is confirmed, make sure reducing the proper amount of user's money and new building added to storage.
+3. - When the user is viewing list of buildings,
+   - If 'latest' button clicked, make sure that the later one is more in front.
+   - If 'alphabetical' button clicked, make sure that they are sorted properly.
 
 ## Sprint
 
 |Feature #|Feature name|Sprint #|Progress|
 |---|---|---|---|
-| F1-1 | Sign in | **Sprint 2** | ![Progress](https://progress-bar.dev/0/) |
-| F2-1 | Sign up | **Sprint 2** | ![Progress](https://progress-bar.dev/0/) |
-| F3-1 | View user profile | **Sprint 2** | ![Progress](https://progress-bar.dev/0/) |
-| F4-1 | Search problem sets | **Sprint 3** | ![Progress](https://progress-bar.dev/0/) |
-| F5-1 | Make problem set | **Sprint 3** | ![Progress](https://progress-bar.dev/0/) |
-| F6-1 | View each problem set | **Sprint 3** | ![Progress](https://progress-bar.dev/0/) |
-| F7-1 | Solving problem | **Sprint 3** | ![Progress](https://progress-bar.dev/0/) |
-| F7-2 | Back to problem detail page | **Sprint 3** | ![Progress](https://progress-bar.dev/0/) |
-| F8-1 | Edit problem sets | **Sprint 4** | ![Progress](https://progress-bar.dev/0/) |
-| F9-1 | Show explanation list | **Sprint 4** | ![Progress](https://progress-bar.dev/0/) |
-| F9-2 | Sort explanations | **Sprint 4** | ![Progress](https://progress-bar.dev/0/) |
-| F9-3 | Recommend explanation | **Sprint 4** | ![Progress](https://progress-bar.dev/0/) |
-| F9-4 | Back to problem detail page | **Sprint 4** | ![Progress](https://progress-bar.dev/0/) |
-| F10-1 | Write explanation | **Sprint 4** | ![Progress](https://progress-bar.dev/0/) |
-| F10-2 | Back to problem detail page | **Sprint 4** | ![Progress](https://progress-bar.dev/0/) |
-| F11-1 | Go to decorate page | **Sprint 5** | ![Progress](https://progress-bar.dev/0/) |
-| F12-1 | Place a building | **Sprint 5** | ![Progress](https://progress-bar.dev/0/) |
-| F12-2 | Search buildings in storage | **Sprint 5** | ![Progress](https://progress-bar.dev/0/) |
-| F13-1 | Go to store page | **Sprint 5** | ![Progress](https://progress-bar.dev/0/) |
-| F13-2 | Buy building | **Sprint 5** | ![Progress](https://progress-bar.dev/0/) |
-| F13-3 | Search buildings in store | **Sprint 5** | ![Progress](https://progress-bar.dev/0/) |
+| 1-1 | Sign in | **Sprint 2** | ![Progress](https://progress-bar.dev/0/) |
+| 2-1 | Sign up | **Sprint 2** | ![Progress](https://progress-bar.dev/0/) |
+| 3-1 | View user profile | **Sprint 2** | ![Progress](https://progress-bar.dev/0/) |
+| 4-1 | Search problem sets | **Sprint 3** | ![Progress](https://progress-bar.dev/0/) |
+| 5-1 | Make problem set | **Sprint 3** | ![Progress](https://progress-bar.dev/0/) |
+| 6-1 | View each problem set | **Sprint 3** | ![Progress](https://progress-bar.dev/0/) |
+| 7-1 | Solving problem | **Sprint 3** | ![Progress](https://progress-bar.dev/0/) |
+| 8-1 | Edit problem sets | **Sprint 3** | ![Progress](https://progress-bar.dev/0/) |
+| 9-1 | Show explanation list | **Sprint 4** | ![Progress](https://progress-bar.dev/0/) |
+| 9-2 | Recommend explanation | **Sprint 4** | ![Progress](https://progress-bar.dev/0/) |
+| 10-1 | Write explanation | **Sprint 4** | ![Progress](https://progress-bar.dev/0/) |
+| 11-1 | Go to decorate page | **Sprint 5** | ![Progress](https://progress-bar.dev/0/) |
+| 12-1 | Store buildings in storage | **Sprint 5** | ![Progress](https://progress-bar.dev/0/) |
+| 13-1 | Buy buildings in store | **Sprint 5** | ![Progress](https://progress-bar.dev/0/) |
 
 
 ## User Interface Requirements
+
 Entire user interface requirements can be found on [swpp2021-team13-User Interface Requirements.drawio](https://app.diagrams.net/#G1HSn1YNFDNVuT6Ec7wFJ6UxW-gtCcHiV6)
 ![user interface requirements](https://user-images.githubusercontent.com/34166218/137554341-c5299a62-adbe-4cd2-b3f4-24b61d659e51.PNG)
 ![1  Welcome page](https://user-images.githubusercontent.com/34166218/137554551-bfb58ef4-62c1-42f1-a755-fbcf18e9cb86.PNG)
