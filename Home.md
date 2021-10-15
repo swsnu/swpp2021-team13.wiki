@@ -84,13 +84,16 @@ We also believe that the reason why learning is so tedious is partly because the
 #### ___user stories for the previous sprints and those for the current sprint___
 
 ### 1. Welcome page
+
 #### Feature
 Sign in
+
 #### Scenario
-1. When user first come in, [Welcome page] shows up. 
+1. When user first come in, [1. Welcome page] shows up. 
 2. There are sign up button and sign in button.
 2. User can sign in or sign up
 3. User can type in username or email, and password.
+
 #### Acceptance tests
 1. Sign in when user clicked sign in button if email and password matches with user database.
 2. If sign in, go to [4. Problem set search page].
@@ -102,44 +105,26 @@ Sign in
 sign up
 
 #### Scenario
-1. When user first come in, [welcome page] shows up. Sign up button and sign in button appear.
-2. If clicked sign up button, sign up box appears.
-3. Sign up box includes email, password, username, and confirm button.
+1. When user first come in, [1. Welcome page] shows up. 
+2. There are sign up button and sign in button.
+2. If clicked sign up button, user go to [2. Sign up page].
 
 #### Acceptance tests
-1. Email rule : …
-2. Password rule : …
-3. Id rule : …
-4. If all done correctly, redirect to first page.
-
+1. Sign up box includes email, password, username, and confirm button.
+2. Email rule should be passed.
+3. Password rule should be passed.
+4. Id rule should be passed.
+5. If all done correctly, redirect to [1. Welcome page].
+6. If click back button, go back tp [1. Welcome page].
 
 ### 3. Profile page
 
-
-#### ___user stories that you plan to get to in future sprints___
-
-4. Problem set search page
-5. Problem set create page
-6. Problem set detail page
-7. Problem set solve page
-8. Problem set edit page
-9. Problem set explanation list page
-10. Problem set write explanation page
-11. Decorate page
-12. Storage page
-13. Store page
-
-<br/>
-
-
-<br/>
-
-
-
 #### Feature
 View user profile
+
 #### Actors
 Users who want to get information about themselves
+
 #### Scenario
 1. Accessing the profile page
    1. Assume that the user is signed in and in an arbitrary page.
@@ -150,6 +135,7 @@ Users who want to get information about themselves
    1. The profile page consists of one or more tabs. When the user accesses a profile page, the default tab they see is the summary tab.
    2. On the upper part of the page, user can see their username and email. The user can also find their introduction, which is a text describing the user, if they have written it.
    3. Below the username, email, and introduction, there is a button labeled 'edit introduction', or 'write an introduction' if the user does not have an introduction. When the user clicks it, an input text box appears where the introduction should have been, and two buttons labeled 'save" and "cancel' appears where 'edit introduction' button was. Then, the user can modify the introduction and either save the change or cancel the modification and roll back to previous introduction.
+
 #### Acceptance Tests
 1. - Given the user is in 'problem set list page',
    - When the user finds their username in the navigation bar and clicks it,
@@ -174,6 +160,27 @@ Users who want to get information about themselves
    - And the user clicks a button labeled 'cancel',
    - The user should not see the text they have written.
    - If the user was editing the introduction, the user should see the previous introduction.
+
+<br/>
+
+#### ___user stories that you plan to get to in future sprints___
+
+<br/>
+
+4. Problem set search page
+5. Problem set create page
+6. Problem set detail page
+7. Problem set solve page
+8. Problem set edit page
+9. Problem set explanation list page
+10. Problem set write explanation page
+11. Decorate page
+12. Storage page
+13. Store page
+
+
+
+
 
 #### Feature
     make problem set (problem & solution)
