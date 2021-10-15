@@ -58,7 +58,7 @@ We also believe that the reason why learning is so tedious is partly because the
 <br/>
 <br/>
 
-## Storyboard
+## Project overview
 |Page #|Page name|
 |--|---|
 |1 | Welcome page|
