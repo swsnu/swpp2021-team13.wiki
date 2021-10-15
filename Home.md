@@ -83,10 +83,15 @@ We also believe that the reason why learning is so tedious is partly because the
 
 #### ___user stories for the previous sprints and those for the current sprint___
 
-### 1. Welcome page
+<br/>
+
+## 1. Welcome page
 
 #### Feature
 Sign in
+
+#### Actors
+Users first come in to ProbLoom.
 
 #### Scenario
 1. When user first come in, [1. Welcome page] shows up. 
@@ -99,10 +104,15 @@ Sign in
 2. If sign in, go to [4. Problem set search page].
 3. If not, stay in the page and notify the incorrect error.
 
-### 2. Sign up page
+<br/>
+
+## 2. Sign up page
 
 #### Feature
 sign up
+
+#### Actors
+Users who want to sign up (create an account) ProbLoom.
 
 #### Scenario
 1. When user first come in, [1. Welcome page] shows up. 
@@ -117,7 +127,9 @@ sign up
 5. If all done correctly, redirect to [1. Welcome page].
 6. If click back button, go back tp [1. Welcome page].
 
-### 3. Profile page
+<br/>
+
+## 3. Profile page
 
 #### Feature
 View user profile
@@ -167,55 +179,55 @@ Users who want to get information about themselves
 
 <br/>
 
-4. Problem set search page
-5. Problem set create page
-6. Problem set detail page
-7. Problem set solve page
-8. Problem set edit page
-9. Problem set explanation list page
-10. Problem set write explanation page
-11. Decorate page
-12. Storage page
-13. Store page
-
-
-
-
+## 4. Problem set search page
 
 #### Feature
-    make problem set (problem & solution)
-#### Scenario
-    1. When in [problem set list page], user click the make problem button.
-    2. Route to make problem page.
-    3. Make problem page includes 
-      - A. problem set name [input or textarea tag]
-      - B. problem set scope (open to public or not) [select tag]
-      - C. problem set tag (choose field of study) [select tag]
-      - D. problem set type (multiple choice question, etc) [select tag]
-      - E. problem statement [input or textarea tag]
-      - F. solution statement [input or textarea tag]
-      - G. problem set difficulty (level 1 to 5) [select tag]
-    4. Press confirm button to complete.
-#### Acceptance tests
-    1. Rules for A … G 
+Search problem sets.
 
-#### Feature
-    Search problem sets.
 #### Actor
-    Who wants to find new problems.
+Who wants to find new problems.
+
 #### Scenario
-    1. When user first enters the search page, the titles of each opened problem set are listed in the most recent order. In the top bar of the page, there are search bar, detail tab, search button, tag button, and sort tab.
-    2. In the search bar, user can search problem sets by title and content. If user clicks the detail tab, use can determine two fields. The first field is the range to which the search term will be applied, which is as follows: ‘title + content’, ‘title’, ‘content’. Default is 'title + content'. The second field is a field that selects 'open' or 'own'. Default is open.
-    3. If user presses the tag button, a list of detailed tags is displayed. Default is 'All'. Clicking on a tag, lists the tags of the next level (if exists), and allows user to select a tag from that level. The next level tag also defaults to 'All'. If use clicks the selected tag once more, the selected tag is canceled. Multiple tags can be selected.
-    4. By clicking the sort tab, user can select one of the following ways to sort problem sets: date, solved person, recommend. Default is date.
+1. When user first enters the search page, the titles of each opened problem set are listed in the most recent order. In the top bar of the page, there are search bar, detail tab, search button, tag button, and sort tab.
+2. In the search bar, user can search problem sets by title and content. If user clicks the detail tab, use can determine two fields. The first field is the range to which the search term will be applied, which is as follows: ‘title + content’, ‘title’, ‘content’. Default is 'title + content'. The second field is a field that selects 'open' or 'own'. Default is open.
+3. If user presses the tag button, a list of detailed tags is displayed. Default is 'All'. Clicking on a tag, lists the tags of the next level (if exists), and allows user to select a tag from that level. The next level tag also defaults to 'All'. If use clicks the selected tag once more, the selected tag is canceled. Multiple tags can be selected.
+4. By clicking the sort tab, user can select one of the following ways to sort problem sets: date, solved person, recommend. Default is date.
 #### Acceptance Test
-    1. If the user presses the search button without entering anything into the search bar, the default page is displayed.
-    2. If user enters a search term in the search bar and click the search button, problem sets with title (or content if user selects 'content' in detail tab) containing the search term are listed.
-    3. If user selects 'own' in detail tab then presses the search button, user will be searched among the problem sets you have created.
-    4. After selecting tags, click the select button below to apply the selected tag. but if user clicks the cancel button below or click the tag button again, the selected tags are not applied.
-    5. After clicking select button in tag list, if user enters a search term again and press search button, problem sets to which the tag is applied are listed.
-    6. If user selects a sorting method in sort tab then presses the search button, problem sets to which the sorting method is applied are listed.
-    7. If user clicks the title of a listed problem, user will be redirected to the detail page of the problem set.
+  1. If the user presses the search button without entering anything into the search bar, the default page is displayed.
+  2. If user enters a search term in the search bar and click the search button, problem sets with title (or content if user selects 'content' in detail tab) containing the search term are listed.
+  3. If user selects 'own' in detail tab then presses the search button, user will be searched among the problem sets you have created.
+  4. After selecting tags, click the select button below to apply the selected tag. but if user clicks the cancel button below or click the tag button again, the selected tags are not applied.
+  5. After clicking select button in tag list, if user enters a search term again and press search button, problem sets to which the tag is applied are listed.
+  6. If user selects a sorting method in sort tab then presses the search button, problem sets to which the sorting method is applied are listed.
+  7. If user clicks the title of a listed problem, user will be redirected to the detail page of the problem set.
+
+<br/>
+
+## 5. Problem set create page
+
+#### Feature
+make problem set (problem & solution)
+
+#### Scenario
+1. When in [problem set list page], user click the make problem button.
+2. Route to make problem page.
+3. Make problem page includes 
+- A. problem set name
+- B. problem set scope
+- C. problem set tag 
+- D. problem set type
+- E. problem statement
+- F. solution statement
+- G. problem set difficulty
+4. Press confirm button to complete.
+
+#### Acceptance tests
+1. Rules for A to G should be passed.
+2. User can go back to [4. Problem set search page].
+
+<br/>
+
+## 6. Problem set detail page
 
 #### Feature
 View each problem set
@@ -234,15 +246,9 @@ Who wants to view each problem set.
 6. When user who wrote a specific clicks the delete comment button of it, a warning message "Are you sure you want to delete this comment?" pops up. When the OK button is pressed, the comment is deleted.
 7. When user who wrote a specific clicks the edit comment button of it, user can edit it in the comment input box.
 
-#### Feature
-Edit problem sets.
-#### Actor
-Who wants to edit own problem set
-#### Scenario
-1. What is displayed on this page is almost same as the create page. However, problems that have already been created are displayed as they are.	
-2. There is a list of problem numbers at the top of the page.3. There is an edit button at the bottom of the page.
-#### Acceptance Test
-1. When user select an problem number, the problem with that number is displayed.2. Click the edit button to apply the edit and redirect to the detail page.
+<br/>
+
+## 7. Problem set solve page
 
 #### Feature
 solving problem
@@ -271,31 +277,23 @@ who want to suspend solving problem.
 #### Acceptance Test
 1. Clicking 'back to problem detail page' button changes current page to problem detail page.
 
-#### Feature
-write explanation
-#### Actor
-Among correct answer, who want to write detailed explanation of problems
-#### Scenario:
-1. Unless user get 'correct' for the problem, 'write explanation' button do not appear.
-2. At problem detail page, clicking 'write explanation' button makes the user move to explain problem page.
-3. Appeared content of the problem, input area is given.
-4. Clicking 'submit' button makes alert that is 'Submit successful' unless the input is empty. At the same time, user is moved to explanation list page.
-   - 4.1 If the input is empty, 'Empty explanation cannot be submitted' appears, and there is no change in current change.
-#### Acceptance Test
-1. If problem state for user is not correct, 'write explanation' button is disabled.
-2. Clicking 'write explanation' button changes current page to explain problem page.
-3. If 'submit' button clicked, check content of input.
-   - 3.1 If input is not empty, change current page to explanation list page.
-   - 3.2 If input is empty, there is no change.
+<br/>
+
+## 8. Problem set edit page
 
 #### Feature
-back to problem detail page
+Edit problem sets.
 #### Actor
-who want to suspend writing explanation for problem.
+Who wants to edit own problem set
 #### Scenario
-1. At explain problem page, clicking 'back to problem detail page' button makes the user move to problem detail page.
+1. What is displayed on this page is almost same as the create page. However, problems that have already been created are displayed as they are.	
+2. There is a list of problem numbers at the top of the page.3. There is an edit button at the bottom of the page.
 #### Acceptance Test
-1. Clicking 'back to problem detail page' button changes current page to problem detail page.
+1. When user select an problem number, the problem with that number is displayed.2. Click the edit button to apply the edit and redirect to the detail page.
+
+<br/>
+
+## 9. Problem set explanation list page
 
 #### Feature
 show explanation list
@@ -344,29 +342,68 @@ who want to return to problem detail page.
 #### Acceptance Test
 1. Clicking 'back to problem detail page' button changes current page to problem detail page.
 
+<br/>
+
+## 10. Problem set write explanation page
+
+#### Feature
+write explanation
+#### Actor
+Among correct answer, who want to write detailed explanation of problems
+#### Scenario:
+1. Unless user get 'correct' for the problem, 'write explanation' button do not appear.
+2. At problem detail page, clicking 'write explanation' button makes the user move to explain problem page.
+3. Appeared content of the problem, input area is given.
+4. Clicking 'submit' button makes alert that is 'Submit successful' unless the input is empty. At the same time, user is moved to explanation list page.
+   - 4.1 If the input is empty, 'Empty explanation cannot be submitted' appears, and there is no change in current change.
+#### Acceptance Test
+1. If problem state for user is not correct, 'write explanation' button is disabled.
+2. Clicking 'write explanation' button changes current page to explain problem page.
+3. If 'submit' button clicked, check content of input.
+   - 3.1 If input is not empty, change current page to explanation list page.
+   - 3.2 If input is empty, there is no change.
+
+#### Feature
+back to problem detail page
+#### Actor
+who want to suspend writing explanation for problem.
+#### Scenario
+1. At explain problem page, clicking 'back to problem detail page' button makes the user move to problem detail page.
+#### Acceptance Test
+1. Clicking 'back to problem detail page' button changes current page to problem detail page.
+
+<br/>
+
+## 11. Decorate page
+
 #### Feature
 go to decorate page
 #### Actor
 who want to go to decorate page.
 #### Scenario
-1. At any page, clicking 'decorate page' button makes the user move to decorate page. Decorate page contain appearance of user's city.
+1. At [3. Profile page], clicking 'decorate page' button makes the user move to decorate page. 
+2. Decorate page contains appearance of user's city.
 #### Acceptance Test
-1. Clicking 'decorate' button changes current page to decorate page.
+1. Clicking 'decorate' button changes current page to [11. Decorate page].
+
+<br/>
+
+## 12. Storage page
 
 #### Feature
 place a building
 #### Actor
 who want to place buildings
 #### Scenario
-1. At decorate page, clicking 'storage' button shows storage page with buildings which user has.
-2. At storage, there are page buttons. Default page is 1. There are 8 buildings for each page. Clicking each page button show buildings in each page.
-3. If user click any building, user returns to city page with grid.
+1. At [11. Decorate page], clicking 'storage' button shows [12. Storage page] with buildings which user has.
+2. At [12. Storage page], there are page buttons. Default page is 1. There are 8 buildings for each page. Clicking each page button show buildings in each page.
+3. If user click any building, user returns to [11. Decorate page] with grid.
 4. Building is placed when user click any empty space of gird.
 5. If building is placed, gird disappears.
 #### Acceptance Test
 1. If 'storage' button clicked, new window with storage appears
 2. Clicking page button return 8 buildings it contains.
-3. if any building selected by clicking, storage window disappear and return to original city window with grid.
+3. If any building selected by clicking, storage window disappear and return to original [11. Decorate page] with grid.
 4. Building is added to city in proper place after clicking empty space of grid.
 
 #### Feature
@@ -375,11 +412,15 @@ search buildings in storage
 who want to find buildings in effective way
 #### Scenario
 1. At storage, there are two buttons at top of the window, 'latest' and 'alphabetical'. (Default: latest)
-   - 1.1 Clicking 'latest' button sort buildings by latest.
-   - 1.2 Clicking 'alphabetical' button sort buildings in alphabetical order.
+  - 1.1 Clicking 'latest' button sort buildings by latest.
+  - 1.2 Clicking 'alphabetical' button sort buildings in alphabetical order.
 #### Acceptance Test
 1. If 'latest' button clicked, make sure that the later one is more in front.
 2. If 'alphabetical' button clicked, make sure that they are sorted properly.
+
+<br/>
+
+## 13. Store page
 
 #### Feature
 go to store page
@@ -415,8 +456,9 @@ who want to find buildings in effective way
 1. If 'latest' button clicked, make sure that the later one is more in front.
 2. If 'alphabetical' button clicked, make sure that they are sorted properly.
 
-## Sprint
+<br/>
 
+## Sprint
 - [ ] Sign up &ndash; **Sprint 2**
 - [ ] Sign in &ndash; **Sprint 2**
 - [ ] View user profile &ndash; **Sprint 2**
@@ -445,32 +487,10 @@ who want to find buildings in effective way
 
 ## User Interface Requirements
 
-[TODO]
+[swpp2021-team13-User Interface Requirements.drawio](https://app.diagrams.net/#G1HSn1YNFDNVuT6Ec7wFJ6UxW-gtCcHiV6)
 
 <br/>
 <br/>
 <br/>
 
-**Requirements grading guidelines:**<br/>
-These are the grading guidelines that staff will use to evaluate your document.
-
-
-| Max Points | Content |
-|------------|---------|
-| 5 | Do the requirements state the customers needs? |
-| 5 | Competitive analysis |
-| 5 | Do the requirements avoid specifying a design (customer-specified design elements are allowed) ? |
-| 5 | Do you believe all parts are possible to implement? |
-| 5 | Is the project scope big enough? |
-|   | **Completeness** |
-| 20| Are the user stories written in sufficient detail to allow for design and planning? |
-| 5 | Do the user stories have acceptance tests ? |
-| 5 | Do the user stories mention error conditions and required behavior ? |
-| 5 | Are there sufficient user stories for the first iteration? |
-| 5 | Is there a discussion of the stories for future iterations ? |
-| 20 | Are the User Interface Requirements given with some detail? Are there some sketches, mockups?|
-| | **Clarity** |
-| 5 | Is the document carefully written, without typos and grammatical errors? |
-| 5 | Is each part of the document in agreement with all other parts? |
-| 5 | Are all items clear and not ambiguous? (Minor document readability issues should be handled off-line, not in the review, e.g. spelling, grammar, and organization).|
 
