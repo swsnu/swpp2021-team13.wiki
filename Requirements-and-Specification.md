@@ -4,7 +4,9 @@
 
 ### Document Revision History
 
-- Rev. 1.0 2021-10-XX – initial version
+| Version number | YYYY-MM-DD-DAY | Comment |
+|---|---|---|
+| 1.0 | 2021-10-16-SAT | Initial version with project requirements and specification (user stories, user interface requirements) |
 
 ### Team Information
 
@@ -50,41 +52,32 @@ We believe that one can learn via making problems as well as solving problems. B
 We also believe that the reason why learning is so tedious is partly because there is not enough immediate reward for the learner's effort. We provide rewards to their effort with elements of games. Unlike the competitors, which mainly focus on rewarding solvers, we try to reward learners.
 
 
+## Project overview
+
+| Page # | Page name |
+|--------|---|
+|      1 | Welcome page |
+|      2 | Sign up page |
+|      3 | Profile page |
+|      4 | Problem set search page |
+|      5 | Problem set create page |
+|      6 | Problem set detail page |
+|      7 | Problem set solve page |
+|      8 | Problem set edit page |
+|      9 | Problem set explanation list page |
+|     10 | Problem set write explanation page |
+|     11 | Decorate page |
+|     12 | Storage page |
+|     13 | Store page |
+
+![storyboard_summary](https://user-images.githubusercontent.com/34166218/137546772-992e8269-17a8-4434-a530-2d82289671d0.PNG)
+
+
 ## User Stories
 
-### Storyboard
+## 1. Welcome page
 
-![storyboard](https://user-images.githubusercontent.com/34166218/136692761-8affb752-9c72-49ed-843e-ded3bd95815a.png)
-
-
-### Feature: Sign up
-
-#### Actor
-
-Unregistered user who want to use ProbLoom
-
-#### Scenario
-
-1. When the user accesses ProbLoom, 'Welcome' page shows up. 'Sign up' button appears.
-2. When the user clicks 'sign up' button, sign up box appears.
-3. 'Sign up' box includes email field, password field, username field, and confirm button.
-4. When the user types in all the fields in the box and click confirm button, the user can sign up. After signing up, the user is redirected to 'Welcome' page.
-
-![image](https://user-images.githubusercontent.com/34166218/136690439-460372e3-1920-4997-aa8f-2f134a8209cc.png)
-
-#### Acceptance Test
-
-1. - Given the user has filled out the fields with valid email, password, and username
-   - When the user clicks the confirm button
-   - The user should see the message 'Account created'
-   - Then the user should see the 'Welcome' page
-2. - Given the user has filled out the fields with invalid email, password, or username
-   - When the user clicks the confirm button
-   - The user should see the message containing 'Invalid'
-   - Then the user should remain in the 'Sign up' page and the invalid fields should be indicated
-
-
-### Feature: Sign in
+### Feature 1-1. Sign in
 
 #### Actor
 
@@ -95,7 +88,7 @@ Registered user who want to use ProbLoom
 1. When the user accesses ProbLoom, 'Welcome' page shows up. 'Sign in' button appears.
 2. When the user clicks 'sign in' button, 'sign in' box appears.
 3. 'Sign in' box includes username or email field, password field, and confirm button.
-3. When the user types in all the fields in the box and click confirm button, the user can sign in. After signing in, the user is redirected to 'Problem set search' page.
+4. When the user types in all the fields in the box and click confirm button, the user can sign in. After signing in, the user is redirected to 'Problem set search' page.
 
 #### Acceptance tests
 
@@ -114,7 +107,36 @@ Registered user who want to use ProbLoom
    - Then the user should remain in the 'Sign up' page and the invalid fields should be indicated
 
 
-### Feature: View user profile
+## Feature 2. Sign up page
+
+### Feature 2-1. Sign up
+
+#### Actor
+
+Unregistered user who want to use ProbLoom
+
+#### Scenario
+
+1. When the user accesses ProbLoom, 'Welcome' page shows up. 'Sign up' button appears.
+2. When the user clicks 'sign up' button, sign up box appears.
+3. 'Sign up' box includes email field, password field, username field, and confirm button.
+4. When the user types in all the fields in the box and click confirm button, the user can sign up. After signing up, the user is redirected to 'Welcome' page.
+
+#### Acceptance Tests
+
+1. - Given the user has filled out the fields with valid email, password, and username
+   - When the user clicks the confirm button
+   - The user should see the message 'Account created'
+   - Then the user should see the 'Welcome' page
+2. - Given the user has filled out the fields with invalid email, password, or username
+   - When the user clicks the confirm button
+   - The user should see the message containing 'Invalid'
+   - Then the user should remain in the 'Sign up' page and the invalid fields should be indicated
+
+
+## 3. Profile page
+
+### Feature 3-1. View user profile
 
 #### Actor
 
@@ -152,35 +174,9 @@ Registered User who want to get information about themselves
 
 ## User Stories for the Future
 
+## 4. Problem set search page
 
-### Feature: Make problem set (problem & solution)
-
-#### Actor
-
-Problem creator who wants to create new problems
-
-#### Scenario
-
-1. Assume that user is signed in, and is on 'Problem set search' page.
-2. When user clicks the 'make problem' button, They are redirected to 'Problem set create' page.
-3. 'Problem set create' page includes
-   - problem set name
-   - problem set scope (open to public or not)
-   - problem set tag (choose field of study)
-   - problem set type (multiple choice question, etc)
-   - problem statement
-   - solution statement
-   - problem set difficulty (level 1 to 5)
-4. When user fills all the fields and clicks confirm button, the problem set is generated.
-
-![image](https://user-images.githubusercontent.com/34166218/136690443-c09fbdd0-ae46-4f57-8f26-22e1b0a395c9.png)
-
-#### Acceptance tests
-
-1. Rules for A … G
-
-
-### Feature: Search problem sets
+### Feature 4-1. Search problem sets
 
 #### Actor
 
@@ -216,7 +212,37 @@ Problem solver who wants to find new problems, or problem creator who wants to s
 7. If user clicks the title of a listed problem, user will be redirected to the 'detail' page of the problem set.
 
 
-### Feature: View each problem set
+## 5. Problem set create page
+
+### Feature 5-1. Make problem set (problem & solution)
+
+#### Actor
+
+Problem creator who wants to create new problems
+
+#### Scenario
+
+1. Assume that user is signed in, and is on 'Problem set search' page.
+2. When user clicks the 'make problem' button, They are redirected to 'Problem set create' page.
+3. 'Problem set create' page includes
+   - problem set name
+   - problem set scope (open to public or not)
+   - problem set tag (choose field of study)
+   - problem set type (multiple choice question, etc)
+   - problem statement
+   - solution statement
+   - problem set difficulty (level 1 to 5)
+4. When user fills all the fields and clicks confirm button, the problem set is generated.
+
+#### Acceptance tests
+
+1. Rules for A to G should be passed.
+2. User can go back to 'Problem set search page'.
+
+
+## 6. Problem set detail page
+
+### Feature 6-1. View each problem set
 
 #### Actor
 
@@ -241,29 +267,9 @@ User who wants to view each problem set.
 7. When user who wrote a specific comment clicks the 'edit comment' button of it, user can edit it in the comment input box.
 
 
-### Feature: Edit problem sets
+## 7. Problem set solve page
 
-#### Actor
-
-Problem creator who wants to edit their own problem set
-
-#### Scenario
-
-1. Assume that the user is signed in, and is on 'Problem set detail' page.
-2. When the user clicks the 'edit prop' button, the user is redirected to the 'Problem set edit' page.
-3. The 'Problem set edit' page is almost the same as the 'Problem set create' page. However, existing problems in the problem set are displayed as they are.
-4. There is a list of problem numbers at the top of the page. There is an 'edit' button at the bottom of the page.
-5. When user edits the problem set and clicks the 'edit' button, the problem set is edited.
-6. When user clicks the 'back' button, the problem set is not edited. If user has made changes to the problem set, the user is prompted to confirm their choice.
-7. After the user clicks the 'edit' button or clicks 'back' button and confirms their choice, the user is sent back to the 'Problem set search' page.
-
-#### Acceptance Test
-
-1. When user selects a problem number, the problem with that number is displayed.
-2. Click the 'edit' button to apply the edit and redirect to the 'Problem set detail' page.
-
-
-### Feature: Solving problem
+### Feature 7-1. Solve problem
 
 #### Actor
 
@@ -290,7 +296,33 @@ Problem solver who want to try problems
 6. With wrong answer, state of the problem for user changes to 'incorrect' if and only if the state was 'unsolved'.
 
 
-### Feature: Show explanation list
+## 8. Problem set edit page
+
+### Feature 8-1. Edit problem sets
+
+#### Actor
+
+Problem creator who wants to edit their own problem set
+
+#### Scenario
+
+1. Assume that the user is signed in, and is on 'Problem set detail' page.
+2. When the user clicks the 'edit prop' button, the user is redirected to the 'Problem set edit' page.
+3. The 'Problem set edit' page is almost the same as the 'Problem set create' page. However, existing problems in the problem set are displayed as they are.
+4. There is a list of problem numbers at the top of the page. There is an 'edit' button at the bottom of the page.
+5. When user edits the problem set and clicks the 'edit' button, the problem set is edited.
+6. When user clicks the 'back' button, the problem set is not edited. If user has made changes to the problem set, the user is prompted to confirm their choice.
+7. After the user clicks the 'edit' button or clicks 'back' button and confirms their choice, the user is sent back to the 'Problem set search' page.
+
+#### Acceptance Test
+
+1. When user selects a problem number, the problem with that number is displayed.
+2. Click the 'edit' button to apply the edit and redirect to the 'Problem set detail' page.
+
+
+## 9. Problem set explanation list page
+
+### Feature 9-1. Show explanation list
 
 #### Actor
 
@@ -321,7 +353,23 @@ Problem solver who wants more detailed explanation or opinions, or problem creat
 1. Clicking 'back' button changes current page to 'Problem set detail' page.
 
 
-### Feature: Write explanation
+### Feature 9-2. Recommend explanation
+
+#### Actor
+
+Problem solver or problem creator who wants to recommend explanations
+
+#### Scenario
+
+1. Assume that the user is signed in, and is on 'Explanations list' page.
+2. The user can find a 'recommend' button at the top of each explanation.
+3. When the user clicks 'recommend' button of an explanation, its number of recommendations increase by 1. Also, the 'recommend' button is replaced by 'cancel recommendation' button.
+4. When the user clicks 'cancel recommendation' button of an explanation, its number of recommendations decrease by 1. Also, the 'cancel recommendation' button is replaced by 'recommend' button.
+
+
+## 10. Problem set write explanation page
+
+### Feature 10-1. Write explanation
 
 #### Actor
 
@@ -345,20 +393,6 @@ Problem solver or problem creator who want to write a detailed explanation about
    1. If input is not empty, change current page to 'Problem set explanation list' page.
    2. If input is empty, there is no change.
 
-
-### Feature: Recommend explanation
-
-#### Actor
-
-Problem solver or problem creator who wants to recommend explanations
-
-#### Scenario
-
-1. Assume that the user is signed in, and is on 'Explanations list' page.
-2. The user can find a 'recommend' button at the top of each explanation.
-3. When the user clicks 'recommend' button of an explanation, its number of recommendations increase by 1. Also, the 'recommend' button is replaced by 'cancel recommendation' button.
-4. When the user clicks 'cancel recommendation' button of an explanation, its number of recommendations decrease by 1. Also, the 'cancel recommendation' button is replaced by 'recommend' button.
-
 #### Acceptance Test
 
 1. Find number of recommendations increase by 1 when 'recommend' button clicked.
@@ -367,7 +401,9 @@ Problem solver or problem creator who wants to recommend explanations
 4. Find 'recommend' button appears and 'cancel recommendation' disappears after clicking 'cancel recommendation' button.
 
 
-### Feature: Go to decorate page
+## 11. Decorate page
+
+### Feature 11-1. Go to decorate page
 
 #### Actor
 
@@ -383,7 +419,9 @@ Registered user who want to decorate their profile page
 1. Clicking 'city' button changes current page to 'Decorate' page.
 
 
-### Feature: Store buildings in storage
+## 12. Storage page
+
+### Feature 12-1. Store buildings in storage
 
 #### Actor
 
@@ -414,7 +452,9 @@ Decorator who wants to place buildings they have
 2. If 'alphabetical' button clicked, make sure that they are sorted properly.
 
 
-### Feature: Buy buildings in store
+## 13. Store page
+
+### Feature 13-1. Buy buildings in store
 
 #### Actor
 
@@ -448,24 +488,36 @@ Decorator who want to buy some buildings to decorate their city
 2. If 'alphabetical' button clicked, make sure that they are sorted properly.
 
 
-### Sprint
+## Sprint
 
-- [ ] Sign up &ndash; **Sprint 2**
-- [ ] Sign in &ndash; **Sprint 2**
-- [ ] View user profile &ndash; **Sprint 2**
-- [ ] Make problem set &ndash; **Sprint 3**
-- [ ] Search problem sets &ndash; **Sprint 3**
-- [ ] View each problem set &ndash; **Sprint 3**
-- [ ] Edit problem sets &ndash; **Sprint 3**
-- [ ] Solving problem &ndash; **Sprint 3**
-- [ ] Write explanation &ndash; **Sprint 4**
-- [ ] Show explanation list &ndash; **Sprint 4**
-- [ ] Recommend explanation &ndash; **Sprint 4**
-- [ ] Go to decorate page &ndash; **Sprint 5**
-- [ ] Store buildings in storage &ndash; **Sprint 5**
-- [ ] Buy buildings in store &ndash; **Sprint 5**
+|Feature #|Feature name|Sprint #|Progress|
+|---|---|---|---|
+| F1-1 | Sign in | **Sprint 2** | ![Progress](https://progress-bar.dev/0/) |
+| F2-1 | Sign up | **Sprint 2** | ![Progress](https://progress-bar.dev/0/) |
+| F3-1 | View user profile | **Sprint 2** | ![Progress](https://progress-bar.dev/0/) |
+| F4-1 | Search problem sets | **Sprint 3** | ![Progress](https://progress-bar.dev/0/) |
+| F5-1 | Make problem set | **Sprint 3** | ![Progress](https://progress-bar.dev/0/) |
+| F6-1 | View each problem set | **Sprint 3** | ![Progress](https://progress-bar.dev/0/) |
+| F7-1 | Solving problem | **Sprint 3** | ![Progress](https://progress-bar.dev/0/) |
+| F7-2 | Back to problem detail page | **Sprint 3** | ![Progress](https://progress-bar.dev/0/) |
+| F8-1 | Edit problem sets | **Sprint 4** | ![Progress](https://progress-bar.dev/0/) |
+| F9-1 | Show explanation list | **Sprint 4** | ![Progress](https://progress-bar.dev/0/) |
+| F9-2 | Sort explanations | **Sprint 4** | ![Progress](https://progress-bar.dev/0/) |
+| F9-3 | Recommend explanation | **Sprint 4** | ![Progress](https://progress-bar.dev/0/) |
+| F9-4 | Back to problem detail page | **Sprint 4** | ![Progress](https://progress-bar.dev/0/) |
+| F10-1 | Write explanation | **Sprint 4** | ![Progress](https://progress-bar.dev/0/) |
+| F10-2 | Back to problem detail page | **Sprint 4** | ![Progress](https://progress-bar.dev/0/) |
+| F11-1 | Go to decorate page | **Sprint 5** | ![Progress](https://progress-bar.dev/0/) |
+| F12-1 | Place a building | **Sprint 5** | ![Progress](https://progress-bar.dev/0/) |
+| F12-2 | Search buildings in storage | **Sprint 5** | ![Progress](https://progress-bar.dev/0/) |
+| F13-1 | Go to store page | **Sprint 5** | ![Progress](https://progress-bar.dev/0/) |
+| F13-2 | Buy building | **Sprint 5** | ![Progress](https://progress-bar.dev/0/) |
+| F13-3 | Search buildings in store | **Sprint 5** | ![Progress](https://progress-bar.dev/0/) |
 
 
 ## User Interface Requirements
-
-[TODO]
+Entire user interface requirements can be found on [swpp2021-team13-User Interface Requirements.drawio](https://app.diagrams.net/#G1HSn1YNFDNVuT6Ec7wFJ6UxW-gtCcHiV6)
+![user interface requirements](https://user-images.githubusercontent.com/34166218/137554341-c5299a62-adbe-4cd2-b3f4-24b61d659e51.PNG)
+![1  Welcome page](https://user-images.githubusercontent.com/34166218/137554551-bfb58ef4-62c1-42f1-a755-fbcf18e9cb86.PNG)
+![2  Sign up page](https://user-images.githubusercontent.com/34166218/137553657-983340e2-5fd7-408d-b679-a0dfe3517f95.PNG)
+![3  Profile page](https://user-images.githubusercontent.com/34166218/137553652-307082e5-f905-4adb-be3e-93a5aa3dd85e.PNG)
