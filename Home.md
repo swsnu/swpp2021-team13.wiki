@@ -3,8 +3,9 @@
 ## Requirements and Specification Document
 
 ### Document Revision History
-
-- Rev. 1.0 2021-10-XX – initial version
+|Version number|YYYY-MM-DD-DAY|Comment|
+|---|---|---|
+|1.0|2021-10-16-SAT|Initial version with project requirements and specification (user stories, user interface requirements)|
 
 ### Team Information
 |Name|Student_ID|Github_ID|
@@ -57,46 +58,83 @@ We also believe that the reason why learning is so tedious is partly because the
 <br/>
 <br/>
 
-## User Stories
+## Storyboard
+1. Welcome page
+2. Sign up page
+3. Profile page
+4. Problem set search page
+5. Problem set create page
+6. Problem set detail page
+7. Problem set solve page
+8. Problem set edit page
+9. Problem set explanation list page
+10. Problem set write explanation page
+11. Decorate page
+12. Storage page
+13. Store page
 
-### Storyboard
-![storyboard](https://user-images.githubusercontent.com/34166218/136692761-8affb752-9c72-49ed-843e-ded3bd95815a.png)
-
-### user stories for the previous sprints and those for the current sprint.
-### user stories that you plan to get to in future sprints
+![storyboard_summary](https://user-images.githubusercontent.com/34166218/137546772-992e8269-17a8-4434-a530-2d82289671d0.PNG)
 
 <br/>
+<br/>
+<br/>
 
-Feature
+## User Stories
 
+#### ___user stories for the previous sprints and those for the current sprint___
+
+### 1. Welcome page
+#### Feature
+Sign in
+#### Scenario
+1. When user first come in, [Welcome page] shows up. 
+2. There are sign up button and sign in button.
+2. User can sign in or sign up
+3. User can type in username or email, and password.
+#### Acceptance tests
+1. Sign in when user clicked sign in button if email and password matches with user database.
+2. If sign in, go to [4. Problem set search page].
+3. If not, stay in the page and notify the incorrect error.
+
+### 2. Sign up page
+
+#### Feature
 sign up
 
-Scenario
-
+#### Scenario
 1. When user first come in, [welcome page] shows up. Sign up button and sign in button appear.
 2. If clicked sign up button, sign up box appears.
 3. Sign up box includes email, password, username, and confirm button.
 
-Acceptance tests
-
+#### Acceptance tests
 1. Email rule : …
 2. Password rule : …
 3. Id rule : …
 4. If all done correctly, redirect to first page.
 
-![image](https://user-images.githubusercontent.com/34166218/136690439-460372e3-1920-4997-aa8f-2f134a8209cc.png)
+
+### 3. Profile page
+
+
+#### ___user stories that you plan to get to in future sprints___
+
+4. Problem set search page
+5. Problem set create page
+6. Problem set detail page
+7. Problem set solve page
+8. Problem set edit page
+9. Problem set explanation list page
+10. Problem set write explanation page
+11. Decorate page
+12. Storage page
+13. Store page
 
 <br/>
 
-    Feature
-      sign in
-    Scenario
-      1. When user first come in, [welcome page] shows up. Sign up button and sign in button appear.
-      2. If clicked sign in button, sign in box appears.
-      3. Type in username or email, and password.
-    Acceptance tests
-      1. If username or email, and password matches with user database, log in to [problem set list page].
-      2. If not, stay in the page and notify the incorrect error.
+
+<br/>
+
+
 
 #### Feature
 View user profile
@@ -153,7 +191,6 @@ Users who want to get information about themselves
     4. Press confirm button to complete.
 #### Acceptance tests
     1. Rules for A … G 
-![image](https://user-images.githubusercontent.com/34166218/136690443-c09fbdd0-ae46-4f57-8f26-22e1b0a395c9.png)
 
 #### Feature
     Search problem sets.
