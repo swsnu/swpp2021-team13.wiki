@@ -88,7 +88,7 @@ We also believe that the reason why learning is so tedious is partly because the
 ## 1. Welcome page
 
 #### Feature
-Sign in
+F1-1. Sign in
 
 #### Actors
 Users first come in to ProbLoom.
@@ -109,7 +109,7 @@ Users first come in to ProbLoom.
 ## 2. Sign up page
 
 #### Feature
-sign up
+F2-1.sign up
 
 #### Actors
 Users who want to sign up (create an account) ProbLoom.
@@ -132,7 +132,7 @@ Users who want to sign up (create an account) ProbLoom.
 ## 3. Profile page
 
 #### Feature
-View user profile
+F3-1. View user profile
 
 #### Actors
 Users who want to get information about themselves
@@ -182,7 +182,7 @@ Users who want to get information about themselves
 ## 4. Problem set search page
 
 #### Feature
-Search problem sets.
+F4-1. Search problem sets.
 
 #### Actor
 Who wants to find new problems.
@@ -206,7 +206,7 @@ Who wants to find new problems.
 ## 5. Problem set create page
 
 #### Feature
-make problem set (problem & solution)
+F5-1. make problem set (problem & solution)
 
 #### Scenario
 1. When in [problem set list page], user click the make problem button.
@@ -230,9 +230,11 @@ make problem set (problem & solution)
 ## 6. Problem set detail page
 
 #### Feature
-View each problem set
+F6-1. View each problem set
+
 #### Actor
 Who wants to view each problem set.
+
 #### Scenario
 1. On this page, the problem set's title, content, comments, solve problem button, back button, comment button, and comment input box are displayed. 
 2. If the user has created this problem set, the edit prop and delete prop buttons are displayed at the top. However, if it is an open problem set, the delete button is not displayed.
@@ -251,15 +253,18 @@ Who wants to view each problem set.
 ## 7. Problem set solve page
 
 #### Feature
-solving problem
+F7-1. solving problem
+
 #### Actor
 who want to try problems
+
 #### Scenario
 1. At the problem detail page, clicking 'solve problem' button makes the user move to solve problem page,
 2. With content of problem shown, area to answer appears, which depends on the type of the problem. 
    - 2.1 Some options appear if it is a multiple choice problem. Choose answer and click it.
    - 2.2 Input area appears if it is a subjective problem. Write answer in input.
 3. Clicked 'submit' button, result will be shown by alert according to whether the answer is right or not. At the same time, user returns to problem detail page.
+
 #### Acceptance Test
 1. Clicking 'solve problem' button changes current page to solve problem page
 2. If the problem type is multiple choice, multiple buttons appear.
@@ -268,12 +273,17 @@ who want to try problems
 5. With right answer, state of the problem for user changes to 'correct'.
 6. With wrong answer, state of the problem for user changes to 'fail' if and only if the state was 'unsolved'.
 
+<br/>
+
 #### Feature
-back to problem detail page
+F7-2. back to problem detail page
+
 #### Actor
 who want to suspend solving problem.
+
 #### Scenario
 1. At solve problem page, clicking 'back to problem detail page' button makes the user move to problem detail page.
+
 #### Acceptance Test
 1. Clicking 'back to problem detail page' button changes current page to problem detail page.
 
@@ -282,12 +292,15 @@ who want to suspend solving problem.
 ## 8. Problem set edit page
 
 #### Feature
-Edit problem sets.
+F8-1. Edit problem sets.
+
 #### Actor
 Who wants to edit own problem set
+
 #### Scenario
 1. What is displayed on this page is almost same as the create page. However, problems that have already been created are displayed as they are.	
 2. There is a list of problem numbers at the top of the page.3. There is an edit button at the bottom of the page.
+
 #### Acceptance Test
 1. When user select an problem number, the problem with that number is displayed.2. Click the edit button to apply the edit and redirect to the detail page.
 
@@ -296,49 +309,67 @@ Who wants to edit own problem set
 ## 9. Problem set explanation list page
 
 #### Feature
-show explanation list
+F9-1. show explanation list
+
 #### Actor
 who wants more detailed explanation or opinions.
+
 #### Scenario
 1. Unless user get 'correct' for the problem, 'explanation list' button do not appear.
 2. At problem detail page, clicking 'explanation list' button makes the user move to explanation list page.
+
 #### Acceptance Test
 1. If problem state for user is not correct, 'explanation list' button is disabled.
 2. Clicking 'explanation list' button changes current page to explanation list page.
 
+<br/>
+
 #### Feature
-sort explanations
+F9-2. Sort explanations
+
 #### Actor
 who wants to find meaningful explanations.
+
 #### Scenario
 1. At explanation list page, user can sort explanations by clicking buttons. There are two buttons which are 'latest' and 'recommendation'.(default order: latest)
    - 1.1 Clicking 'latest' button sort explanations by latest.
    - 1.2 Clicking 'recommendation' button sort explanations in descending order by number of recommendations.
+
 #### Acceptance Test
 1. If 'latest' button clicked, make sure that the later one is more in front.
 2. If 'recommendation' button clicked, make sure that the one with more recommendations is more in front.
 
+<br/>
+
 #### Feature
-recommend explanation
+F9-3. Recommend explanation
+
 #### Actor
-who wants to recommend explanations
+Who wants to recommend explanations
+
 #### Scenario
 1. Clicking 'recommend' button at top of each explanation makes number of recommendations of the explanation increase by 1.
 2. Clicked 'recommend' button, 'cancel recommendation' button replaces it.
 3. Clicking 'cancel recommendation' button makes number of recommendations of the explanation decrease by 1.
 4. Clicked 'cancel recommendation' button, 'recommend' button replace it.
+
 #### Acceptance Test
 1. Find number of recommendations increase by 1 when 'recommend' button clicked.
 2. Find 'recommend button disappears and 'cancel recommendation' appears after clicking 'recommend' button.
 3. Find number of recommendations decrease by 1 when 'cancel recommendation' button clicked.
 4. Find 'recommend' button appears and 'cancel recommendation' disappears after clicking 'cancel recommendation' button.
 
+<br/>
+
 #### Feature
-back to problem detail page
+F9-4. Back to problem detail page
+
 #### Actor
 who want to return to problem detail page.
+
 #### Scenario
 1. At explanation list page, clicking 'back to problem detail page' button makes the user move to problem detail page.
+
 #### Acceptance Test
 1. Clicking 'back to problem detail page' button changes current page to problem detail page.
 
@@ -347,15 +378,18 @@ who want to return to problem detail page.
 ## 10. Problem set write explanation page
 
 #### Feature
-write explanation
+F10-1. write explanation
+
 #### Actor
 Among correct answer, who want to write detailed explanation of problems
+
 #### Scenario:
 1. Unless user get 'correct' for the problem, 'write explanation' button do not appear.
 2. At problem detail page, clicking 'write explanation' button makes the user move to explain problem page.
 3. Appeared content of the problem, input area is given.
 4. Clicking 'submit' button makes alert that is 'Submit successful' unless the input is empty. At the same time, user is moved to explanation list page.
    - 4.1 If the input is empty, 'Empty explanation cannot be submitted' appears, and there is no change in current change.
+
 #### Acceptance Test
 1. If problem state for user is not correct, 'write explanation' button is disabled.
 2. Clicking 'write explanation' button changes current page to explain problem page.
@@ -364,11 +398,14 @@ Among correct answer, who want to write detailed explanation of problems
    - 3.2 If input is empty, there is no change.
 
 #### Feature
-back to problem detail page
+F10-2. Back to problem detail page
+
 #### Actor
 who want to suspend writing explanation for problem.
+
 #### Scenario
 1. At explain problem page, clicking 'back to problem detail page' button makes the user move to problem detail page.
+
 #### Acceptance Test
 1. Clicking 'back to problem detail page' button changes current page to problem detail page.
 
@@ -377,12 +414,15 @@ who want to suspend writing explanation for problem.
 ## 11. Decorate page
 
 #### Feature
-go to decorate page
+F11-1. Go to decorate page
+
 #### Actor
-who want to go to decorate page.
+Who want to go to decorate page
+
 #### Scenario
 1. At [3. Profile page], clicking 'decorate page' button makes the user move to decorate page. 
 2. Decorate page contains appearance of user's city.
+
 #### Acceptance Test
 1. Clicking 'decorate' button changes current page to [11. Decorate page].
 
@@ -391,15 +431,18 @@ who want to go to decorate page.
 ## 12. Storage page
 
 #### Feature
-place a building
+F12-1. Place a building
+
 #### Actor
-who want to place buildings
+Who want to place buildings
+
 #### Scenario
 1. At [11. Decorate page], clicking 'storage' button shows [12. Storage page] with buildings which user has.
 2. At [12. Storage page], there are page buttons. Default page is 1. There are 8 buildings for each page. Clicking each page button show buildings in each page.
 3. If user click any building, user returns to [11. Decorate page] with grid.
 4. Building is placed when user click any empty space of gird.
 5. If building is placed, gird disappears.
+
 #### Acceptance Test
 1. If 'storage' button clicked, new window with storage appears
 2. Clicking page button return 8 buildings it contains.
@@ -407,13 +450,16 @@ who want to place buildings
 4. Building is added to city in proper place after clicking empty space of grid.
 
 #### Feature
-search buildings in storage
+F12-2. Search buildings in storage
+
 #### Actor
-who want to find buildings in effective way
+Who want to find buildings in effective way
+
 #### Scenario
 1. At storage, there are two buttons at top of the window, 'latest' and 'alphabetical'. (Default: latest)
   - 1.1 Clicking 'latest' button sort buildings by latest.
   - 1.2 Clicking 'alphabetical' button sort buildings in alphabetical order.
+
 #### Acceptance Test
 1. If 'latest' button clicked, make sure that the later one is more in front.
 2. If 'alphabetical' button clicked, make sure that they are sorted properly.
@@ -423,35 +469,44 @@ who want to find buildings in effective way
 ## 13. Store page
 
 #### Feature
-go to store page
+F13-1. Go to store page
+
 #### Actor
-who want to go to store page.
+Who want to go to store page
+
 #### Scenario
-1. At storage page, clicking 'storage page' button makes the user move to store page.
+1. At [12. Storage page], clicking 'storage page' button makes the user move to [13. Store page].
+
 #### Acceptance Test
-1. Clicking 'store' button changes current page to store page.
+1. Clicking 'store' button changes current page to [13. Store page].
 
 #### Feature
-buy building
+F13-2. Buy building
+
 #### Actor
-who want to buy some buildings to decorate your city
+Who want to buy some buildings to decorate your city
+
 #### Scenario
 1. At store, there are page buttons. Default page is 1. There are maximum 8 buildings for each page. Clicking each page button show buildings in each page.
 2. If user click any building, confirm appear.
    - 2.1 If user confirm, selected building is added to user's storage and user's money decrease.
    - 2.2 If user do not confirm, nothing changes.
+
 #### Acceptance
 1. Clicking page button return maximum 8 buildings it contains.
 2. if any building selected by clicking and purchase is confirmed, make sure reducing the proper amount of user's money and new building added to storage.
 
 #### Feature
-search buildings in store
+F13-3. Search buildings in store
+
 #### Actor
-who want to find buildings in effective way
+Who want to find buildings in effective way
+
 #### Scenario
-1. At store, there are two buttons at top of the window, 'latest' and 'alphabetical'. (Default: latest)
+1. At [13. Store page], there are two buttons at top of the window, 'latest' and 'alphabetical'. (Default: latest)
    - 1.1 Clicking 'latest' button sort buildings by latest.
    - 1.2 Clicking 'alphabetical' button sort buildings in alphabetical order.
+
 #### Acceptance Test
 1. If 'latest' button clicked, make sure that the later one is more in front.
 2. If 'alphabetical' button clicked, make sure that they are sorted properly.
@@ -459,27 +514,29 @@ who want to find buildings in effective way
 <br/>
 
 ## Sprint
-- [ ] Sign up &ndash; **Sprint 2**
-- [ ] Sign in &ndash; **Sprint 2**
-- [ ] View user profile &ndash; **Sprint 2**
-- [ ] Make problem set &ndash; **Sprint 3**
-- [ ] Search problem sets &ndash; **Sprint 3**
-- [ ] View each problem set &ndash; **Sprint 3**
-- [ ] Edit problem sets &ndash; **Sprint 3**
-- [ ] Solving problem &ndash; **Sprint 3**
-- [ ] Back to problem detail page &ndash; **Sprint 3**
-- [ ] Write explanation &ndash; **Sprint 4**
-- [ ] Back to problem detail page &ndash; **Sprint 4**
-- [ ] Show explanation list &ndash; **Sprint 4**
-- [ ] Sort explanations &ndash; **Sprint 4**
-- [ ] Recommend explanation &ndash; **Sprint 4**
-- [ ] Back to problem detail page &ndash; **Sprint 4**
-- [ ] Go to decorate page &ndash; **Sprint 5**
-- [ ] Place a building &ndash; **Sprint 5**
-- [ ] Search buildings in storage &ndash; **Sprint 5**
-- [ ] Go to store page &ndash; **Sprint 5**
-- [ ] Buy building &ndash; **Sprint 5**
-- [ ] Search buildings in store &ndash; **Sprint 5**
+|Progress|Feature #|Feature name|Sprint #|
+|---|---|---|---|
+| | F1-1 | Sign up | **Sprint 2** |
+| | Sign in | **Sprint 2** |
+| | View user profile | **Sprint 2** |
+| | Make problem set | **Sprint 3** |
+| | Search problem sets | **Sprint 3** |
+| | View each problem set | **Sprint 3** |
+| | Edit problem sets | **Sprint 3** |
+| | Solving problem | **Sprint 3** |
+| | Back to problem detail page | **Sprint 3** |
+| | Write explanation | **Sprint 4** |
+| | Back to problem detail page | **Sprint 4** |
+| | Show explanation list | **Sprint 4** |
+| | Sort explanations | **Sprint 4** |
+| | Recommend explanation | **Sprint 4** |
+| | Back to problem detail page | **Sprint 4** |
+| | Go to decorate page | **Sprint 5** |
+| | Place a building | **Sprint 5** |
+| | Search buildings in storage | **Sprint 5** |
+| | Go to store page | **Sprint 5** |
+| | Buy building | **Sprint 5** |
+| | Search buildings in store | **Sprint 5** |
 
 <br/>
 <br/>
