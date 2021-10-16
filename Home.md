@@ -333,13 +333,14 @@ F9-2. Sort explanations
 who wants to find meaningful explanations.
 
 #### Scenario
-1. At explanation list page, user can sort explanations by clicking buttons. There are two buttons which are 'latest' and 'recommendation'.(default order: latest)
+1. At explanation list page, user can sort explanations by clicking buttons. If the select sort button clicked, two buttons which are 'latest' and 'recommendation' appear.(default order: latest)
    - 1.1 Clicking 'latest' button sort explanations by latest.
    - 1.2 Clicking 'recommendation' button sort explanations in descending order by number of recommendations.
 
 #### Acceptance Test
-1. If 'latest' button clicked, make sure that the later one is more in front.
-2. If 'recommendation' button clicked, make sure that the one with more recommendations is more in front.
+1. If 'select sort' button clicked, 'latest' button and 'recommendation' button have to be able to be found.
+2. If 'latest' button clicked, make sure that the later one is more in front.
+3. If 'recommendation' button clicked, make sure that the one with more recommendations is more in front.
 
 <br/>
 
@@ -432,44 +433,98 @@ Who want to go to decorate page
 
 <br/>
 
+#### Feature
+F11-2. Back to profile page
+
+#### Actor
+who finished decorating.
+
+#### Scenario
+1. At decorate page, clicking 'back to profile page' button makes the user move to profile page.
+
+#### Acceptance Test
+1. Clicking 'back to profile page' button changes current page to profile page.
+
+<br/>
+
 ## 12. Storage page
 
 #### Feature
-F12-1. Place a building
+F12-1. Go to Storage page
 
 #### Actor
-Who want to place buildings
+Who want to go to Storage page
 
 #### Scenario
-1. At [11. Decorate page], clicking 'storage' button shows [12. Storage page] with buildings which user has.
-2. At [12. Storage page], there are page buttons. Default page is 1. There are 8 buildings for each page. Clicking each page button show buildings in each page.
-3. If user click any building, user returns to [11. Decorate page] with grid.
-4. Building is placed when user click any empty space of gird.
-5. If building is placed, gird disappears.
+1. At [11. Decorate page], clicking 'Storage page' button makes the user move to Storage page. 
+2. Storage page contains entries of items user has.
 
 #### Acceptance Test
-1. If 'storage' button clicked, new window with storage appears
-2. Clicking page button return 8 buildings it contains.
-3. If any building selected by clicking, storage window disappear and return to original [11. Decorate page] with grid.
-4. Building is added to city in proper place after clicking empty space of grid.
+1. Clicking 'storage' button changes current page to [12. Storage page].
 
 <br/>
 
 #### Feature
-F12-2. Search buildings in storage
+F12-2. Decorate city
 
 #### Actor
-Who want to find buildings in effective way
+Who want to decorate city
 
 #### Scenario
-1. At storage, there are two buttons at top of the window, 'latest' and 'alphabetical'. (Default: latest)
-  - 1.1 Clicking 'latest' button sort buildings by latest.
-  - 1.2 Clicking 'alphabetical' button sort buildings in alphabetical order.
+1. At [12. Storage page], there are page buttons. Default page is 1. There are 8 items for each page. Clicking each page button show items in each page.
+3. If user clicks any item, status of user's city and also appearance of it change according to what the user selected.
 
 #### Acceptance Test
+1. Clicking page button return 8 items it contains.
+2. if any item is selected by clicking it, user's city will contain the feature of item.
+
+<br/>
+
+#### Feature
+F12-3. Filter items in storage
+
+#### Actor
+Who want to find items in effective way
+
+#### Scenario
+1. At storage, there is 'select category' button. Clicking it shows buttons, 'all', 'theme', and other categories. (Default: all)
+2. Clicking each button that appeared when 'select category' button find items with matching category and show them exclusively.
+
+#### Acceptance Test
+1. Clicking 'select sort method' button returns buttons which match to each category.
+1. If category button clicked, only the items in the category are returned.
+
+<br/>
+
+#### Feature
+F12-4. Sort items in storage
+
+#### Actor
+Who want to find items in effective way
+
+#### Scenario
+1. At storage, there is 'select sort method' button. Clicking it shows two buttons, 'latest' and 'alphabetical'. (Default: latest)
+  - 2.1 Clicking 'latest' button sort items by latest.
+  - 2.2 Clicking 'alphabetical' button sort items in alphabetical order.
+
+#### Acceptance Test
+1. Clicking 'select sort method' button returns 'latest' button and 'alphabetical' button.
 1. If 'latest' button clicked, make sure that the later one is more in front.
 2. If 'alphabetical' button clicked, make sure that they are sorted properly.
 
+<br/>
+
+#### Feature
+F12-5. Back to decorate page
+
+#### Actor
+who finished selecting items.
+
+#### Scenario
+1. At storage page, clicking 'back to decorate page' button makes the user move to decorate page.
+
+#### Acceptance Test
+1. Clicking 'back to decorate page' button changes current page to decorate page.
 <br/>
 
 ## 13. Store page
@@ -489,37 +544,50 @@ Who want to go to store page
 <br/>
 
 #### Feature
-F13-2. Buy building
+F13-2. Buy Item
 
 #### Actor
-Who want to buy some buildings to decorate your city
+Who want to buy some items to decorate your city
 
 #### Scenario
-1. At store, there are page buttons. Default page is 1. There are maximum 8 buildings for each page. Clicking each page button show buildings in each page.
-2. If user click any building, confirm appear.
-   - 2.1 If user confirm, selected building is added to user's storage and user's money decrease.
+1. At store, there are page buttons. Default page is 1. There are maximum 8 items for each page. Clicking each page button show items in each page.
+2. If user click any item, confirm appear.
+   - 2.1 If user confirm, selected item is added to user's storage and user's money decrease.
    - 2.2 If user do not confirm, nothing changes.
 
 #### Acceptance
-1. Clicking page button return maximum 8 buildings it contains.
-2. if any building selected by clicking and purchase is confirmed, make sure reducing the proper amount of user's money and new building added to storage.
+1. Clicking page button return maximum 8 items it contains.
+2. if any item selected by clicking and purchase is confirmed, make sure reducing the proper amount of user's money and new item added to storage.
 
 <br/>
 
 #### Feature
-F13-3. Search buildings in store
+F13-3. Filter items in store
 
 #### Actor
-Who want to find buildings in effective way
+Who want to find items in effective way
 
 #### Scenario
-1. At [13. Store page], there are two buttons at top of the window, 'latest' and 'alphabetical'. (Default: latest)
-   - 1.1 Clicking 'latest' button sort buildings by latest.
-   - 1.2 Clicking 'alphabetical' button sort buildings in alphabetical order.
+1. At store, there is 'select category' button. Clicking it shows buttons, 'all', 'theme', and other categories. (Default: all)
+2. Clicking each button that appeared when 'select category' button find items with matching category and show them exclusively.
 
 #### Acceptance Test
-1. If 'latest' button clicked, make sure that the later one is more in front.
-2. If 'alphabetical' button clicked, make sure that they are sorted properly.
+1. Clicking 'select sort method' button returns buttons which match to each category.
+1. If category button clicked, only the items in the category are returned.
+
+<br/>
+
+#### Feature
+F13-4. Back to storage page
+
+#### Actor
+who finished buying items.
+
+#### Scenario
+1. At store page, clicking 'back to storage page' button makes the user move to storage page.
+
+#### Acceptance Test
+1. Clicking 'back to storage page' button changes current page to storage page.
 
 <br/>
 
@@ -542,11 +610,16 @@ Who want to find buildings in effective way
 | F10-1 | Write explanation | **Sprint 4** | ![Progress](https://progress-bar.dev/0/) |
 | F10-2 | Back to problem detail page | **Sprint 4** | ![Progress](https://progress-bar.dev/0/) |
 | F11-1 | Go to decorate page | **Sprint 5** | ![Progress](https://progress-bar.dev/0/) |
-| F12-1 | Place a building | **Sprint 5** | ![Progress](https://progress-bar.dev/0/) |
-| F12-2 | Search buildings in storage | **Sprint 5** | ![Progress](https://progress-bar.dev/0/) |
+| F11-2 | Back to profile page | **Sprint 5** | ![Progress](https://progress-bar.dev/0/) |
+| F11-1 | Go to storage page | **Sprint 5** | ![Progress](https://progress-bar.dev/0/) |
+| F12-2 | Place items | **Sprint 5** | ![Progress](https://progress-bar.dev/0/) |
+| F12-3 | Filter items in storage | **Sprint 5** | ![Progress](https://progress-bar.dev/0/) |
+| F12-4 | Sort items in storage | **Sprint 5** | ![Progress](https://progress-bar.dev/0/) |
+| F12-5 | Back to decorate page | **Sprint 5** | ![Progress](https://progress-bar.dev/0/) |
 | F13-1 | Go to store page | **Sprint 5** | ![Progress](https://progress-bar.dev/0/) |
-| F13-2 | Buy building | **Sprint 5** | ![Progress](https://progress-bar.dev/0/) |
-| F13-3 | Search buildings in store | **Sprint 5** | ![Progress](https://progress-bar.dev/0/) |
+| F13-2 | Buy items | **Sprint 5** | ![Progress](https://progress-bar.dev/0/) |
+| F13-3 | Filter items in store | **Sprint 5** | ![Progress](https://progress-bar.dev/0/) |
+| F13-4 | Back to storage page | **Sprint 5** | ![Progress](https://progress-bar.dev/0/) |
 
 <br/>
 <br/>
