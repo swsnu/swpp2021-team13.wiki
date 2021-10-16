@@ -13,7 +13,7 @@
 |JeonHyeong Lee|2014-16200|Zagoshipda|
 |SangWon Beak|2016-12632|TLB-MISS|
 |MyeongSeop Jeon|2017-11655|clarkindy|
-|JongHyon Kim|2019-14461|mman3|
+|JongHyon Kim|2019-14461|mman39|
 
 <br/>
 <br/>
