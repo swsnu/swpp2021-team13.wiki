@@ -149,7 +149,7 @@ Registered User who want to get information about themselves
 3. When the user clicks the drop-down, the user can find 'view profile' button.
 4. When the user clicks the 'view profile' button, the user is directed to their 'Profile' page.
 
-#### Scenario: View the summary of the user profile
+#### Scenario: View the summary and statistics of the user
 
 1. The 'Profile' page consists of one or more tabs. When the user accesses a 'Profile' page, the default tab they see is the 'Summary' tab.
 2. On the upper part of the page, user can see their username and email. The user can also find their introduction, which is a text describing the user, if they have written one.
