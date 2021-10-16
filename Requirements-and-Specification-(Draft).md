@@ -508,11 +508,10 @@ Decorator who want to buy some buildings to decorate their city
 | 12-1 | Store buildings in storage | **Sprint 5** | ![Progress](https://progress-bar.dev/0/) |
 | 13-1 | Buy buildings in store | **Sprint 5** | ![Progress](https://progress-bar.dev/0/) |
 
-
 ## User Interface Requirements
 
 Entire user interface requirements can be found on [swpp2021-team13-User Interface Requirements.drawio](https://app.diagrams.net/#G1HSn1YNFDNVuT6Ec7wFJ6UxW-gtCcHiV6)
-![user interface requirements](https://user-images.githubusercontent.com/34166218/137554341-c5299a62-adbe-4cd2-b3f4-24b61d659e51.PNG)
-![1  Welcome page](https://user-images.githubusercontent.com/34166218/137554551-bfb58ef4-62c1-42f1-a755-fbcf18e9cb86.PNG)
-![2  Sign up page](https://user-images.githubusercontent.com/34166218/137553657-983340e2-5fd7-408d-b679-a0dfe3517f95.PNG)
-![3  Profile page](https://user-images.githubusercontent.com/34166218/137553652-307082e5-f905-4adb-be3e-93a5aa3dd85e.PNG)
+![user interface requirements](https://user-images.githubusercontent.com/38944425/137565750-29cf6d4b-c727-41a0-90dc-a0bbbe0ff494.png)
+![1\. Welcome page](https://user-images.githubusercontent.com/38944425/137565777-9e5dbf13-1297-4b25-b4c9-b7ecb34b4b86.png)
+![2\. Sign up page](https://user-images.githubusercontent.com/38944425/137565776-7eeb043b-f1b1-45e6-be04-0e2f13188738.png)
+![3\. Profile page](https://user-images.githubusercontent.com/38944425/137565774-5ff46580-0f82-42cb-8e0b-69ec0b6bcfe7.png)
