@@ -154,6 +154,7 @@ Registered User who want to get information about themselves
 1. The 'Profile' page consists of one or more tabs. When the user accesses a 'Profile' page, the default tab they see is the 'Summary' tab.
 2. On the upper part of the page, user can see their username and email. The user can also find their introduction, which is a text describing the user, if they have written one.
 3. Below the username, email, and introduction, there is a button labeled 'edit introduction', or 'write an introduction' if the user does not have an introduction. When the user clicks it, an input text box appears where the introduction should have been, and confirm button and cancel button appears where 'edit introduction' button was. Then, the user can modify the introduction and either save the change or roll back to previous introduction.
+4. There is also a 'Statistics' tab, which shows various statistics about the user's activity in ProbLoom, such as the 'account age', which is the time passed since the user signed up.
 
 #### Acceptance Tests
 
@@ -170,6 +171,12 @@ Registered User who want to get information about themselves
    - And the user writes a new introduction
    - If the user clicks confirm button, then the user should see the new introduction
    - If the user clicks cancel button, then the user should see the previous introduction
+   - If the user clicks cancel button after modifying the introduction, then the user should be asked to confirm the discard of changes before the user see the previous introduction
+     - If the user does not confirm, the user should be able to resume modifying the introduction
+4. - Given the user is on 'Summary' tab
+   - When the user clicks the 'Statistics' tab
+   - The active tab should be changed from 'Summary' tab to 'Statistics' tab
+   - And the user should be able to see their 'account age'
 
 
 ## User Stories for the Future
@@ -205,7 +212,7 @@ Problem solver who wants to find new problems, or problem creator who wants to s
 
 1. If the user presses the 'search' button without entering anything into the search bar, the default page is displayed.
 2. If user enters a search term in the search bar and click the 'search' button, problem sets with title (or content if user selects 'content' in 'detail' drop-down) containing the search term are listed.
-3. If user selects 'own' in 'detail' drop-down then presses the 'search' button, user will be searched among the problem sets you have created.
+3. If user selects 'own' in 'detail' drop-down then presses the 'search' button, user will be searched among the problem sets they have created.
 4. After selecting tags, click the confirm button below to apply the selected tag. but if user clicks the cancel button below or click the 'tag' button again, the selected tags are not applied.
 5. After clicking confirm button in tag list, if user enters a search term again and press 'search' button, problem sets to which the tag is applied are listed.
 6. If user selects a sorting method in 'sort' drop-down then presses the 'search' button, problem sets to which the sorting method is applied are listed.
@@ -236,8 +243,9 @@ Problem creator who wants to create new problems
 
 #### Acceptance tests
 
-1. Rules for A to G should be passed.
-2. User can go back to 'Problem set search page'.
+1. When user fills in all the fields with valid values and clicks confirm button, the problem set should be generated and user should be sent back to 'Problem set search page'.
+2. When user clicks confirm button without providing valid values in all fields, the user should be notified of the error and remain in the 'Problem set create page'.
+2. When user clicks 'back' button, user should be sent back to 'Problem set search page' without making a problem set.
 
 
 ## 6. Problem set detail page
@@ -282,8 +290,8 @@ Problem solver who want to try problems
 3. The user can see the content of problem, and the answer area. The content of answer area depends on the type of the problem.
    1. A list of options appears on answer area if it is a multiple choice problem. The user can click an answer to choose it.
    2. Input text box appears on answer area if it is a subjective problem. The user can write their answer in input.
-4. When the user clicks the 'submit' button, result will be shown according to the correctness of the answer. After the user acknowledges the result, user returns to 'Problem set detail' page.
-5. When the user clicks the 'back' button, the user is prompted to leave the page. After the user confirms, the user returns to 'Problem set detail' page.
+4. When the user clicks the 'submit' button, result will be shown according to the correctness of the answer. After the user acknowledges the result, user is sent back to 'Problem set detail' page.
+5. When the user clicks the 'back' button, the user is prompted to leave the page. After the user confirms, the user is sent back to 'Problem set detail' page.
 6. If the user has submitted the answer in 'Problem set solve' page, the problem state of the corresponding problem in 'Problem set detail' is updated accordingly.
 
 #### Acceptance Test
@@ -338,19 +346,19 @@ Problem solver who wants more detailed explanation or opinions, or problem creat
 #### Scenario: Sort explanations
 
 1. Assume that the user is signed in, and is on 'Explanations list' page.
-2. On 'Problem set explanation list' page, user can sort explanations by clicking buttons. If the select sort button clicked, two buttons which are 'latest' and 'recommendation' appear. (default order: 'latest')
-   1. Clicking 'latest' button sort explanations by latest explanations.
-   2. Clicking 'recommendations' button sort explanations in descending order by number of recommendations.
+2. On 'Problem set explanation list' page, user can sort explanations by clicking 'select sort' drop-down. If the 'select sort' drop-down is clicked, two options called 'latest' and 'recommendations' (default: 'latest') appear.
+   1. Clicking 'latest' option sort explanations by latest explanations.
+   2. Clicking 'recommendations' option sort explanations in descending order by number of recommendations.
 
 #### Acceptance Test
 
 1. - When user is changing the sorting order of explanations,
-   - If 'select sort' button clicked, 'latest' button and 'recommendation' button appear.
-   - If 'latest' button clicked, make sure that the later one is more in front.
-   - If 'recommendations' button clicked, make sure that the one with more recommendations is more in front.
+   - If 'select sort' drop-down is clicked, 'latest' option and 'recommendations' options appear.
+   - If 'latest' option is clicked, make sure that the later one is more in front.
+   - If 'recommendations' option is clicked, make sure that the one with more recommendations is more in front.
 2. - Clicking 'back' button should change current page to 'Problem set detail' page.
 3. - When user tries to see the list of explanation of a problem set,
-   - If problem state for user is not correct, 'Explanations' button is disabled.
+   - If problem state for user is not 'correct', 'Explanations' button is disabled.
    - Clicking 'Explanations' button changes current page to 'Problem set explanation list' page.
 
 
@@ -397,7 +405,7 @@ Problem solver or problem creator who want to write a detailed explanation about
 
 1. If problem state for user is not correct, 'write an explanation' button is disabled.
 2. Clicking 'write an explanation' button changes current page to 'Problem set explanation list' page.
-3. If 'submit' button clicked, check content of input.
+3. If 'submit' button is clicked, check content of input.
    1. If input is not empty, change current page to 'Problem set explanation list' page.
    2. If input is empty, there is no change.
 4. Clicking 'back' button changes current page to 'Problem set explanation page'.
@@ -483,7 +491,6 @@ Decorator who want to buy some items to decorate their city
 1. Assume that the user is signed in, and is on the 'Store' page.
 3. On 'Store', there is 'select category' button. Clicking it shows buttons, 'all', 'theme', and other categories. (Default: all)
    1. Clicking each button that appeared when 'select category' button find matched items and show them exclusively.
-
 
 #### Acceptance Test
 
