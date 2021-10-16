@@ -15,7 +15,7 @@
 | JeonHyeong Lee  | 2014-16200 | `Zagoshipda` |
 | Sangwon Beak    | 2016-12632 | `TLB-MISS`   |
 | Myeongseop Jeon | 2017-11655 | `clarkindy`  |
-| JongHyon Kim    | 2019-14461 | `mman3`      |
+| JongHyon Kim    | 2019-14461 | `mman39`      |
 
 ---
 
@@ -338,13 +338,14 @@ Problem solver who wants more detailed explanation or opinions, or problem creat
 #### Scenario: Sort explanations
 
 1. Assume that the user is signed in, and is on 'Explanations list' page.
-2. On 'Problem set explanation list' page, user can sort explanations by clicking buttons. There are two buttons which are 'latest' and 'recommendations'. (default order: 'latest')
+2. On 'Problem set explanation list' page, user can sort explanations by clicking buttons. If the select sort button clicked, two buttons which are 'latest' and 'recommendation' appear. (default order: 'latest')
    1. Clicking 'latest' button sort explanations by latest explanations.
    2. Clicking 'recommendations' button sort explanations in descending order by number of recommendations.
 
 #### Acceptance Test
 
 1. - When user is changing the sorting order of explanations,
+   - If 'select sort' button clicked, 'latest' button and 'recommendation' button appear.
    - If 'latest' button clicked, make sure that the later one is more in front.
    - If 'recommendations' button clicked, make sure that the one with more recommendations is more in front.
 2. - Clicking 'back' button should change current page to 'Problem set detail' page.
@@ -422,72 +423,77 @@ Registered user who want to decorate their profile page
 
 ## 12. Storage page
 
-### Feature 12-1. Store buildings in storage
+### Feature 12-1. Store items in storage
 
 #### Actor
 
-Decorator who wants to place buildings they have
+Decorator who wants to place items they have
 
-#### Scenario: Place a building from the storage
+#### Scenario: Place a item from the storage
 
 1. Assume that the user is signed in, and is on the 'Decorate' page.
-2. On 'Decorate' page, clicking 'storage' button shows 'Storage' page with buildings which user has.
-3. On 'Storage' page, there are page buttons. Default page is 1. There are 8 buildings for each page. Clicking each page button show buildings on each page.
-4. When user click any building, the building is selected and the user returns to 'Decorate' page with grid. When user clicks any empty space on the grid, the selected building is placed there. The grid disappears after the building is placed.
+2. On 'Decorate' page, clicking 'storage' button shows 'Storage' page with items which user has.
+3. On 'Storage' page, there are page buttons. Default page is 1. There are at most 8 items for each page. Clicking each page button show items on each page.
+4. When user clicks any item, status of user's city and also appearance of it change according to what the user selected.
 
-#### Scenario: Search buildings in storage
+#### Scenario: Search items in storage
 
 1. Assume that the user is signed in, and is on the 'Storage' page.
-2. On 'Storage' page, there are two buttons at top of the window, 'latest' and 'alphabetical' (default: latest).
-   1. Clicking 'latest' button sort buildings by latest.
-   2. Clicking 'alphabetical' button sort buildings in alphabetical order.
+2. On 'Storage' page, there is 'select sort method' button. Clicking it shows two buttons, 'latest' and 'alphabetical' (default: latest).
+   1. Clicking 'latest' button sort items by latest.
+   2. Clicking 'alphabetical' button sort items in alphabetical order.
+3. On 'Storage', there is 'select category' button. Clicking it shows buttons, 'all', 'theme', and other categories. (Default: all)
+   1. Clicking each button that appeared when 'select category' button find matched items and show them exclusively.
+
 
 #### Acceptance Test
 
 1. - Given the user is on 'Decorate' page,
    - If 'storage' button clicked, new window with storage appears.
-   - Clicking page button return 8 buildings it contains.
-   - If a building is selected by clicking, storage window disappear and return to original city window with grid.
-   - Building is added to city in proper place after clicking empty space of grid.
-2. - When the user is viewing list of buildings,
+   - Clicking page button return 8 items it contains.
+   - If a item is selected by clicking, storage window disappear and return to original city window with grid.
+   - Item is added to city in proper place after clicking empty space of grid.
+2. - When the user is viewing list of items,
+   - If 'select sort method' button clicked, two buttons, 'latest' and 'alphabetical' button, appear.
    - If 'latest' button clicked, make sure that the later one is more in front.
    - If 'alphabetical' button clicked, make sure that they are sorted properly.
+   - If 'select category' button clicked, some buttons that indicate categories appear.
+   - If any category button clicked, only items with matched category appear.
 
 
 ## 13. Store page
 
-### Feature 13-1. Buy buildings in store
+### Feature 13-1. Buy items in store
 
 #### Actor
 
-Decorator who want to buy some buildings to decorate their city
+Decorator who want to buy some items to decorate their city
 
-#### Scenario: Buy a building
+#### Scenario: Buy an item
 
 1. Assume that the user is signed in, and is on the 'Storage' page.
 2. On 'Storage' page, clicking 'store' button makes the user move to 'Store' page.
-3. On 'Store' page, there are page buttons. Default page is 1. There are maximum 8 buildings for each page. Clicking each page button show buildings on each page.
-4. If user click any building, confirm button appear.
-   1. If user confirm, selected building is added to user's storage and user's money decrease.
+3. On 'Store' page, there are page buttons. Default page is 1. There are maximum 8 items for each page. Clicking each page button show items on each page.
+4. If user click any item, confirm button appear.
+   1. If user confirm, selected item is added to user's storage and user's money decrease.
    2. If user do not confirm, nothing changes.
 
-#### Scenario: Search buildings in store
+#### Scenario: Search items in store
 
 1. Assume that the user is signed in, and is on the 'Store' page.
-2. At 'Store' page, there are two buttons at top of the window, 'latest' and 'alphabetical' (default: latest).
-   1. Clicking 'latest' button sort buildings by latest.
-   2. Clicking 'alphabetical' button sort buildings in alphabetical order.
+3. On 'Store', there is 'select category' button. Clicking it shows buttons, 'all', 'theme', and other categories. (Default: all)
+   1. Clicking each button that appeared when 'select category' button find matched items and show them exclusively.
 
 
 #### Acceptance Test
 
 1. - When the user is in 'Storage' page, clicking 'store' button changes current page to 'Store' page.
 2. - Given that the user is in 'Store' page,
-   - Clicking page button should return maximum 8 buildings it contains.
-   - If any building selected by clicking and purchase is confirmed, make sure reducing the proper amount of user's money and new building added to storage.
-3. - When the user is viewing list of buildings,
-   - If 'latest' button clicked, make sure that the later one is more in front.
-   - If 'alphabetical' button clicked, make sure that they are sorted properly.
+   - Clicking page button should return maximum 8 items it contains.
+   - If any item selected by clicking and purchase is confirmed, make sure reducing the proper amount of user's money and new item added to storage.
+3. - When the user is viewing list of items,
+   - If 'select category' button clicked, some buttons that indicate categories appear.
+   - If any category button clicked, only items with matched category appear.
 
 ## Sprint
 
@@ -505,8 +511,8 @@ Decorator who want to buy some buildings to decorate their city
 | 9-2 | Recommend explanation | **Sprint 4** | ![Progress](https://progress-bar.dev/0/) |
 | 10-1 | Write explanation | **Sprint 4** | ![Progress](https://progress-bar.dev/0/) |
 | 11-1 | Go to decorate page | **Sprint 5** | ![Progress](https://progress-bar.dev/0/) |
-| 12-1 | Store buildings in storage | **Sprint 5** | ![Progress](https://progress-bar.dev/0/) |
-| 13-1 | Buy buildings in store | **Sprint 5** | ![Progress](https://progress-bar.dev/0/) |
+| 12-1 | Store items in storage | **Sprint 5** | ![Progress](https://progress-bar.dev/0/) |
+| 13-1 | Buy items in store | **Sprint 5** | ![Progress](https://progress-bar.dev/0/) |
 
 ## User Interface Requirements
 
