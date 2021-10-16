@@ -70,7 +70,7 @@ We also believe that the reason why learning is so tedious is partly because the
 |     12 | Storage page |
 |     13 | Store page |
 
-![storyboard_summary](https://user-images.githubusercontent.com/34166218/137546772-992e8269-17a8-4434-a530-2d82289671d0.PNG)
+![storyboard_summary](https://user-images.githubusercontent.com/38944425/137577121-2e182082-50f0-47b7-a2dd-78f37d19b28c.png)
 
 
 ## User Stories
@@ -317,10 +317,10 @@ Problem creator who wants to edit their own problem set
 1. Assume that the user is signed in, and is on 'Problem set detail' page.
 2. When the user clicks the 'edit prop' button, the user is redirected to the 'Problem set edit' page.
 3. The 'Problem set edit' page is almost the same as the 'Problem set create' page. However, existing problems in the problem set are displayed as they are.
-4. There is a list of problem numbers at the top of the page. There is an 'edit' button at the bottom of the page.
-5. When user edits the problem set and clicks the 'edit' button, the problem set is edited.
+4. There is a list of problem numbers at the top of the page. There is a confirm button at the bottom of the page.
+5. When user edits the problem set and clicks the confirm button, the problem set is edited.
 6. When user clicks the 'back' button, the problem set is not edited. If user has made changes to the problem set, the user is prompted to confirm their choice.
-7. After the user clicks the 'edit' button or clicks 'back' button and confirms their choice, the user is sent back to the 'Problem set search' page.
+7. After the user clicks the confirm button or clicks 'back' button and confirms their choice, the user is sent back to the 'Problem set search' page.
 
 #### Acceptance Test
 
@@ -346,16 +346,16 @@ Problem solver who wants more detailed explanation or opinions, or problem creat
 #### Scenario: Sort explanations
 
 1. Assume that the user is signed in, and is on 'Explanations list' page.
-2. On 'Problem set explanation list' page, user can sort explanations by clicking 'select sort' drop-down. If the 'select sort' drop-down is clicked, two options called 'latest' and 'recommendations' (default: 'latest') appear.
-   1. Clicking 'latest' option sort explanations by latest explanations.
-   2. Clicking 'recommendations' option sort explanations in descending order by number of recommendations.
+2. On 'Problem set explanation list' page, user can sort explanations by clicking 'select sort method' button. If the 'select sort method' button is clicked, two buttons called 'latest' and 'recommendations' (default: 'latest') appear.
+   1. Clicking 'latest' button sort explanations by latest explanations.
+   2. Clicking 'recommendations' button sort explanations in descending order by number of recommendations.
 
 #### Acceptance Test
 
 1. - When user is changing the sorting order of explanations,
-   - If 'select sort' drop-down is clicked, 'latest' option and 'recommendations' options appear.
-   - If 'latest' option is clicked, make sure that the later one is more in front.
-   - If 'recommendations' option is clicked, make sure that the one with more recommendations is more in front.
+   - If 'select sort method' button is clicked, 'latest' button and 'recommendations' button appear.
+   - If 'latest' button is clicked, make sure that the later one is more in front.
+   - If 'recommendations' button is clicked, make sure that the one with more recommendations is more in front.
 2. - Clicking 'back' button should change current page to 'Problem set detail' page.
 3. - When user tries to see the list of explanation of a problem set,
    - If problem state for user is not 'correct', 'Explanations' button is disabled.
@@ -399,7 +399,7 @@ Problem solver or problem creator who want to write a detailed explanation about
 5. When the user fills in the text box and click the 'submit' button, the user can see the message 'Submit successful'.
    1. If the input is empty, 'Empty explanation cannot be submitted' appears, and no changes are made.
 6. When user clicks the 'back' button, the explanation is not edited. If user has made changes on 'Problem set write explanation' page, the user is prompted to confirm their choice.
-7. After the user clicks the 'edit' button or clicks 'back' button and confirms their choice, the user is sent back to the 'Problem set explanation list' page.
+7. After the user clicks the 'submit' button or clicks 'back' button and confirms their choice, the user is sent back to the 'Problem set explanation list' page.
 
 #### Acceptance Test
 
@@ -448,7 +448,7 @@ Decorator who wants to place items they have
 
 1. Assume that the user is signed in, and is on the 'Storage' page.
 2. On 'Storage' page, there is 'select sort method' button. Clicking it shows two buttons, 'latest' and 'alphabetical' (default: latest).
-   1. Clicking 'latest' button sort items by latest.
+   1. Clicking 'latest' button sort items by the latest purchased ones.
    2. Clicking 'alphabetical' button sort items in alphabetical order.
 3. On 'Storage', there is 'select category' button. Clicking it shows buttons, 'all', 'theme', and other categories. (Default: all)
    1. Clicking each button that appeared when 'select category' button find matched items and show them exclusively.
@@ -524,7 +524,7 @@ Decorator who want to buy some items to decorate their city
 ## User Interface Requirements
 
 Entire user interface requirements can be found on [swpp2021-team13-User Interface Requirements.drawio](https://app.diagrams.net/#G1HSn1YNFDNVuT6Ec7wFJ6UxW-gtCcHiV6)
-![user interface requirements](https://user-images.githubusercontent.com/38944425/137565750-29cf6d4b-c727-41a0-90dc-a0bbbe0ff494.png)
-![1\. Welcome page](https://user-images.githubusercontent.com/38944425/137565777-9e5dbf13-1297-4b25-b4c9-b7ecb34b4b86.png)
-![2\. Sign up page](https://user-images.githubusercontent.com/38944425/137565776-7eeb043b-f1b1-45e6-be04-0e2f13188738.png)
-![3\. Profile page](https://user-images.githubusercontent.com/38944425/137565774-5ff46580-0f82-42cb-8e0b-69ec0b6bcfe7.png)
+![user interface requirements](https://user-images.githubusercontent.com/38944425/137577111-f5b7ff3a-76ff-430c-85b1-7ab22dcacf68.png)
+![1\. Welcome page](https://user-images.githubusercontent.com/38944425/137577120-cd3910f5-269a-4800-a8da-21750c6201e6.png)
+![2\. Sign up page](https://user-images.githubusercontent.com/38944425/137577119-aa73ea45-7f6e-472e-8ce3-891b425901b5.png)
+![3\. Profile page](https://user-images.githubusercontent.com/38944425/137577116-8a167d84-314a-41f9-9b6c-0b2c064b515f.png)
