@@ -301,7 +301,7 @@ Problem solver who want to try problems
 3. If the problem type is subjective, input area appears.
 4. Clicking 'submit' button changes current page to 'Problem set detail' page.
 5. With right answer, state of the problem for user changes to 'correct'.
-6. With wrong answer, state of the problem for user changes to 'incorrect' if and only if the state was 'unsolved'.
+6. With wrong answer, state of the problem for user changes to 'incorrect' if the state was 'unsolved'.
 
 
 ## 8. Problem set edit page
