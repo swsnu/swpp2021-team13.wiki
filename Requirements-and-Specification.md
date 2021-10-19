@@ -437,7 +437,7 @@ Registered user who want to decorate their profile page
 
 Decorator who wants to place items they have
 
-#### Scenario: Place a item from the storage
+#### Scenario: Place an item from the storage
 
 1. Assume that the user is signed in, and is on the 'Decorate' page.
 2. On 'Decorate' page, clicking 'storage' button shows 'Storage' page with items which user has.
@@ -459,8 +459,7 @@ Decorator who wants to place items they have
 1. - Given the user is on 'Decorate' page,
    - If 'storage' button clicked, new window with storage appears.
    - Clicking page button return 8 items it contains.
-   - If a item is selected by clicking, storage window disappear and return to original city window with grid.
-   - Item is added to city in proper place after clicking empty space of grid.
+   - An item is added to city in proper place after clicking entry in storage.
 2. - When the user is viewing list of items,
    - If 'select sort method' button clicked, two buttons, 'latest' and 'alphabetical' button, appear.
    - If 'latest' button clicked, make sure that the later one is more in front.
