@@ -4,7 +4,7 @@
 
 | Version number | YYYY-MM-DD-DAY | Comment |
 |---|---|---|
-| 1.0 | 2021-10-23-SAT | Initial version with design and planning (system architecture, design details, implementation plan, testing plan) |
+| 0.1 | 2021-10-23-SAT | Writing design and planning (system architecture, design details, implementation plan, testing plan) |
 
 ### Team Information
 
@@ -29,6 +29,21 @@
 ##### Component
 |Component name|Method name|Parameters|Function|
 |---|---|---|---|
+|Welcom|
+|Sign up|
+|Profile|
+|Problem set search|
+|Problem set create|
+|Problem set detail|
+|Problem set solve|
+|Problem set edit|
+|Problem set explanation list|
+|Problem set write explanation|
+|Decorate|
+|Storage|
+|Store|
+|Topbar|
+
 
 ##### Relation
 
@@ -56,7 +71,7 @@
 | 5-1 | Problem set create | Make problem set | 3 | mid | 4 | |
 | 6-1 | Problem set detail | View each problem set | 3 | low | 4 | |
 | 6-2 | Problem set detail | Manipulate comments | 3 | mid | 4 | |
-| 7-1 | Problem set solve | Solving problem | 3 | high | 5 | |
+| 7-1 | Problem set solve | Solve problem | 3 | high | 5 | |
 | 8-1 | Problem set edit | Edit problem sets | 3 | mid | 4 | |
 | 9-1 | Problem set explanation list | Show explanation list | 4 | mid | 4 | |
 | 9-2 | Problem set explanation list | Recommend explanation | 4 | low | 3 | |
