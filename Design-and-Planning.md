@@ -4,7 +4,7 @@
 
 | Version number | YYYY-MM-DD-DAY | Comment |
 |---|---|---|
-| 0.1 | 2021-10-23-SAT | Writing design and planning (system architecture, design details, implementation plan, testing plan) |
+| 0.2 | 2021-10-23-SAT | Writing design and planning (system architecture, design details, implementation plan, testing plan) |
 
 ### Team Information
 
@@ -19,6 +19,24 @@
 #### Overview
 
 #### View
+##### Container
+|Container name|Function|
+|---|---|
+|Welcome|Sign in|
+|Sign up|Sign up|
+|Profile|Write and see user's profile. Check statistics.|
+|Problem set search|Search problem set by specific criteria.|
+|Problem set create|Create new problem set.|
+|Problem set detail|Check details of problem set.|
+| |Check comments of problem set and create/modify own comments.|
+|Problem set solve|Solve problem set|
+|Problem set edit|Edit problem set|
+|Problem set explanation list|See explanations for problem set.|
+| |Recommend nice explanations.|
+|Problem set write explanation|Create new explanation.|
+|Decorate|See appearance of user's city.|
+|Storage|Check items in user's storage.|
+|Store|Buy new items.|
 
 #### Model
 
@@ -26,22 +44,44 @@
 
 ### Design Details
 #### Frontend Design
-##### Component
-|Component name|Method name|Parameters|Function|
+##### Container
+|Container name|Method name|Parameters|Function|
 |---|---|---|---|
-|Welcom|
+|Welcome|
 |Sign up|
 |Profile|
 |Problem set search|
 |Problem set create|
 |Problem set detail|
-|Problem set solve|
+|Problem set solve|onClickBackButton| |Redirect to problem set detail page.|
+| |onClickChoiceButton|index:Number|Update selected choice to index|
+| |onClickSubmitButton| |Check the answer and tell result by alert. Change user status according to the result. Redirect to problem set detail page.|
 |Problem set edit|
-|Problem set explanation list|
-|Problem set write explanation|
-|Decorate|
-|Storage|
-|Store|
+|Problem set explanation list|onClickBackButton| |Redirect to problem set detail page.|
+| |onClickWriteExplanationButton| |Redirect to problem set write explanation page.|
+| |onClickSortMethodButton| |Show new buttons with keys for sorting.|
+| |onClickLatestButton| |Sort explanation list by latest and show it.|
+| |onClickMostRecommendationButton| |Sort explanation list by most recommendation and show it.|
+| |onClickRecommendButton| |Toggle recommend state of user status. Increase or decrease recommend count of problem status according to recomend state of user status.|
+|Problem set write explanation|onClickBackButton| |Ask if the user leave the page though changes will not be saved. If confirmed, redirect to explanation list page. Otherwise, nothing changes.|
+| |onClickSubmitButton| |Check content. If it is not empty, create new explanation and add it to explanation list. Redirect to problem set explanation list page. Otherwise, request is denied and alert pops up.|
+|Decorate|onClickBackButton| |Redirect to profile page.|
+| |onClickStorageButton| |Redirect to storage page.|
+|Storage|onClickBackButton| |Redirect to decorate page.|
+| |onClickStoreButton| |Redirect to store page.|
+| |onClickPageButton|page:Number|Show entries in selected page #.|
+| |onClickCategoryButton| |Show new buttons with categories.|
+| |onClickAllButton| |Remove filter for category.|
+| |onClickSelectCategoryButton|category:string|Set filter for category. Show entries passed filter exclusively.|
+| |onClickSortMethodButton| |Show new buttons with keys for sorting.|
+| |onClickLatestButton| |Sort explanation list by latest and show it.|
+| |onClickAlphabeticalButton| |Sort explanation list alphabetically.|
+|Store|onClickBackButotn| |Redirect to storage page.|
+| |onClickBuyButton|id:Number|Check the amount of coins user has. If it is sufficient, decrease it by price of the selected one, and add it to the user's storage. Redirect to storage page. Otherwise, request is denied and alert pops up.|
+| |onClickPageButton|page:Number|Show entries in selected page #.|
+| |onClickSortMethodButton| |Show new buttons with keys for sorting.|
+| |onClickLatestButton| |Sort explanation list by latest and show it.|
+| |onClickAlphabeticalButton| |Sort explanation list alphabetically.|
 |Topbar|
 
 
@@ -51,10 +91,16 @@
 ##### API
 |Model|API|Get|Post|Put|Delete|
 |---|---|---|---|---|---|
-|User|
-|Problem|
-|Comment|
-|Explanation|
+|User|/api/user|Get list of all users|
+| |/api/user/:id/coin|Get the number of coins the user has| |Change the number of coins the user has| |
+| |/api/user/:id/decorate|Get list of all decorations the user has|Add a new decoration| | |
+| |/api/user/:id/decorate/:d_id|Get details of selected decoration| | | |
+|Problem|/api/problem|Get list of all problems|
+|Comment|/api/comment|Get list of all comments|
+|Explanation|/api/explanation|Get list of all explanation|Create new explanation| | |
+| |/api/explanation/:id|Get details of selected explanation| |Edit the explanation|Delete the explanation|
+|Decoration|/apix/decorate|Get list of all decorations|
+| |/api/decoration/:id|Get details of selected decoration|
 
 ### Implementation Plan
 #### Task Dependency
@@ -70,7 +116,7 @@
 | 4-1 | Problem set search | Search problem sets | 3 | high | 5 | |
 | 5-1 | Problem set create | Make problem set | 3 | mid | 4 | |
 | 6-1 | Problem set detail | View each problem set | 3 | low | 4 | |
-| 6-2 | Problem set detail | Manipulate comments | 3 | mid | 4 | |
+| 6-2 | Problem set detail | Modify comments | 3 | mid | 4 | |
 | 7-1 | Problem set solve | Solve problem | 3 | high | 5 | |
 | 8-1 | Problem set edit | Edit problem sets | 3 | mid | 4 | |
 | 9-1 | Problem set explanation list | Show explanation list | 4 | mid | 4 | |
