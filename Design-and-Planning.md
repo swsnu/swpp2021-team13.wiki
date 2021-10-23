@@ -4,7 +4,7 @@
 
 | Version number | YYYY-MM-DD-DAY | Comment |
 |---|---|---|
-| 0.3 | 2021-10-23-SAT | Writing design and planning (system architecture, design details, implementation plan, testing plan), added pic |
+| 0.4 | 2021-10-23-SAT | Writing design and planning (system architecture, design details, implementation plan, testing plan), added pic |
 
 ### Team Information
 
@@ -19,7 +19,11 @@
 #### Overview
 
 #### View
-![View](https://user-images.githubusercontent.com/84663712/138545957-fc95e4a8-0013-4699-9255-8cc511675f3d.png)
+##### Container
+![container](https://user-images.githubusercontent.com/84663712/138552157-93e7c26d-3f7a-44f1-b8b8-bbdba5d4df0c.png)
+
+##### Component
+![component](https://user-images.githubusercontent.com/84663712/138552160-a40c773b-7302-48ae-a4b7-4291c02961a6.png)
 
 |Page name|Function|
 |---|---|
