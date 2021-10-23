@@ -4,7 +4,7 @@
 
 | Version number | YYYY-MM-DD-DAY | Comment |
 |---|---|---|
-| 0.2 | 2021-10-23-SAT | Writing design and planning (system architecture, design details, implementation plan, testing plan) |
+| 0.3 | 2021-10-23-SAT | Writing design and planning (system architecture, design details, implementation plan, testing plan), added pic |
 
 ### Team Information
 
@@ -19,8 +19,9 @@
 #### Overview
 
 #### View
-##### Container
-|Container name|Function|
+![View](https://user-images.githubusercontent.com/84663712/138545957-fc95e4a8-0013-4699-9255-8cc511675f3d.png)
+
+|Page name|Function|
 |---|---|
 |Welcome|Sign in|
 |Sign up|Sign up|
@@ -84,7 +85,6 @@
 | |onClickAlphabeticalButton| |Sort explanation list alphabetically.|
 |Topbar|
 
-
 ##### Relation
 
 #### Backend Design
@@ -104,6 +104,7 @@
 
 ### Implementation Plan
 #### Task Dependency
+![Task Dependency](https://user-images.githubusercontent.com/84663712/138545963-14986499-8c8c-40e0-9495-904c81dbed83.png)
 
 #### Task Assignment
 |Feature|Page|Feature name|Sprint|Difficulty|Days for task|Assigned person|
