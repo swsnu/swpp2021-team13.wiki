@@ -87,7 +87,11 @@ Registered user who want to use ProbLoom
 
 1. When the user accesses ProbLoom, 'Welcome' page shows up. 'Sign In' box and 'Sign In' button appears.
 2. 'Sign In' box includes username or email field, password field.
-3. When the user types in all the fields in the box and click 'Sign In' button, the user can sign in. After signing in, the user is redirected to 'Problem set search' page.
+3. When the user types in all the fields in the box correctly and click 'Sign In' button, the user can sign in. After signing in, the user is redirected to 'Problem set search' page.
+4. The valid form of username, email, and password is as follows.
+* Username: A string of 1 to 30 characters including uppercase and lowercase letters, numbers, '_', and '-'.
+* Email: characters(except for whitespace and '@') @ characters(except for whitespace, '@' and '.') . 2-3 alphabets (. 2-3 alphabets _optional_)
+* Password: A string of 8 to 20 characters including uppercase and lowercase letters, numbers, '~', '!', '@', '#', '$', '%', '^', '&', and '*'.
 
 #### Acceptance tests
 
@@ -98,12 +102,12 @@ Registered user who want to use ProbLoom
 2. - Given the user has filled out the fields with valid email or username, and password
    - Given the given credentials does not match the user database
    - When the user clicks the 'Sign In' button
-   - The user should see the message containing 'Incorrect'
+   - The user should see the alert message containing _Incorrect username/email or password_
    - Then the user should remain in the Welcome page
 3. - Given the user has filled out the fields with invalid email, password, or username
    - When the user clicks the 'Sign In' button
-   - The user should see the message containing 'Invalid'
-   - Then the user should remain in the Welcome page and the invalid fields should be indicated
+   - The user should see the following alert message: _Invalid username/email or password_
+   - Then the user should remain in the Welcome page
 
 
 ## Feature 2. Sign up page
