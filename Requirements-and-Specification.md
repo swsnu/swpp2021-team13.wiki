@@ -104,7 +104,7 @@ Registered user who want to use ProbLoom
 3. - Given the user has filled out the fields with invalid email, password, or username
    - When the user clicks the confirm button
    - The user should see the message containing 'Invalid'
-   - Then the user should remain in the 'Sign up' page and the invalid fields should be indicated
+   - Then the user should remain in the 'Sign in' page and the invalid fields should be indicated
 
 
 ## Feature 2. Sign up page
