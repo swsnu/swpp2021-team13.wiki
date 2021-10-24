@@ -85,26 +85,25 @@ Registered user who want to use ProbLoom
 
 #### Scenario
 
-1. When the user accesses ProbLoom, 'Welcome' page shows up. 'Sign in' button appears.
-2. When the user clicks 'sign in' button, 'sign in' box appears.
-3. 'Sign in' box includes username or email field, password field, and confirm button.
-4. When the user types in all the fields in the box and click confirm button, the user can sign in. After signing in, the user is redirected to 'Problem set search' page.
+1. When the user accesses ProbLoom, 'Welcome' page shows up. 'Sign In' box and 'Sign In' button appears.
+2. 'Sign In' box includes username or email field, password field.
+3. When the user types in all the fields in the box and click 'Sign In' button, the user can sign in. After signing in, the user is redirected to 'Problem set search' page.
 
 #### Acceptance tests
 
 1. - Given the user has filled out the fields with valid email or username, and password
    - Given the given credentials matches the user database
-   - When the user clicks the confirm button
+   - When the user clicks the 'Sign In' button
    - The user should see the 'Problem set search' page
 2. - Given the user has filled out the fields with valid email or username, and password
    - Given the given credentials does not match the user database
-   - When the user clicks the confirm button
+   - When the user clicks the 'Sign In' button
    - The user should see the message containing 'Incorrect'
-   - Then the user should remain in the 'Sign in' page
+   - Then the user should remain in the Welcome page
 3. - Given the user has filled out the fields with invalid email, password, or username
-   - When the user clicks the confirm button
+   - When the user clicks the 'Sign In' button
    - The user should see the message containing 'Invalid'
-   - Then the user should remain in the 'Sign in' page and the invalid fields should be indicated
+   - Then the user should remain in the Welcome page and the invalid fields should be indicated
 
 
 ## Feature 2. Sign up page
