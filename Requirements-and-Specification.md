@@ -85,20 +85,21 @@ Registered user who want to use ProbLoom
 
 #### Scenario
 
-1. When the user accesses ProbLoom, 'Welcome' page shows up. 'Sign In' box and 'Sign In' button appears.
+1. When the user accesses ProbLoom, 'Welcome' page shows up. 'Sign In' box, 'Sign In' button, and 'Sign Up' button appears.
 2. 'Sign In' box includes username or email field, password field.
 3. When the user types in all the fields in the box correctly and click 'Sign In' button, the user can sign in. After signing in, the user is redirected to 'Problem set search' page.
 4. The valid form of username, email, and password is as follows:
 * Username: A string of 1 to 30 characters including uppercase and lowercase letters, numbers, '_', and '-'.
 * Email: characters(except for whitespace and '@') @ characters(except for whitespace, '@' and '.') . 2-3 alphabets (. 2-3 alphabets _optional_)
 * Password: A string of 8 to 20 characters including uppercase and lowercase letters, numbers, '~', '!', '@', '#', '$', '%', '^', '&', and '*'.
+5. If a user wants to sign up for ProbLoom, user can click the 'Sign Up' button.
 
 #### Acceptance tests
 
 1. - Given the user has filled out the fields with valid email or username, and password
    - Given the given credentials matches the user database
    - When the user clicks the 'Sign In' button
-   - The user should see the 'Problem set search' page
+   - The user is redirected to 'Problem set search' page
 2. - Given the user has filled out the fields with valid email or username, and password
    - Given the given credentials does not match the user database
    - When the user clicks the 'Sign In' button
@@ -108,6 +109,8 @@ Registered user who want to use ProbLoom
    - When the user clicks the 'Sign In' button
    - The user should see the following alert message: '_Invalid username/email or password_'
    - Then the user should remain in the Welcome page
+4. - When the user clicks the 'Sign Up' button
+   - The user is redirected to 'Sign up' page
 
 
 ## Feature 2. Sign up page
@@ -120,21 +123,20 @@ Unregistered user who want to use ProbLoom
 
 #### Scenario
 
-1. When the user accesses ProbLoom, 'Welcome' page shows up. 'Sign up' button appears.
-2. When the user clicks 'sign up' button, sign up box appears.
-3. 'Sign up' box includes email field, password field, username field, and confirm button.
-4. When the user types in all the fields in the box and click confirm button, the user can sign up. After signing up, the user is redirected to 'Welcome' page.
+1. When the user accesses 'Sign up' page, 'Sign up' box appears.
+2. 'Sign up' box includes email field, password field, username field, and 'Sign Up' button.
+3. When the user types in all the fields in the box correctly and click 'Sign Up' button, the user can sign up.
 
 #### Acceptance Tests
 
 1. - Given the user has filled out the fields with valid email, password, and username
-   - When the user clicks the confirm button
-   - The user should see the message 'Account created'
-   - Then the user should see the 'Welcome' page
+   - When the user clicks the 'Sign Up' button
+   - The user should see the following alert message: _'Account created'_
+   - Then the user is redirected to the 'Welcome' page
 2. - Given the user has filled out the fields with invalid email, password, or username
-   - When the user clicks the confirm button
-   - The user should see the message containing 'Invalid'
-   - Then the user should remain in the 'Sign up' page and the invalid fields should be indicated
+   - When the user clicks the 'Sign Up' button
+   - The user should see the following alert message: _'You can't sign up. There are invalid username/email or password'_
+   - Then the user should remain in the 'Sign up' page
 
 
 ## 3. Profile page
