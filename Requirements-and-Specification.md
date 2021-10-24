@@ -102,11 +102,11 @@ Registered user who want to use ProbLoom
 2. - Given the user has filled out the fields with valid email or username, and password
    - Given the given credentials does not match the user database
    - When the user clicks the 'Sign In' button
-   - The user should see the alert message containing _Incorrect username/email or password_
+   - The user should see the following alert message '_Incorrect username/email or password_'
    - Then the user should remain in the Welcome page
 3. - Given the user has filled out the fields with invalid email, password, or username
    - When the user clicks the 'Sign In' button
-   - The user should see the following alert message: _Invalid username/email or password_
+   - The user should see the following alert message: '_Invalid username/email or password_'
    - Then the user should remain in the Welcome page
 
 
