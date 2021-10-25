@@ -17,7 +17,7 @@
 
 ### System Architecture
 #### Overview
-![Overview](https://user-images.githubusercontent.com/84663712/138634177-fcf50b29-2b98-48d5-9c89-657827308492.png)
+![Overview](https://user-images.githubusercontent.com/84663712/138634792-08a24a6e-a2b9-40a8-a353-4b66b35f25c4.png)
 
 #### View
 ##### Container
@@ -45,10 +45,10 @@
 |Store|Buy new items.|
 
 #### Model
-![Model](https://user-images.githubusercontent.com/84663712/138634183-6dffe363-a39d-441b-90f6-854a515028a2.png)
+![Model](https://user-images.githubusercontent.com/84663712/138634796-1635554b-3d1d-43bf-8e19-9eb8b65882b2.png)
 
 #### Controller
-![Controller](https://user-images.githubusercontent.com/84663712/138634188-a71a6517-0610-47fe-bad0-c98b7cdc7961.png)
+![Controller](https://user-images.githubusercontent.com/84663712/138634798-683a4aae-9ab7-4c88-9acb-bb0d6a9437c4.png)
 
 ### Design Details
 #### Frontend Design
