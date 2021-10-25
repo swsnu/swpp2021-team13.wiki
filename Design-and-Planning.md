@@ -4,7 +4,7 @@
 
 | Version number | YYYY-MM-DD-DAY | Comment |
 |---|---|---|
-| 0.4 | 2021-10-23-SAT | Writing design and planning (system architecture, design details, implementation plan, testing plan), added pic |
+| 0.5 | 2021-10-23-SAT | Writing design and planning (system architecture, design details, implementation plan, testing plan), added pic |
 
 ### Team Information
 
@@ -17,6 +17,7 @@
 
 ### System Architecture
 #### Overview
+![Overview](https://user-images.githubusercontent.com/84663712/138634177-fcf50b29-2b98-48d5-9c89-657827308492.png)
 
 #### View
 ##### Container
@@ -44,8 +45,10 @@
 |Store|Buy new items.|
 
 #### Model
+![Model](https://user-images.githubusercontent.com/84663712/138634183-6dffe363-a39d-441b-90f6-854a515028a2.png)
 
 #### Controller
+![Controller](https://user-images.githubusercontent.com/84663712/138634188-a71a6517-0610-47fe-bad0-c98b7cdc7961.png)
 
 ### Design Details
 #### Frontend Design
