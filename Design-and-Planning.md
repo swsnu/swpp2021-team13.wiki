@@ -46,7 +46,7 @@
 |Shop|/shop|Buy new items.|
 
 #### Model
-![Model](https://user-images.githubusercontent.com/84663712/138724099-b701b3cb-4be8-492f-bcee-824134fd7ed5.png)
+![Model](https://user-images.githubusercontent.com/84663712/138728549-816637c6-d656-43bf-928c-e083fe8eca5f.png)
 
 #### Controller
 ![Controller](https://user-images.githubusercontent.com/84663712/138634798-683a4aae-9ab7-4c88-9acb-bb0d6a9437c4.png)
@@ -103,9 +103,10 @@
 |---|---|---|---|---|---|
 |User|/api/user|Get list of all users|Create a new user| | |
 | |/api/user/:id|Get info of the specific user| |Toggle login status| |
-| |/api/user/:id/coin|Get the number of coins the user has| |Change the number of coins the user has| |
-| |/api/user/:id/decorate|Get list of all decorations the user has|Add a new decoration| | |
-| |/api/user/:id/decorate/:d_id|Get details of selected decoration| | | |
+|UserProfile|/api/user/:id/profile|Get profile of the specific user| |Edit user introduction| |
+|UserStatistics|/api/user/:id/statistics|Get statistics of the specific user| | |
+|UserInventory|/api/user/:id/inventory/:id/coin|Get the number of coins the user has| |Change the number of coins the user has| |
+| |/api/user/:id/inventory/decorate|Get list of all decorations the user has|Add a new decoration| | |
 |Problem|/api/problem|Get list of all problems|
 |Comment|/api/comment|Get list of all comments|
 |Explanation|/api/explanation|Get list of all explanation|Create new explanation| | |
