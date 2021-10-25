@@ -4,7 +4,7 @@
 
 | Version number | YYYY-MM-DD-DAY | Comment |
 |---|---|---|
-| 0.5 | 2021-10-23-SAT | Writing design and planning (system architecture, design details, implementation plan, testing plan), added pic |
+| 0.6 | 2021-10-26-TUE | Writing design and planning (system architecture, design details, implementation plan, testing plan), added pic |
 
 ### Team Information
 
@@ -26,26 +26,27 @@
 ##### Component
 ![component](https://user-images.githubusercontent.com/84663712/138552160-a40c773b-7302-48ae-a4b7-4291c02961a6.png)
 
-|Page name|Function|
-|---|---|
-|Welcome|Sign in|
-|Sign up|Sign up|
-|Profile|Write and see user's profile. Check statistics.|
-|Problem set search|Search problem set by specific criteria.|
-|Problem set create|Create new problem set.|
-|Problem set detail|Check details of problem set.|
-| |Check comments of problem set and create/modify own comments.|
-|Problem set solve|Solve problem set|
-|Problem set edit|Edit problem set|
-|Problem set explanation list|See explanations for problem set.|
-| |Recommend nice explanations.|
-|Problem set write explanation|Create new explanation.|
-|Decorate|See appearance of user's city.|
-|Storage|Check items in user's storage.|
-|Store|Buy new items.|
+|Page name|Path|Function|
+|---|---|---|
+|Welcome|/login|Sign in|
+|Sign up|/signup|Sign up|
+|Profile|/user/:id/summary|Write and see user's profile.|
+| |/user/:id/statistics|Check user statistics.|
+|Problem set search|/problem/search|Search problem set by specific criteria.|
+|Problem set create|/problem/create|Create new problem set.|
+|Problem set detail|/problem/:id/detail|Check details of problem set.|
+| | |Check comments of problem set and create/modify own comments.|
+|Problem set solve|/problem/:id/solve|Solve problem set|
+|Problem set edit|/problem/:id/edit|Edit problem set|
+|Problem set explanation list|/problem/:id/explanation|See explanations for problem set.|
+| | |Recommend nice explanations.|
+|Problem set write explanation|/problem/:id/explanation/create|Create new explanation.|
+|Decorate|/user/:id/decorate|See appearance of user's city.|
+|Inventory|/user/:id/inventory|Check items in user's inventory.|
+|Shop|/shop|Buy new items.|
 
 #### Model
-![Model](https://user-images.githubusercontent.com/84663712/138634796-1635554b-3d1d-43bf-8e19-9eb8b65882b2.png)
+![Model](https://user-images.githubusercontent.com/84663712/138724099-b701b3cb-4be8-492f-bcee-824134fd7ed5.png)
 
 #### Controller
 ![Controller](https://user-images.githubusercontent.com/84663712/138634798-683a4aae-9ab7-4c88-9acb-bb0d6a9437c4.png)
@@ -55,8 +56,10 @@
 ##### Container
 |Container name|Method name|Parameters|Function|
 |---|---|---|---|
-|Welcome|
-|Sign up|
+|Welcome|onClickSignUpButton| |Redirect to sign up page|
+| |onClickSignInButton| |Find matched user to written login info. Redirect to problem set search page if it is successful. Otherwise, request is denied and an alert pops up.|
+|Sign up|onClickSignInButton| |Redirect to welcome page|
+| |onClickSignUpButton| |Check email/username, password is valid and password is same as password confirmation. Sign Up is confirmed if all test are passed. Redirect to welcome page. Otherwise, request is denied and an alert pops up.|
 |Profile|
 |Problem set search|
 |Problem set create|
@@ -72,11 +75,11 @@
 | |onClickMostRecommendationButton| |Sort explanation list by most recommendation and show it.|
 | |onClickRecommendButton| |Toggle recommend state of user status. Increase or decrease recommend count of problem status according to recomend state of user status.|
 |Problem set write explanation|onClickBackButton| |Ask if the user leave the page though changes will not be saved. If confirmed, redirect to explanation list page. Otherwise, nothing changes.|
-| |onClickSubmitButton| |Check content. If it is not empty, create new explanation and add it to explanation list. Redirect to problem set explanation list page. Otherwise, request is denied and alert pops up.|
+| |onClickSubmitButton| |Check content. If it is not empty, create new explanation and add it to explanation list. Redirect to problem set explanation list page. Otherwise, request is denied and an alert pops up.|
 |Decorate|onClickBackButton| |Redirect to profile page.|
-| |onClickStorageButton| |Redirect to storage page.|
-|Storage|onClickBackButton| |Redirect to decorate page.|
-| |onClickStoreButton| |Redirect to store page.|
+| |onClickInventoryButton| |Redirect to inventory page.|
+|Inventory|onClickBackButton| |Redirect to decorate page.|
+| |onClickShopButton| |Redirect to shop page.|
 | |onClickPageButton|page:Number|Show entries in selected page #.|
 | |onClickCategoryButton| |Show new buttons with categories.|
 | |onClickAllButton| |Remove filter for category.|
@@ -84,8 +87,8 @@
 | |onClickSortMethodButton| |Show new buttons with keys for sorting.|
 | |onClickLatestButton| |Sort explanation list by latest and show it.|
 | |onClickAlphabeticalButton| |Sort explanation list alphabetically.|
-|Store|onClickBackButotn| |Redirect to storage page.|
-| |onClickBuyButton|id:Number|Check the amount of coins user has. If it is sufficient, decrease it by price of the selected one, and add it to the user's storage. Redirect to storage page. Otherwise, request is denied and alert pops up.|
+|Shop|onClickBackButotn| |Redirect to inventory page.|
+| |onClickBuyButton|id:Number|Check the amount of coins user has. If it is sufficient, decrease it by price of the selected one, and add it to the user's inventory. Redirect to inventory page. Otherwise, request is denied and an alert pops up.|
 | |onClickPageButton|page:Number|Show entries in selected page #.|
 | |onClickSortMethodButton| |Show new buttons with keys for sorting.|
 | |onClickLatestButton| |Sort explanation list by latest and show it.|
@@ -98,7 +101,8 @@
 ##### API
 |Model|API|Get|Post|Put|Delete|
 |---|---|---|---|---|---|
-|User|/api/user|Get list of all users|
+|User|/api/user|Get list of all users|Create a new user| | |
+| |/api/user/:id|Get info of the specific user| |Toggle login status| |
 | |/api/user/:id/coin|Get the number of coins the user has| |Change the number of coins the user has| |
 | |/api/user/:id/decorate|Get list of all decorations the user has|Add a new decoration| | |
 | |/api/user/:id/decorate/:d_id|Get details of selected decoration| | | |
@@ -131,8 +135,8 @@
 | 9-2 | Problem set explanation list | Recommend explanation | 4 | low | 3 | |
 | 10-1 | Problem set write explanation | Write explanation | 4 | mid | 4 | |
 | 11-1 | Decorate | Go to decorate page | 5 | low | 3 | |
-| 12-1 | Storage | Store items in storage | 5 | mid | 4 | |
-| 13-1 | Store | Buy items in store | 5 | mid | 4 | |
+| 12-1 | Inventory | Store items in inventory | 5 | mid | 4 | |
+| 13-1 | Shop | Buy items in shop | 5 | mid | 4 | |
 
 ### Testing Plan
 Basically, target is 100% coverage. At least 90% coverage must be achieved.
