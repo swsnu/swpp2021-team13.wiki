@@ -85,8 +85,8 @@ Registered user who want to use ProbLoom
 
 #### Scenario
 
-1. When the user accesses ProbLoom, 'Welcome' page shows up. 'Sign In' box, 'Sign In' button, and 'Sign Up' button appears.
-2. 'Sign In' box includes username or email field, password field.
+1. When the user accesses ProbLoom, 'Welcome' page shows up. 'Sign In' box, and 'Sign Up' button appears.
+2. 'Sign In' box includes username or email field, password field, and 'Sign In' button.
 3. When the user types in all the fields in the box correctly and click 'Sign In' button, the user can sign in. After signing in, the user is redirected to 'Problem set search' page.
 4. The valid form of username, email, and password is as follows:
 * Username: A string of 1 to 30 characters including uppercase and lowercase letters, numbers, '_', and '-'.
