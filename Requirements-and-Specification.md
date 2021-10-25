@@ -142,6 +142,12 @@ Unregistered user who want to use ProbLoom
    - When the user clicks the 'Sign Up' button
    - The user should see the following alert message: _'You can't sign up. Passwords do not match.'_
    - Then the user should remain in the 'Sign up' page
+4. - Given the user has filled out the fields with valid username, email, and password
+   - When the username or email already exists in the database.
+   - When the user clicks the 'Sign Up' button
+   - The user should see the following alert message: _'Username already exists!'_ or _'Email already exists!'_
+     Two messages need to appear at the same time, the message for email takes precedence.
+   - Then the user should remain in the 'Sign up' page
 
 
 ## 3. Profile page
