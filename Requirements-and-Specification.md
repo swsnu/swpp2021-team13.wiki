@@ -124,18 +124,23 @@ Unregistered user who want to use ProbLoom
 #### Scenario
 
 1. When the user accesses 'Sign up' page, 'Sign up' box appears.
-2. 'Sign up' box includes email field, password field, username field, and 'Sign Up' button.
+2. 'Sign up' box includes username field, email field, password field, confirm password field, and 'Sign Up' button.
 3. When the user types in all the fields in the box correctly and click 'Sign Up' button, the user can sign up.
 
 #### Acceptance Tests
 
-1. - Given the user has filled out the fields with valid email, password, and username
+1. - Given the user has filled out the fields with valid username, email, and password(and confirm password field)
    - When the user clicks the 'Sign Up' button
    - The user should see the following alert message: _'Account created'_
    - Then the user is redirected to the 'Welcome' page
-2. - Given the user has filled out the fields with invalid email, password, or username
+2. - Given the user has filled out the fields with invalid username, email, and password
    - When the user clicks the 'Sign Up' button
    - The user should see the following alert message: _'You can't sign up. There are invalid username/email or password'_
+   - Then the user should remain in the 'Sign up' page
+3. - Given the user has filled out the fields with valid username, email, and password
+   - But, the password field and the confirm password field do not match.
+   - When the user clicks the 'Sign Up' button
+   - The user should see the following alert message: _'You can't sign up. Passwords do not match.'_
    - Then the user should remain in the 'Sign up' page
 
 
