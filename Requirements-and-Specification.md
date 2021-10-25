@@ -540,7 +540,7 @@ Decorator who want to buy some items to decorate their city
 ## User Interface Requirements
 
 Entire user interface requirements can be found on [swpp2021-team13-User Interface Requirements.drawio](https://app.diagrams.net/#G1HSn1YNFDNVuT6Ec7wFJ6UxW-gtCcHiV6)
-![user interface requirements](https://user-images.githubusercontent.com/38944425/137577111-f5b7ff3a-76ff-430c-85b1-7ab22dcacf68.png)
-![1\. Welcome page](https://user-images.githubusercontent.com/38944425/137577120-cd3910f5-269a-4800-a8da-21750c6201e6.png)
-![2\. Sign up page](https://user-images.githubusercontent.com/38944425/137577119-aa73ea45-7f6e-472e-8ce3-891b425901b5.png)
+![user interface requirements](https://user-images.githubusercontent.com/77427895/138702469-23ca416f-498e-42c9-888d-d84e145e8776.png)
+![1\. Welcome page](https://user-images.githubusercontent.com/77427895/138702113-973f595a-2ff4-44d4-b8b8-9e61e8668027.png)
+![2\. Sign up page](https://user-images.githubusercontent.com/77427895/138702262-add5cf24-fb3d-49c3-abbe-bcd8196e0142.png)
 ![3\. Profile page](https://user-images.githubusercontent.com/38944425/137577116-8a167d84-314a-41f9-9b6c-0b2c064b515f.png)
