@@ -6,3 +6,5 @@ ProbLoom, educational web service that helps self-directed learning
 ## Documents
 
 ### [[Requirements and Specification]]
+
+### [[Design and Planning]]
