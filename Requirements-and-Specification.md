@@ -123,7 +123,7 @@ Unregistered user who want to use ProbLoom
 
 #### Scenario
 
-1. When the user accesses 'Sign up' page, 'Sign up' box appears.
+1. When the user accesses 'Sign up' page, 'Sign up' box and 'Sign In' button appears.
 2. 'Sign up' box includes username field, email field, password field, confirm password field, and 'Sign Up' button.
 3. When the user types in all the fields in the box correctly and click 'Sign Up' button, the user can sign up.
 
@@ -148,7 +148,8 @@ Unregistered user who want to use ProbLoom
    - The user should see the following alert message: _'Username already exists!'_ or _'Email already exists!'_
      Two messages need to appear at the same time, the message for email takes precedence.
    - Then the user should remain in the 'Sign up' page
-
+5. - When the user clicks the 'Sign in' button
+   - Then the user is redirected to the 'Welcome' page
 
 ## 3. Profile page
 
