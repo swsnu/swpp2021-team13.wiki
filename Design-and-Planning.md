@@ -34,7 +34,7 @@
 | |/user/:id/statistics|Check user statistics.|
 |Problem set search|/problem/search|Search problem set by specific criteria.|
 |Problem set create|/problem/create|Create new problem set.|
-|Problem set detail|/problem/:id|Check details of problem set.|
+|Problem set detail|/problem/:id/detail|Check details of problem set.|
 | | |Check comments of problem set and create/modify own comments.|
 |Problem set solve|/problem/:id/solve|Solve problem set|
 |Problem set edit|/problem/:id/edit|Edit problem set|
