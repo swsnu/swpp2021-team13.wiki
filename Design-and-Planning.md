@@ -4,7 +4,7 @@
 
 | Version number | YYYY-MM-DD-DAY | Comment |
 |---|---|---|
-| 0.6 | 2021-10-26-TUE | Writing design and planning (system architecture, design details, implementation plan, testing plan), added pic |
+| 0.7 | 2021-10-26-TUE | Writing design and planning (system architecture, design details, implementation plan, testing plan), added pic |
 
 ### Team Information
 
@@ -21,7 +21,7 @@
 
 #### View
 ##### Container
-![container](https://user-images.githubusercontent.com/84663712/138552157-93e7c26d-3f7a-44f1-b8b8-bbdba5d4df0c.png)
+![container](https://user-images.githubusercontent.com/84663712/138792305-ee174969-9cdf-4cf9-9e18-b42ee3c11a50.png)
 
 ##### Component
 ![component](https://user-images.githubusercontent.com/84663712/138552160-a40c773b-7302-48ae-a4b7-4291c02961a6.png)
@@ -34,7 +34,7 @@
 | |/user/:id/statistics|Check user statistics.|
 |Problem set search|/problem/search|Search problem set by specific criteria.|
 |Problem set create|/problem/create|Create new problem set.|
-|Problem set detail|/problem/:id/detail|Check details of problem set.|
+|Problem set detail|/problem/:id|Check details of problem set.|
 | | |Check comments of problem set and create/modify own comments.|
 |Problem set solve|/problem/:id/solve|Solve problem set|
 |Problem set edit|/problem/:id/edit|Edit problem set|
@@ -102,17 +102,23 @@
 |Model|API|Get|Post|Put|Delete|
 |---|---|---|---|---|---|
 |User|/api/user|Get list of all users|Create a new user| | |
-| |/api/user/:id|Get info of the specific user| |Toggle login status| |
-|UserProfile|/api/user/:id/profile|Get profile of the specific user| |Edit user introduction| |
-|UserStatistics|/api/user/:id/statistics|Get statistics of the specific user| | |
-|UserInventory|/api/user/:id/inventory/:id/coin|Get the number of coins the user has| |Change the number of coins the user has| |
+| |/api/user/:id|Get details of specific user| |Toggle login status| |
+|UserProfile|/api/user/:id/profile|Get profile of specific user| |Edit introduction of the user| |
+|UserStatistics|/api/user/:id/statistics|Get statistics of specific user| | |
+|UserInventory|/api/user/:id/inventory/coin|Get the number of coins the user has| |Change the number of coins the user has| |
 | |/api/user/:id/inventory/decorate|Get list of all decorations the user has|Add a new decoration| | |
-|Problem|/api/problem|Get list of all problems|
-|Comment|/api/comment|Get list of all comments|
+|Problem|/api/problem|Get list of all problems|Create a new problem| | |
+| |/api/problem/:id|Get details of specific problem| |Edit info of the problem|Delete the problem|
+| |/api/problem/:id/recommend|Get list of all recommenders|Add a new recommender| |Cancel recommendation|
+|Solved|/api/solved|Get list of all tries|Add new try with result| | |
+| |/api/solved/:u_id/:p_id|Get result of specific user for specific problem| |Set the result to 'correct'| |
+|Comment|/api/comment|Get list of all comments|Create new comment| | |
+| |/api/comment/:id|Get details of specific comment| |Edit content of the comment|Delete the comment|
 |Explanation|/api/explanation|Get list of all explanation|Create new explanation| | |
 | |/api/explanation/:id|Get details of selected explanation| |Edit the explanation|Delete the explanation|
-|Decoration|/apix/decorate|Get list of all decorations|
-| |/api/decoration/:id|Get details of selected decoration|
+| |/api/explanation/:id/recommend|Get list of all recommenders|Add a new recommender| |Cancel recommendation|
+|Decoration|/apix/decorate|Get list of all decorations| | | |
+| |/api/decoration/:id|Get details of selected decoration| | | |
 
 ### Implementation Plan
 #### Task Dependency
