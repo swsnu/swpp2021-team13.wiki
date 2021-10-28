@@ -4,7 +4,7 @@
 
 | Version number | YYYY-MM-DD-DAY | Comment |
 |---|---|---|
-| 0.7 | 2021-10-26-TUE | Writing design and planning (system architecture, design details, implementation plan, testing plan), added pic |
+| 0.8 | 2021-10-28-THU | Writing design and planning (system architecture, design details, implementation plan, testing plan), added pic |
 
 ### Team Information
 
@@ -49,7 +49,33 @@
 ![Model](https://user-images.githubusercontent.com/84663712/138728549-816637c6-d656-43bf-928c-e083fe8eca5f.png)
 
 #### Controller
-![Controller](https://user-images.githubusercontent.com/84663712/138634798-683a4aae-9ab7-4c88-9acb-bb0d6a9437c4.png)
+|View|Model|API|data|direction(to)|
+|---|---|---|---|---|
+|Welcome|User|/api/user/:id| |->|
+| |User|/api/user|list(User object)|<-|
+|Sign up|User|/api/user|User object|->|
+| |User|/api/user|list(User object)|<-|
+|Profile|UserProfile|/api/user/:id/profile|UserProfile object|<-|
+| | |/api/user/:id/profile|UserProfie object|->|
+| |UserStatistics|/api/user/:id/statistics|UserStatistics object|<-|
+|Problem set search|Problem|/api/problem|list(Problem object)|<-|
+| |Solved|/api/solved/:p_id|list(Solved object)|<-|
+|Problem set create|Problem|/api/problem|title, type, tag, difficulty, content, solution, creator|->|
+|Problem set detail|Problem|/api/problem/:id|Problem object|<-|
+| |Solved|/api/solved/:u_id/:p_id|result|<-|
+| |Comment|/api/comment/:p_id|list(Comment object)|<-|
+| | |/api/comment|id, content|->|
+|Problem set solve|Solved|/api/solved|Solved object|->|
+|Problem set edit|Problem|/api/problem/:id|title, type, tag, difficulty, content, solution|->|
+|Problem set explanation list|Explanation|/api/explanation/:p_id|list(Explanation object)|<-|
+|Problem set write explanation|Explanation|/api/explanation|content, creator|->|
+|Decorate|UserInventory|/api/user/:id/inventory/coins|coins|<-|
+| | |/api/user/:id/inventory/decoration|list(Decoration object)|<-|
+|Inventory|UserInventory|/api/user/:id/inventory/coins|coins|<-|
+| | |/api/user/:id/inventory/decoration|list(Decoration object)|<-|
+|Shop|Decoration|/api/decoration|list(Decoration object)|<-|
+| |UserInventory|/api/user/:id/inventory/coins|coins|->|
+| | |/api/user/:id/inventory/decoration|Decoration object|->|
 
 ### Design Details
 #### Frontend Design
@@ -60,14 +86,30 @@
 | |onClickSignInButton| |Find matched user to written login info. Redirect to problem set search page if it is successful. Otherwise, request is denied and an alert pops up.|
 |Sign up|onClickSignInButton| |Redirect to welcome page|
 | |onClickSignUpButton| |Check email/username, password is valid and password is same as password confirmation. Sign Up is confirmed if all test are passed. Redirect to welcome page. Otherwise, request is denied and an alert pops up.|
-|Profile|
-|Problem set search|
-|Problem set create|
-|Problem set detail|
+|Profile|onClickModifyIntroductionButton| |Change state to 'editing : true', which show text area to edit introduction.|
+| |onClickCancelIntroductionButton| |Ask the user want to cancel editing though changes will be lost. If confirmed, just change state to 'editting : false'.|
+| |onClickConfirmIntroductionButton| |Change introduction to the content in text area unless it is empty. Change state to 'editing : false'.|
+|Problem set search|onClickSearchButton| |Searche problem sets that match each filter and search term you set.|
+| |onClickDetailTab| |Provides a filter that applies the search term entered by the user to the title or content, and a filter that applies to open or own.|
+| |onClickTagButton| |Provides a filter that applies the search term entered by the user by tag.|
+| |onClickSortTab| |Provides a method for sorting the searched problem set.|
+| |onClickMakeProblemButton| |Redirect to the create problem page.|
+| |onClickTitle| |Redirect to the detail page of the clicked problem set title.|
+|Problem set create|onClickBackButton| |Cancel creating and redirect to problem set search page.|
+| |onClickConfirmButton| |Create a new problem.|
+|Problem set detail|onClickBackButton| |Redirect to problem set search page.|
+| |onClickSolveProblemButton| |Redirect to problem set solve page.|
+| |onClickEditProblemButton| |Redirect to problem edit page.|
+| |onClickExplanationButton| |Redirect to problem set explanation page.|
+| |onClickDeleteProblemButton| |Delete own problem set.|
+| |onClickCommentButton| |Post a new comment.|
+| |onClickEditCommentButton| |Edit own comments.|
+| |onClickDeleteCommentButton| |Delete own comments.|
 |Problem set solve|onClickBackButton| |Redirect to problem set detail page.|
 | |onClickChoiceButton|index:Number|Update selected choice to index|
 | |onClickSubmitButton| |Check the answer and tell result by alert. Change user status according to the result. Redirect to problem set detail page.|
-|Problem set edit|
+|Problem set edit|onClickBackButton| |Cancel editting and redirect to problem set detail page.|
+| |onClickConfirmButton| |Edit problem set made by user.|
 |Problem set explanation list|onClickBackButton| |Redirect to problem set detail page.|
 | |onClickWriteExplanationButton| |Redirect to problem set write explanation page.|
 | |onClickSortMethodButton| |Show new buttons with keys for sorting.|
@@ -106,11 +148,12 @@
 |UserProfile|/api/user/:id/profile|Get profile of specific user| |Edit introduction of the user| |
 |UserStatistics|/api/user/:id/statistics|Get statistics of specific user| | |
 |UserInventory|/api/user/:id/inventory/coin|Get the number of coins the user has| |Change the number of coins the user has| |
-| |/api/user/:id/inventory/decorate|Get list of all decorations the user has|Add a new decoration| | |
+| |/api/user/:id/inventory/decoration|Get list of all decorations the user has|Add a new decoration| | |
 |Problem|/api/problem|Get list of all problems|Create a new problem| | |
 | |/api/problem/:id|Get details of specific problem| |Edit info of the problem|Delete the problem|
 | |/api/problem/:id/recommend|Get list of all recommenders|Add a new recommender| |Cancel recommendation|
-|Solved|/api/solved|Get list of all tries|Add new try with result| | |
+|Solved|/api/solved| |Add new try with result| | |
+| |/api/solved/:p_id|Get result of specific problem| | | |
 | |/api/solved/:u_id/:p_id|Get result of specific user for specific problem| |Set the result to 'correct'| |
 |Comment|/api/comment|Get list of all comments|Create new comment| | |
 | |/api/comment/:id|Get details of specific comment| |Edit content of the comment|Delete the comment|
