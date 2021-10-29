@@ -4,7 +4,7 @@
 
 | Version number | YYYY-MM-DD-DAY | Comment |
 |---|---|---|
-| 0.8 | 2021-10-28-THU | Writing design and planning (system architecture, design details, implementation plan, testing plan), added pic |
+| 0.8 | 2021-10-29-FRI | Design and planning (system architecture, design details, implementation plan, testing plan)|
 
 ### Team Information
 
@@ -17,7 +17,7 @@
 
 ### System Architecture
 #### Overview
-![Overview](https://user-images.githubusercontent.com/84663712/138634792-08a24a6e-a2b9-40a8-a353-4b66b35f25c4.png)
+![Overview](https://user-images.githubusercontent.com/84663712/139382541-f8484a49-81d2-42fb-bf32-d49df37d3904.PNG)
 
 #### View
 ##### Container
@@ -49,6 +49,7 @@
 ![Model](https://user-images.githubusercontent.com/84663712/138728549-816637c6-d656-43bf-928c-e083fe8eca5f.png)
 
 #### Controller
+All data is carried by .json.
 |View|Model|API|data|direction(to)|
 |---|---|---|---|---|
 |Welcome|User|/api/user/:id| |->|
@@ -80,6 +81,7 @@
 ### Design Details
 #### Frontend Design
 ##### Container
+![Frontend](https://user-images.githubusercontent.com/84663712/139382555-cde6c9ee-6b1a-4a65-800e-ad5ef3f14233.PNG)
 |Container name|Method name|Parameters|Function|
 |---|---|---|---|
 |Welcome|onClickSignUpButton| |Redirect to sign up page|
@@ -135,9 +137,11 @@
 | |onClickSortMethodButton| |Show new buttons with keys for sorting.|
 | |onClickLatestButton| |Sort explanation list by latest and show it.|
 | |onClickAlphabeticalButton| |Sort explanation list alphabetically.|
-|Topbar|
+|Topbar|onClickLogOutButton| |Log out user and redirect to sign in page.|
+| |onClickProfileButton| |Redirect to profile page.|
 
 ##### Relation
+![Relation](https://user-images.githubusercontent.com/84663712/139382552-a187a16d-c93c-4676-a0d4-1b842e4ef32d.PNG)
 
 #### Backend Design
 ##### API
@@ -175,18 +179,18 @@
 | 3-1 | Profile | View user profile | 2 | low | 2 | Myeongseop Jeon |
 | 3-2 | Profile | Edit user profile | 2 | low | 2 | Myeongseop Jeon |
 | 3-3 | Profile | Statistic | 2 | low | 2 | Jeonhyeong Lee |
-| 4-1 | Problem set search | Search problem sets | 3 | high | 5 | |
-| 5-1 | Problem set create | Make problem set | 3 | mid | 4 | |
-| 6-1 | Problem set detail | View each problem set | 3 | low | 4 | |
-| 6-2 | Problem set detail | Modify comments | 3 | mid | 4 | |
-| 7-1 | Problem set solve | Solve problem | 3 | high | 5 | |
-| 8-1 | Problem set edit | Edit problem sets | 3 | mid | 4 | |
-| 9-1 | Problem set explanation list | Show explanation list | 4 | mid | 4 | |
-| 9-2 | Problem set explanation list | Recommend explanation | 4 | low | 3 | |
-| 10-1 | Problem set write explanation | Write explanation | 4 | mid | 4 | |
-| 11-1 | Decorate | Go to decorate page | 5 | low | 3 | |
-| 12-1 | Inventory | Store items in inventory | 5 | mid | 4 | |
-| 13-1 | Shop | Buy items in shop | 5 | mid | 4 | |
+| 4-1 | Problem set search | Search problem sets | 3 | high | 5 | Jonghyon Kim |
+| 5-1 | Problem set create | Make problem set | 3 | mid | 4 | Sangwon Beak |
+| 6-1 | Problem set detail | View each problem set | 3 | low | 4 | Sangwon Beak |
+| 6-2 | Problem set detail | Modify comments | 3 | mid | 4 | Sangwon Beak |
+| 7-1 | Problem set solve | Solve problem | 3 | high | 5 | Myeongseop Jeon |
+| 8-1 | Problem set edit | Edit problem sets | 3 | mid | 4 | Myeongseop Jeon |
+| 9-1 | Problem set explanation list | Show explanation list | 4 | mid | 4 | Jeonhyeong Lee |
+| 9-2 | Problem set explanation list | Recommend explanation | 4 | low | 3 | Jeonhyeong Lee |
+| 10-1 | Problem set write explanation | Write explanation | 4 | mid | 4 | Jeonhyeong Lee |
+| 11-1 | Decorate | Go to decorate page | 5 | low | 3 | Jonghyon Kim |
+| 12-1 | Inventory | Store items in inventory | 5 | mid | 4 | Jonghyon Kim |
+| 13-1 | Shop | Buy items in shop | 5 | mid | 4 | Sangwon Beak |
 
 ### Testing Plan
 Basically, target is 100% coverage. At least 90% coverage must be achieved.
@@ -200,3 +204,4 @@ Frontend : jest, enzyme
 Backend  : django.test
 
 #### Integration Test
+Travis CI
