@@ -50,6 +50,7 @@
 
 #### Controller
 All data is carried by .json.
+
 |View|Model|API|data|direction(to)|
 |---|---|---|---|---|
 |Welcome|User|/api/user/:id|User object|->|
