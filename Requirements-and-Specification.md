@@ -6,7 +6,7 @@
 
 | Version number | YYYY-MM-DD-DAY | Comment |
 |---|---|---|
-| 1.0 | 2021-10-16-SAT | Initial version with project requirements and specification (user stories, user interface requirements) |
+| 2.0 | 2021-10-30-SAT | Project requirements and specification (user stories, user interface requirements) |
 
 ### Team Information
 
@@ -21,7 +21,7 @@
 
 ## Abstract
 
-Studying is very important in life, but a lot of people also think it is such a burden. Here, ProbLoom can help you. ProbLoom is an educational web service that helps self-directed learning. Don’t be bored, have fun. Create your own problem sets for various fields of study and add your solution. When you finish studying, you can solve your own problem sets to check the level of understanding. You can also share your problem set with others. Tag your problem with suitable fields such as history, language, mathematics, science, and so on. If you 'open' the problem set, other people can solve your problem set. Of course, you can also solve other people's 'open' problem sets, too. You can make comments to each problem set and this will help you discuss with others. Enjoy and motivate yourself with our unique rewarding system. You will get some points by solving problems correctly. You can get unique badges according to your achievements and you can check them on your profile. You can also decorate your profile with various items in our item store. Through ProbLoom, you will be able to actively study like playing a game.
+Studying is very important in life, but a lot of people also think it is such a burden. Here, ProbLoom can help you. ProbLoom is an educational web service that helps self-directed learning. Don’t be bored, have fun. Create your own problem sets for various fields of study and add your solution. When you finish studying, you can solve your own problem sets to check the level of understanding. You can also share your problem set with others. Tag your problem with suitable fields such as history, language, mathematics, science, and so on. If you 'open' the problem set, other people can solve your problem set. Of course, you can also solve other people's 'open' problem sets, too. You can make comments to each problem set and this will help you discuss with others. Enjoy and motivate yourself with our unique rewarding system. You will get some points by solving problems correctly. You can get unique badges according to your achievements and you can check them on your profile. You can also decorate your profile with various items in our item shop. Through ProbLoom, you will be able to actively study like playing a game.
 
 
 ## Customer
@@ -67,8 +67,8 @@ We also believe that the reason why learning is so tedious is partly because the
 |      9 | Problem set explanation list page |
 |     10 | Problem set write explanation page |
 |     11 | Decorate page |
-|     12 | Storage page |
-|     13 | Store page |
+|     12 | Inventory page |
+|     13 | Shop page |
 
 ![storyboard_summary](https://user-images.githubusercontent.com/38944425/137577121-2e182082-50f0-47b7-a2dd-78f37d19b28c.png)
 
@@ -170,7 +170,7 @@ Registered User who want to get information about themselves
 
 1. The 'Profile' page consists of one or more tabs. When the user accesses a 'Profile' page, the default tab they see is the 'Summary' tab.
 2. On the upper part of the page, user can see their username and email. The user can also find their introduction, which is a text describing the user, if they have written one.
-3. Below the username, email, and introduction, there is a button labeled 'edit introduction', or 'write an introduction' if the user does not have an introduction. When the user clicks it, an input text box appears where the introduction should have been, and confirm button and cancel button appears where 'edit introduction' button was. Then, the user can modify the introduction and either save the change or roll back to previous introduction.
+3. Below the username, email, and introduction, there is a button labeled 'edit introduction'. When the user clicks it, an input text box appears where the introduction should have been, and confirm button and cancel button appears where 'edit introduction' button was. Then, the user can modify the introduction and either save the change or roll back to previous introduction.
 4. There is also a 'Statistics' tab, which shows various statistics about the user's activity in ProbLoom, such as the 'account age', which is the time passed since the user signed up.
 
 #### Acceptance Tests
@@ -446,37 +446,37 @@ Registered user who want to decorate their profile page
 1. Clicking 'city' button changes current page to 'Decorate' page.
 
 
-## 12. Storage page
+## 12. Inventory page
 
-### Feature 12-1. Store items in storage
+### Feature 12-1. Store items in inventory
 
 #### Actor
 
 Decorator who wants to place items they have
 
-#### Scenario: Place an item from the storage
+#### Scenario: Place an item from the inventory
 
 1. Assume that the user is signed in, and is on the 'Decorate' page.
-2. On 'Decorate' page, clicking 'storage' button shows 'Storage' page with items which user has.
-3. On 'Storage' page, there are page buttons. Default page is 1. There are at most 8 items for each page. Clicking each page button show items on each page.
+2. On 'Decorate' page, clicking 'Inventory' button shows 'Invnetory' page with items which user has.
+3. On 'Storage'' page, there are page buttons. Default page is 1. There are at most 8 items for each page. Clicking each page button show items on each page.
 4. When user clicks any item, status of user's city and also appearance of it change according to what the user selected.
 
-#### Scenario: Search items in storage
+#### Scenario: Search items in inventory
 
-1. Assume that the user is signed in, and is on the 'Storage' page.
-2. On 'Storage' page, there is 'select sort method' button. Clicking it shows two buttons, 'latest' and 'alphabetical' (default: latest).
+1. Assume that the user is signed in, and is on the 'Inventory' page.
+2. On 'Inventory' page, there is 'select sort method' button. Clicking it shows two buttons, 'latest' and 'alphabetical' (default: latest).
    1. Clicking 'latest' button sort items by the latest purchased ones.
    2. Clicking 'alphabetical' button sort items in alphabetical order.
-3. On 'Storage', there is 'select category' button. Clicking it shows buttons, 'all', 'theme', and other categories. (Default: all)
+3. On 'Inventory', there is 'select category' button. Clicking it shows buttons, 'all', 'theme', and other categories. (Default: all)
    1. Clicking each button that appeared when 'select category' button find matched items and show them exclusively.
 
 
 #### Acceptance Test
 
 1. - Given the user is on 'Decorate' page,
-   - If 'storage' button clicked, new window with storage appears.
+   - If 'inventory' button clicked, new window with inventory appears.
    - Clicking page button return 8 items it contains.
-   - An item is added to city in proper place after clicking entry in storage.
+   - An item is added to city in proper place after clicking entry in inventory.
 2. - When the user is viewing list of items,
    - If 'select sort method' button clicked, two buttons, 'latest' and 'alphabetical' button, appear.
    - If 'latest' button clicked, make sure that the later one is more in front.
@@ -485,9 +485,9 @@ Decorator who wants to place items they have
    - If any category button clicked, only items with matched category appear.
 
 
-## 13. Store page
+## 13. Shop page
 
-### Feature 13-1. Buy items in store
+### Feature 13-1. Buy items in shop
 
 #### Actor
 
@@ -495,25 +495,25 @@ Decorator who want to buy some items to decorate their city
 
 #### Scenario: Buy an item
 
-1. Assume that the user is signed in, and is on the 'Storage' page.
-2. On 'Storage' page, clicking 'store' button makes the user move to 'Store' page.
-3. On 'Store' page, there are page buttons. Default page is 1. There are maximum 8 items for each page. Clicking each page button show items on each page.
+1. Assume that the user is signed in, and is on the 'Inventory' page.
+2. On 'Inventory' page, clicking 'shop' button makes the user move to 'Shop' page.
+3. On 'Shop' page, there are page buttons. Default page is 1. There are maximum 8 items for each page. Clicking each page button show items on each page.
 4. If user click any item, confirm button appear.
-   1. If user confirm, selected item is added to user's storage and user's money decrease.
+   1. If user confirm, selected item is added to user's inventory and user's money decrease.
    2. If user do not confirm, nothing changes.
 
-#### Scenario: Search items in store
+#### Scenario: Search items in shop
 
-1. Assume that the user is signed in, and is on the 'Store' page.
-3. On 'Store', there is 'select category' button. Clicking it shows buttons, 'all', 'theme', and other categories. (Default: all)
+1. Assume that the user is signed in, and is on the 'Shop' page.
+3. On 'Shop', there is 'select category' button. Clicking it shows buttons, 'all', 'theme', and other categories. (Default: all)
    1. Clicking each button that appeared when 'select category' button find matched items and show them exclusively.
 
 #### Acceptance Test
 
-1. - When the user is in 'Storage' page, clicking 'store' button changes current page to 'Store' page.
-2. - Given that the user is in 'Store' page,
+1. - When the user is in 'Inventory' page, clicking 'shop' button changes current page to 'Shop' page.
+2. - Given that the user is in 'Shop' page,
    - Clicking page button should return maximum 8 items it contains.
-   - If any item selected by clicking and purchase is confirmed, make sure reducing the proper amount of user's money and new item added to storage.
+   - If any item selected by clicking and purchase is confirmed, make sure reducing the proper amount of user's money and new item added to inventory.
 3. - When the user is viewing list of items,
    - If 'select category' button clicked, some buttons that indicate categories appear.
    - If any category button clicked, only items with matched category appear.
@@ -522,9 +522,10 @@ Decorator who want to buy some items to decorate their city
 
 |Feature #|Feature name|Sprint #|Progress|
 |---|---|---|---|
-| 1-1 | Sign in | **Sprint 2** | ![Progress](https://progress-bar.dev/0/) |
-| 2-1 | Sign up | **Sprint 2** | ![Progress](https://progress-bar.dev/0/) |
-| 3-1 | View user profile | **Sprint 2** | ![Progress](https://progress-bar.dev/0/) |
+| 1-1 | Sign in | **Sprint 2** | ![Progress](https://progress-bar.dev/80/) |
+| 2-1 | Sign up | **Sprint 2** | ![Progress](https://progress-bar.dev/80/) |
+| 3-1 | View user profile | **Sprint 2** | ![Progress](https://progress-bar.dev/80/) |
+| 3-X | Access user profile | **Sprint 3** | ![Progress](https://progress-bar.dev/0/) |
 | 4-1 | Search problem sets | **Sprint 3** | ![Progress](https://progress-bar.dev/0/) |
 | 5-1 | Make problem set | **Sprint 3** | ![Progress](https://progress-bar.dev/0/) |
 | 6-1 | View each problem set | **Sprint 3** | ![Progress](https://progress-bar.dev/0/) |
@@ -534,8 +535,8 @@ Decorator who want to buy some items to decorate their city
 | 9-2 | Recommend explanation | **Sprint 4** | ![Progress](https://progress-bar.dev/0/) |
 | 10-1 | Write explanation | **Sprint 4** | ![Progress](https://progress-bar.dev/0/) |
 | 11-1 | Go to decorate page | **Sprint 5** | ![Progress](https://progress-bar.dev/0/) |
-| 12-1 | Store items in storage | **Sprint 5** | ![Progress](https://progress-bar.dev/0/) |
-| 13-1 | Buy items in store | **Sprint 5** | ![Progress](https://progress-bar.dev/0/) |
+| 12-1 | Store items in inventory | **Sprint 5** | ![Progress](https://progress-bar.dev/0/) |
+| 13-1 | Buy items in shop | **Sprint 5** | ![Progress](https://progress-bar.dev/0/) |
 
 ## User Interface Requirements
 
