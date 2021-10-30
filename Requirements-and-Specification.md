@@ -153,11 +153,11 @@ Unregistered user who want to use ProbLoom
 
 ## 3. Profile page
 
-### Feature 3-1. View user profile
+### Feature 3-1. View user profile summary
 
 #### Actor
 
-Registered User who want to get information about themselves
+Registered User who want to get summary about themselves
 
 #### Scenario: Access the profile page
 
@@ -166,12 +166,10 @@ Registered User who want to get information about themselves
 3. When the user clicks the drop-down, the user can find 'view profile' button.
 4. When the user clicks the 'view profile' button, the user is directed to their 'Profile' page.
 
-#### Scenario: View the summary and statistics of the user
+#### Scenario: View the summary of the user
 
 1. The 'Profile' page consists of one or more tabs. When the user accesses a 'Profile' page, the default tab they see is the 'Summary' tab.
 2. On the upper part of the page, user can see their username and email. The user can also find their introduction, which is a text describing the user, if they have written one.
-3. Below the username, email, and introduction, there is a button labeled 'edit introduction'. When the user clicks it, an input text box appears where the introduction should have been, and confirm button and cancel button appears where 'edit introduction' button was. Then, the user can modify the introduction and either save the change or roll back to previous introduction.
-4. There is also a 'Statistics' tab, which shows various statistics about the user's activity in ProbLoom, such as the 'account age', which is the time passed since the user signed up.
 
 #### Acceptance Tests
 
@@ -183,18 +181,45 @@ Registered User who want to get information about themselves
    - The user should see the introduction if they have written one
    - The user should see the button labeled 'edit introduction' if they have written an introduction
    - The user should see the button labeled 'write an introduction' if they have not written an introduction
-3. - Given the user is on 'Summary' tab
+
+### Feature 3-2. Edit user profile summary
+
+#### Actor
+
+Registered User who want to edit summary about themselves
+
+#### Scenario: Edit the summary of the user
+
+1. Below the username, email, and introduction, there is a button labeled 'edit introduction' or 'write an introduction if user have not written introduction yet. 
+2. When the user clicks it, an input text box appears where the introduction should have been, and confirm button and cancel button appears where 'edit introduction' button was. 
+3. Then, the user can modify the introduction and either save the change or roll back to previous introduction.
+
+#### Acceptance Tests
+
+1. - Given the user is on 'Summary' tab
    - When the user clicks the button to modify their introduction
    - And the user writes a new introduction
    - If the user clicks confirm button, then the user should see the new introduction
    - If the user clicks cancel button, then the user should see the previous introduction
    - If the user clicks cancel button after modifying the introduction, then the user should be asked to confirm the discard of changes before the user see the previous introduction
      - If the user does not confirm, the user should be able to resume modifying the introduction
-4. - Given the user is on 'Summary' tab
+
+### Feature 3-3. View user profile statistics
+
+#### Actor
+
+Registered User who want to get statistics about themselves
+
+#### Scenario: View the statistics of the user
+
+1. There is also a 'Statistics' tab, which shows various statistics about the user's activity in ProbLoom, such as the 'account age', which is the time passed since the user signed up.
+
+#### Acceptance Tests
+
+1. - Given the user is on 'Summary' tab
    - When the user clicks the 'Statistics' tab
    - The active tab should be changed from 'Summary' tab to 'Statistics' tab
    - And the user should be able to see their 'account age'
-
 
 ## User Stories for the Future
 
@@ -524,8 +549,10 @@ Decorator who want to buy some items to decorate their city
 |---|---|---|---|
 | 1-1 | Sign in | **Sprint 2** | ![Progress](https://progress-bar.dev/80/) |
 | 2-1 | Sign up | **Sprint 2** | ![Progress](https://progress-bar.dev/80/) |
-| 3-1 | View user profile | **Sprint 2** | ![Progress](https://progress-bar.dev/80/) |
-| 3-X | Access user profile | **Sprint 3** | ![Progress](https://progress-bar.dev/0/) |
+| 3-1 | View user profile summary | **Sprint 2** | ![Progress](https://progress-bar.dev/80/) |
+| 3-2 | Edit user profile summary | **Sprint 2** | ![Progress](https://progress-bar.dev/80/) |
+| 3-3 | View user profile statistics | **Sprint 2** | ![Progress](https://progress-bar.dev/80/) |
+| 3-0 | Access user profile | **Sprint 3** | ![Progress](https://progress-bar.dev/0/) |
 | 4-1 | Search problem sets | **Sprint 3** | ![Progress](https://progress-bar.dev/0/) |
 | 5-1 | Make problem set | **Sprint 3** | ![Progress](https://progress-bar.dev/0/) |
 | 6-1 | View each problem set | **Sprint 3** | ![Progress](https://progress-bar.dev/0/) |
