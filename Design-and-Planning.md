@@ -4,7 +4,7 @@
 
 | Version number | YYYY-MM-DD-DAY | Comment |
 |---|---|---|
-| 0.9 | 2021-10-29-SAT | Design and planning (system architecture, design details, implementation plan, testing plan)|
+| 0.9 | 2021-10-30-SAT | Design and planning (system architecture, design details, implementation plan, testing plan)|
 
 ### Team Information
 
@@ -179,9 +179,9 @@ All data is carried by .json.
 |---|---|---|---|---|---|---|
 | 1-1 | Welcome | Sign in | 2 | low | 2 | Sangwon Beak |
 | 2-1 | Sign up | Sign up | 2 | low | 2 | Sangwon Beak |
-| 3-1 | Profile | View user profile | 2 | low | 2 | Myeongseop Jeon |
-| 3-2 | Profile | Edit user profile | 2 | low | 2 | Myeongseop Jeon |
-| 3-3 | Profile | Statistic | 2 | low | 2 | Jeonhyeong Lee |
+| 3-1 | Profile | View user profile summary | 2 | low | 2 | Myeongseop Jeon |
+| 3-2 | Profile | Edit user profile summary | 2 | low | 2 | Myeongseop Jeon |
+| 3-3 | Profile | View user profile statistic | 2 | low | 2 | Jeonhyeong Lee |
 | - | - | Top bar | 3 | low | 2 | Jonghyon Kim |
 | 4-1 | Problem set search | Search problem sets | 3 | high | 5 | Jonghyon Kim |
 | 5-1 | Problem set create | Make problem set | 3 | mid | 4 | Sangwon Beak |
