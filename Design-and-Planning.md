@@ -81,15 +81,19 @@ All data is carried by .json.
 
 ### Design Details
 #### Frontend Design
-##### Container
-![Frontend](https://user-images.githubusercontent.com/84663712/139382555-cde6c9ee-6b1a-4a65-800e-ad5ef3f14233.PNG)
+![Frontend](https://user-images.githubusercontent.com/84663712/139520258-a354cb57-3652-4f36-a161-3363e4ec3f1d.png)
+
 |Container name|Method name|Parameters|Function|
 |---|---|---|---|
-|Welcome|onClickSignUpButton| |Redirect to sign up page|
+|Welcome|onClickSignUpButton| |Redirect to sign up page.|
 | |onClickSignInButton| |Find matched user to written login info. Redirect to problem set search page if it is successful. Otherwise, request is denied and an alert pops up.|
-|Sign up|onClickSignInButton| |Redirect to welcome page|
+|SignUp|onClickSignInButton| |Redirect to welcome page.|
 | |onClickSignUpButton| |Check email/username, password is valid and password is same as password confirmation. Sign Up is confirmed if all test are passed. Redirect to welcome page. Otherwise, request is denied and an alert pops up.|
-|Profile|onClickModifyIntroductionButton| |Change state to 'editing : true', which show text area to edit introduction.|
+|TopBar|onClickLogOutButton| |Log out user and redirect to sign in page.|
+| |onClickProfileButton| |Redirect to profile page.|
+|Profile|onClickSearch| |Redirect to problem set search page.|
+| |onClickDecorate| |Redirect to decorate page.|
+|ProfileSummary|onClickModifyIntroductionButton| |Change state to 'editing : true', which show text area to edit introduction.|
 | |onClickCancelIntroductionButton| |Ask the user want to cancel editing though changes will be lost. If confirmed, just change state to 'editting : false'.|
 | |onClickConfirmIntroductionButton| |Change introduction to the content in text area unless it is empty. Change state to 'editing : false'.|
 |Problem set search|onClickSearchButton| |Searche problem sets that match each filter and search term you set.|
@@ -138,11 +142,9 @@ All data is carried by .json.
 | |onClickSortMethodButton| |Show new buttons with keys for sorting.|
 | |onClickLatestButton| |Sort explanation list by latest and show it.|
 | |onClickAlphabeticalButton| |Sort explanation list alphabetically.|
-|Topbar|onClickLogOutButton| |Log out user and redirect to sign in page.|
-| |onClickProfileButton| |Redirect to profile page.|
 
 ##### Relation
-![Relation](https://user-images.githubusercontent.com/84663712/139382552-a187a16d-c93c-4676-a0d4-1b842e4ef32d.PNG)
+![Relation](https://user-images.githubusercontent.com/84663712/139520260-5a5c5ca7-d610-44c3-b3d7-b38a999a730d.PNG)
 
 #### Backend Design
 ##### API
@@ -180,6 +182,7 @@ All data is carried by .json.
 | 3-1 | Profile | View user profile | 2 | low | 2 | Myeongseop Jeon |
 | 3-2 | Profile | Edit user profile | 2 | low | 2 | Myeongseop Jeon |
 | 3-3 | Profile | Statistic | 2 | low | 2 | Jeonhyeong Lee |
+| - | - | Top bar | 3 | low | 2 | Jonghyon Kim |
 | 4-1 | Problem set search | Search problem sets | 3 | high | 5 | Jonghyon Kim |
 | 5-1 | Problem set create | Make problem set | 3 | mid | 4 | Sangwon Beak |
 | 6-1 | Problem set detail | View each problem set | 3 | low | 4 | Sangwon Beak |
