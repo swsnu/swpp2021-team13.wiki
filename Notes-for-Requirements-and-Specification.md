@@ -39,6 +39,15 @@
 - In 'Make problem set' feature:
   - Moved UI sketch to between Scenario & Acceptance Test
 
+- Changed 'storage' and 'store' to 'inventory' and 'shop
+
+- Adjusted progress bar to current state
+
+- Separated access profile page feature from original feature and assigned it to sprint 3
+
+- In 'View user profile' feature:
+  - Fixed button label for editing introduction to 'edit introduction'
+
 # List of names
 
 - Pages
