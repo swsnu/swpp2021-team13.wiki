@@ -43,10 +43,9 @@
 
 - Adjusted progress bar to current state
 
-- Separated access profile page feature from original feature and assigned it to sprint 3
-
 - In 'View user profile' feature:
-  - Fixed button label for editing introduction to 'edit introduction'
+  - Broke down into three parts, 'view user profile summary', 'edit user profile summary', 'view user profile statistics'
+  - 'access profile page scenario' is assigned to sprint 3
 
 # List of names
 
