@@ -4,7 +4,7 @@
 
 | Version number | YYYY-MM-DD-DAY | Comment |
 |---|---|---|
-| 0.8 | 2021-10-29-FRI | Design and planning (system architecture, design details, implementation plan, testing plan)|
+| 0.9 | 2021-10-29-SAT | Design and planning (system architecture, design details, implementation plan, testing plan)|
 
 ### Team Information
 
@@ -46,13 +46,13 @@
 |Shop|/shop|Buy new items.|
 
 #### Model
-![Model](https://user-images.githubusercontent.com/84663712/138728549-816637c6-d656-43bf-928c-e083fe8eca5f.png)
+![Model](https://user-images.githubusercontent.com/84663712/139517377-ae1f8967-1ba6-4918-962a-d27026fd4e30.PNG)
 
 #### Controller
 All data is carried by .json.
 |View|Model|API|data|direction(to)|
 |---|---|---|---|---|
-|Welcome|User|/api/user/:id| |->|
+|Welcome|User|/api/user/:id|User object|->|
 | |User|/api/user|list(User object)|<-|
 |Sign up|User|/api/user|User object|->|
 | |User|/api/user|list(User object)|<-|
