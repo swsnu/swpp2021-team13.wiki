@@ -212,5 +212,6 @@ Backend  : django.test
 Frontend : jest, enzyme
 Backend  : django.test
 
-#### Integration Test
-Travis CI
+#### Acceptance & Integration test
+Acceptance test : Cucumber?
+Integration test : Travis CI
