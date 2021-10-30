@@ -4,7 +4,7 @@
 
 | Version number | YYYY-MM-DD-DAY | Comment |
 |---|---|---|
-| 0.9 | 2021-10-30-SAT | Design and planning (system architecture, design details, implementation plan, testing plan)|
+| 1.0 | 2021-10-30-SAT | Design and planning (system architecture, design details, implementation plan, testing plan)|
 
 ### Team Information
 
@@ -20,6 +20,7 @@
 ![Overview](https://user-images.githubusercontent.com/84663712/139382541-f8484a49-81d2-42fb-bf32-d49df37d3904.PNG)
 
 #### View
+Clients interact with views by http request/response.
 ##### Container
 ![container](https://user-images.githubusercontent.com/84663712/138792305-ee174969-9cdf-4cf9-9e18-b42ee3c11a50.png)
 
@@ -45,8 +46,9 @@
 |Inventory|/user/:id/inventory|Check items in user's inventory.|
 |Shop|/shop|Buy new items.|
 
-#### Model
+#### Model(ER Diagram)
 ![Model](https://user-images.githubusercontent.com/84663712/139517377-ae1f8967-1ba6-4918-962a-d27026fd4e30.PNG)
+PK and FK mean primary key and foreign key. Lines connected to attributes mean related name in Django model. Otherwise, it means related name is unnecessary because it won't be used. At the end of lines, two vertical lines means cardinality 1..1 and crow feat means 0..*.
 
 #### Controller
 All data is carried by .json.
@@ -196,8 +198,11 @@ All data is carried by .json.
 | 12-1 | Inventory | Store items in inventory | 5 | mid | 4 | Jonghyon Kim |
 | 13-1 | Shop | Buy items in shop | 5 | mid | 4 | Sangwon Beak |
 
+#### Risk
+Because there are pages associated with problem set in sprint 3, it will be harsh schedule to implement all of them. Therefore contents in sprint 5 which is decorating city part may shrink and be replaced to buffer for previous sprints.
+
 ### Testing Plan
-Basically, target is 100% coverage. At least 90% coverage must be achieved.
+Writing codes and testing will be taken in same sprint. Basically, target is 100% coverage. At least 90% coverage must be achieved. If it is not achieved, increasing test cases gradually sprint to sprint is needed.
 
 #### Unit Test
 Frontend : jest, enzyme
