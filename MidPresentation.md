@@ -4,11 +4,7 @@
 
 ### Presentation Structure
 
-In the first 30% of given time, we will have a presentation describing the goal of the service, which will give the audience the background knowledge, and help them to understand what is happening in the demonstration better. Specifically, the presentation will include the followings:
-
-- Goal of *ProbLoom*
-- Planned Features of *ProbLoom*
-- How much we have implemented by the day of presentation
+If possible, we will have a presentation prior to our demonstration describing the goal of the service, planned features, and how much we have implemented. This will give the audience the background knowledge, and help them to understand the demonstration better.
 
 The following part of this document assume that we have implemented all planned features of Sprint 3. The range of demonstration may change depending on our progress.
 
@@ -20,7 +16,7 @@ Prior to the presentation, the database of the back-end will be filled with appr
 
 #### Searching Problems
 
-We will start by signing up as a new user(referred to as 'New User' from now on). After signing in, we will land in 'Problem set search page' (check our [[Requirements and Specification]]). In 'Problem set search page', we will find a number of problems. First, we will filter the problems by tag. Then, we will briefly change the sorting criteria to show the sorting works correctly. Finally, we will use our search bar to search the meaningful problems we made.
+We will start by signing up as a new user (referred to as 'New User' from now on). After signing in, we will land in 'Problem set search page' (check our [[Requirements and Specification]]). In 'Problem set search page', we will find a number of problems. First, we will filter the problems by tag. Then, we will briefly change the sorting criteria to show the sorting works correctly. Finally, we will use our search bar to search the meaningful problems we made.
 
 #### Solving Problems
 
