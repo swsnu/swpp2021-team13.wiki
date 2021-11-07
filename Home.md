@@ -9,4 +9,6 @@ ProbLoom, educational web service that helps self-directed learning
 
 ### [[Design and Planning]]
 
+### [[API Specification]]
+
 ### [[Midterm Presentation Demo Plans|MidPresentation]]
