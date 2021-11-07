@@ -6,7 +6,7 @@
 4. The specification should be unambiguous enough to implement.
 5. If we are not sure, we should check our homework handouts ([HW3](https://github.com/swsnu/swppfall2021/tree/main/hw3), [HW4](https://github.com/swsnu/swppfall2021/tree/main/hw4)).
 
-## Model Overview
+## Models
 
 ### `User`
 
@@ -28,7 +28,11 @@ class User:
 
 #### Constraints
 
-- `username` should be at least 3 characters and at most 150 characters.
+- There should be one user named '[deleted]', which should be used as a placeholder user if the author of some content is deleted. [Django documentation](https://docs.djangoproject.com/en/3.2/ref/models/fields/#django.db.models.SET) has an example code about how to do that.
+  > #### Note
+  > The username of this user does not follow the constraint, since it contains disallowed characters.
+
+- `username` should be at least 3 characters long and at most 150 characters long.
 
 - `username` may contain alphanumeric, _, @, +, . and - characters. In other words, `username` should match the following regular expression:
   ```regexp
@@ -42,7 +46,7 @@ class User:
   > #### Note
   > The above regular expression is from the [HTML standard](https://html.spec.whatwg.org/multipage/input.html#valid-e-mail-address).
 
-- `password` should be at least 8 characters and at most 150 characters.
+- `password` should be at least 8 characters long and at most 150 characters long.
 
 - `session_key` should be set to client's session key when client signs in.
 
@@ -55,6 +59,8 @@ class User:
 - `statistics` should not be empty.
 
 - `inventory` should not be empty.
+
+---
 
 ### `UserProfile`
 
@@ -69,15 +75,20 @@ class UserProfile:
 
 #### Constraints
 
-- `introduction` should be at most 2000 characters.
+- `user` should be set to the corresponding user when the user signs up.
 
-## `UserStatistics`
+- `introduction` should be at most 2000 characters long.
+
+---
+
+### `UserStatistics`
 
 ```python
 class UserStatistics:
     # Custom fields
     user: User
     date: DateTime
+    last_active: Date
     # Automatically generated properties
     created_problems: QuerySet[Problem]
     solved_problems: QuerySet[Problem]
@@ -88,9 +99,57 @@ class UserStatistics:
 
 #### Constraints
 
-- `date` should be set to current time when the user signs in.
+- `user` should be set to the corresponding user when the user signs up.
 
-## `Problem
+- `date` should be set to current time when the user signs up.
+
+- `last_active` should be set to current date when the user signs in.
+
+## Not implemented models
+
+> #### Warning
+> The following section contains not implemented models. Specifications may change more frequently.
+
+### `Problem`
+
+#### Fields
+
+```python
+class Problem:
+    class ProblemType(TextChoices):
+        MULTIPLE_CHOICE = 'M', 'Multiple-Choice'
+        SUBJECTIVE = 'S', 'Subjective'
+    # Custom fields
+    title: str
+    date: DateTime
+    type: str
+    tag: str
+    difficulty: int
+    content: str
+    solution: str
+    creator: Optional[User]
+    recommender: QuerySet[User]
+```
+
+#### Constraints
+
+- `title` should be at most 100 characters long.
+
+- `date` should be set to current time when the problem is created.
+
+- `type` should be `Problem.ProblemType.MULTIPLE_CHOICE` if the problem is multiple-choice, or `Problem.ProblemType.SUBJECTIVE` if the problem is subjective.
+
+- `tag` should not contain any whitespace.
+
+- `difficulty` should be between 1 and 5 (inclusive).
+
+- `content` should be at most 1000 characters long.
+
+- `solution` should be at most 1000 characters long.
+
+- `creator` should be set to the creator of the problem when the problem is created.
+
+- `creator` should be set to the placeholder user '[deleted]' when the author is deleted.
 
 ## API Overview
 
