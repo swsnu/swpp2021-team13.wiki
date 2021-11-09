@@ -184,7 +184,7 @@ class Solved:
 > #### Note
 > Data is exchanged in JSON format.
 
-|Model|API|Get|Post|Put|Patch|Delete|
+|Model|URL|Get|Post|Put|Patch|Delete|
 |-----|---|---|----|---|-----|------|
 |`User`|`/api/signup/` | |Create a new user| | | |
 |      |`/api/signin/` | |Sign in a user| | | |
@@ -207,7 +207,11 @@ class Solved:
 |`Decoration`|`/api/decoration/`        |Get list of all decorations| | | | |
 |            |`/api/decoration/:d_id/`|Get details of selected decoration| | | | |
 
-Any requests to `/api/*` not matching the above URLs will be responded with `404 (Not Found)`.
+Any requests to `/api/*` not matching the above URLs should be responded with `404 (Not Found)`.
+
+If an anonymous user sends a request which requires sign-in, the request should be responded with `302 (Found)` with `Location` set to `/api/signin/`. After receiving this response, the front-end is recommended to redirect the client (with or without alerting) to the sign-in page.
+
+Requests to `/api/*` matching one of the above URL but with an unsupported method should be responded with `405 (Method Not Allowed)`. If all APIs regarding the URL requires sign-in, `302 (Found)` response is also allowed.
 
 ## List of methods
 
