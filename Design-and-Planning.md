@@ -205,13 +205,12 @@ Because there are pages associated with problem set in sprint 3, it will be hars
 Writing codes and testing will be taken in same sprint. Basically, target is 100% coverage. At least 90% coverage must be achieved. If it is not achieved, increasing test cases gradually sprint to sprint is needed.
 
 #### Unit Test
-Frontend : jest, enzyme
-Backend  : django.test
+- Frontend : `jest`, `enzyme`
+- Backend  : `django.test`
 
 #### Functional Test
-Frontend : jest, enzyme
-Backend  : django.test
+- Frontend : `jest`, `enzyme`, `testing-library`
+- Backend  : `django.test`
 
 #### Acceptance & Integration test
-Acceptance test : Cucumber?
-Integration test : Travis CI
+Manual testing (Cucumber is planned)
