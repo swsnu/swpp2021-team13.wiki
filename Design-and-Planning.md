@@ -29,16 +29,16 @@ Clients interact with views by http request/response.
 
 |Page name|Path|Function|
 |---|---|---|
-|Welcome|/login|Sign in|
-|Sign up|/signup|Sign up|
-|Profile|/user/:id/summary|Write and see user's profile.|
-| |/user/:id/statistics|Check user statistics.|
-|Problem set search|/problem/search|Search problem set by specific criteria.|
-|Problem set create|/problem/create|Create new problem set.|
-|Problem set detail|/problem/:id/detail|Check details of problem set.|
+|Welcome|/signin/|Sign in|
+|Sign up|/signup/|Sign up|
+|Profile|/user/:id/summary/|Write and see user's profile.|
+| |/user/:id/statistics/|Check user statistics.|
+|Problem set search|/problem/search/|Search problem set by specific criteria.|
+|Problem set create|/problem/create/|Create new problem set.|
+|Problem set detail|/problem/:id/detail/|Check details of problem set.|
 | | |Check comments of problem set and create/modify own comments.|
 |Problem set solve|/problem/:id/solve|Solve problem set|
-|Problem set edit|/problem/:id/edit|Edit problem set|
+|Problem set edit/|/problem/:id/edit|Edit problem set|
 |Problem set explanation list|/problem/:id/explanation|See explanations for problem set.|
 | | |Recommend nice explanations.|
 |Problem set write explanation|/problem/:id/explanation/create|Create new explanation.|
@@ -55,18 +55,18 @@ All data is carried by .json.
 
 |View|Model|API|data|direction(to)|
 |---|---|---|---|---|
-|Welcome|User|/api/user/:id|User object|->|
-| |User|/api/user|list(User object)|<-|
-|Sign up|User|/api/user|User object|->|
-| |User|/api/user|list(User object)|<-|
-|Profile|UserProfile|/api/user/:id/profile|UserProfile object|<-|
-| | |/api/user/:id/profile|UserProfie object|->|
-| |UserStatistics|/api/user/:id/statistics|UserStatistics object|<-|
-|Problem set search|Problem|/api/problem|list(Problem object)|<-|
-| |Solved|/api/solved/:p_id|list(Solved object)|<-|
-|Problem set create|Problem|/api/problem|title, type, tag, difficulty, content, solution, creator|->|
-|Problem set detail|Problem|/api/problem/:id|Problem object|<-|
-| |Solved|/api/solved/:u_id/:p_id|result|<-|
+|Welcome|User|/api/user/:id/|User object|->|
+| |User|/api/user/|list(User object)|<-|
+|Sign up|User|/api/user/|User object|->|
+| |User|/api/user/|list(User object)|<-|
+|Profile|UserProfile|/api/user/:id/profile/|UserProfile object|<-|
+| | |/api/user/:id/profile/|UserProfie object|->|
+| |UserStatistics|/api/user/:id/statistics/|UserStatistics object|<-|
+|Problem set search|Problem|/api/problem/|list(Problem object)|<-|
+| |Solved|/api/solved/:p_id/|list(Solved object)|<-|
+|Problem set create|Problem|/api/problem/|title, type, tag, difficulty, content, solution, creator|->|
+|Problem set detail|Problem|/api/problem/:id/|Problem object|<-|
+| |Solved|/api/solved/:u_id/:p_id/|result|<-|
 | |Comment|/api/comment/:p_id|list(Comment object)|<-|
 | | |/api/comment|id, content|->|
 |Problem set solve|Solved|/api/solved|Solved object|->|
@@ -99,11 +99,8 @@ All data is carried by .json.
 | |onClickCancelIntroductionButton| |Ask the user want to cancel editing though changes will be lost. If confirmed, just change state to 'editting : false'.|
 | |onClickConfirmIntroductionButton| |Change introduction to the content in text area unless it is empty. Change state to 'editing : false'.|
 |Problem set search|onClickSearchButton| |Searche problem sets that match each filter and search term you set.|
-| |onClickDetailTab| |Provides a filter that applies the search term entered by the user to the title or content, and a filter that applies to open or own.|
-| |onClickTagButton| |Provides a filter that applies the search term entered by the user by tag.|
-| |onClickSortTab| |Provides a method for sorting the searched problem set.|
-| |onClickMakeProblemButton| |Redirect to the create problem page.|
-| |onClickTitle| |Redirect to the detail page of the clicked problem set title.|
+| |onClickCreateButton| |Redirect to the create problem page.|
+| |onClickProbHandler| |Redirect to the detail page of the clicked problem set title.|
 |Problem set create|onClickBackButton| |Cancel creating and redirect to problem set search page.|
 | |onClickConfirmButton| |Create a new problem.|
 |Problem set detail|onClickBackButton| |Redirect to problem set search page.|
@@ -161,9 +158,8 @@ All data is carried by .json.
 |Problem|/api/problem|Get list of all problems|Create a new problem| | |
 | |/api/problem/:id|Get details of specific problem| |Edit info of the problem|Delete the problem|
 | |/api/problem/:id/recommend|Get list of all recommenders|Add a new recommender| |Cancel recommendation|
-|Solved|/api/solved| |Add new try with result| | |
-| |/api/solved/:p_id|Get result of specific problem| | | |
-| |/api/solved/:u_id/:p_id|Get result of specific user for specific problem| |Set the result to 'correct'| |
+|Solved|/api/solved/:p_id|Get result of specific problem| | | |
+| |/api/solved/:u_id/:p_id|Get result of specific user for specific problem|Add new try with result|Set the result to 'correct'| |
 |Comment|/api/comment|Get list of all comments|Create new comment| | |
 | |/api/comment/:id|Get details of specific comment| |Edit content of the comment|Delete the comment|
 |Explanation|/api/explanation|Get list of all explanation|Create new explanation| | |
@@ -184,13 +180,13 @@ All data is carried by .json.
 | 3-1 | Profile | View user profile summary | 2 | low | 2 | Myeongseop Jeon |
 | 3-2 | Profile | Edit user profile summary | 2 | low | 2 | Myeongseop Jeon |
 | 3-3 | Profile | View user profile statistic | 2 | low | 2 | Jeonhyeong Lee |
-| - | - | Top bar | 3 | low | 2 | Jonghyon Kim |
-| 4-1 | Problem set search | Search problem sets | 3 | high | 5 | Jonghyon Kim |
-| 5-1 | Problem set create | Make problem set | 3 | mid | 4 | Sangwon Beak |
+| - | - | Top bar | 3 | low | 2 | Jeonhyeong Lee |
+| 4-1 | Problem set search | Search problem sets | 3 | mid | 4 | Jonghyon Kim |
+| 5-1 | Problem set create | Make problem set | 3 | mid | 4 | Jeonhyeong Lee |
 | 6-1 | Problem set detail | View each problem set | 3 | low | 4 | Sangwon Beak |
 | 6-2 | Problem set detail | Modify comments | 3 | mid | 4 | Sangwon Beak |
-| 7-1 | Problem set solve | Solve problem | 3 | high | 5 | Myeongseop Jeon |
-| 8-1 | Problem set edit | Edit problem sets | 3 | mid | 4 | Myeongseop Jeon |
+| 7-1 | Problem set solve | Solve problem | 4 | high | 5 | Myeongseop Jeon |
+| 8-1 | Problem set edit | Edit problem sets | 3 | mid | 4 | Jeonhyeong Lee |
 | 9-1 | Problem set explanation list | Show explanation list | 4 | mid | 4 | Jeonhyeong Lee |
 | 9-2 | Problem set explanation list | Recommend explanation | 4 | low | 3 | Jeonhyeong Lee |
 | 10-1 | Problem set write explanation | Write explanation | 4 | mid | 4 | Jeonhyeong Lee |
