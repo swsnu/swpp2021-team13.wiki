@@ -196,9 +196,8 @@ class Solved:
 |`Problem`|`/api/problem/`                |Get list of all problems|Create a new problem| | | |
 |         |`/api/problem/:p_id/`          |Get details of specific problem| |Edit info of the problem| |Delete the problem|
 |         |`/api/problem/:p_id/recommend/`|Get list of all recommenders|Add a new recommender| | |Cancel recommendation|
-|`Solved`|`/api/solved/`            | |Add new try with result| | | |
-|        |`/api/solved/:p_id/`      |Get result of specific problem| | | | |
-|        |`/api/solved/:u_id/:p_id/`|Get result of specific user for specific problem| |Set the result to 'correct'| | |
+|`Solved`|`/api/solved/:p_id/`      |Get result of specific problem| | | | |
+|        |`/api/solved/:u_id/:p_id/`|Get result of specific user for specific problem|Add new try with result|Set the result to 'correct'| | |
 |`Comment`|`/api/comment/`      |Get list of all comments|Create new comment| | | |
 |         |`/api/comment/:c_id/`|Get details of specific comment| |Edit content of the comment| |Delete the comment|
 |`Explanation`|`/api/explanation/`  |Get list of all explanation|Create new explanation| | | |
