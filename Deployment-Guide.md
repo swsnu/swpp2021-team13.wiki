@@ -95,7 +95,7 @@ To remove those images, you can execute `docker image prune`.
 docker run -d --network probloom-net --network-alias db.probloom.xyz -p 5432:5432 -e POSTGRES_PASSWORD=$PROBLOOM_DB_PASSWORD -v probloomdb:/var/lib/postgresql/data --name db_container postgres:14
 
 # Back-end
-docker run -d --rm --network probloom-net --network-alias api.probloom.xyz -e PROBLOOM_SECRET_KEY -e PROBLOOM_DB_PASSWORD -e PROBLOOM_DEPLOY -e USER --name backend_container probloom_backend:latest
+docker run -d --rm --network probloom-net --network-alias api.probloom.xyz -e PROBLOOM_SECRET_KEY -e PROBLOOM_DB_PASSWORD -e PROBLOOM_DEPLOY -e USER=ubuntu --name backend_container probloom_backend:latest
 
 # Front-end
 docker run -d --rm --network probloom-net -p 80:80 -p 8000:8000 -v /var/www/static/probloom:/var/www/static/probloom:ro --name frontend_container probloom_frontend:latest
